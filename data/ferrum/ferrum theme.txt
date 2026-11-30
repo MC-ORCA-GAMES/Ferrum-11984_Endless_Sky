@@ -1,0 +1,60 @@
+# FERRUM-Farbschema: dunkles Marineblau + Orange (wie das FERRUM-UI).
+# Laedt nach data/_ui/interfaces.txt und ueberschreibt dort die Farben. Zum Zurueckdrehen: diese Datei loeschen.
+# Hinweis: Farben mit Alpha 0 werden additiv gezeichnet (Text, Linien); Alpha 1 = deckend (Flaechen).
+# Paletten: Orange #e8761a = .91 .46 .10 | Marine #0b1220 = .043 .07 .125 | Warmweiss = .93 .90 .85
+
+# Buttons / Auswahl
+color "hover" 1. .94 .80 0.
+color "active" .91 .56 .22 0.
+color "inactive" .30 .30 .34 0.
+
+# Text und Linien
+color "bright" .93 .90 .85 0.
+color "medium" .66 .62 .58 0.
+color "dim" .40 .38 .38 0.
+color "dimmer" .22 .20 .20 0.
+color "faint" .12 .11 .12 0.
+color "dark" .06 .05 .06 0.
+
+# Flaechen
+color "panel background" .043 .07 .125 1.
+color "panel outline" .62 .33 .09 1.
+color "performance info background" .043 .07 .125 .8
+color "dialog backdrop" .01 .02 .04 .75
+color "conversation background" .055 .085 .15 1.
+color "map side panel background" .055 .085 .15 1.
+color "shop side panel background" .07 .10 .17 1.
+color "shop side panel footer" .10 .14 .22 1.
+color "shop info panel background" .035 .055 .10 1.
+color "tooltip background" .07 .10 .17 1.
+color "logbook sidebar" .045 .07 .12 1.
+color "logbook background" .055 .085 .15 1.
+color "logbook line" .35 .20 .08 1.
+color "message log background" .055 .085 .15 1.
+color "item selected" .91 .46 .10 .22
+color "volume bar background" .06 .09 .15 1.
+color "outfitter difference highlight" 1. .6 .15 1.
+
+# Statusbalken (Schild blau, Huelle orange, Treibstoff gelb, Hitze rot)
+color "shields" .25 .72 .95 .85
+color "hull" .95 .48 .15 .85
+color "heat" .90 .30 .25 .8
+color "overheat" .95 .60 .20 .8
+color "energy" .75 .78 .85 .8
+color "fuel" .95 .80 .28 .85
+color "escort shields" .25 .72 .95 0.
+color "escort hull" .95 .48 .15 0.
+color "escort heat" .90 .30 .25 0.
+color "escort energy" .75 .78 .85 0.
+color "escort fuel" .95 .80 .28 0.
+color "escort split shields" .125 .36 .475 0.
+color "escort split hull" .475 .24 .075 0.
+color "escort split heat" .45 .15 .125 0.
+color "escort split energy" .375 .39 .425 0.
+color "escort split fuel" .475 .40 .14 0.
+
+# Auftraege auf der Karte
+color "available job" .95 .55 .10 1.
+color "available back" .55 .30 .05 .5
+color "active mission" .25 .75 1. 1.
+color "active back" 0. .40 .55 .5

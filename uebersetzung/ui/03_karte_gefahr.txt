@@ -1,0 +1,6 @@
+# Legende der Karten-Ansicht "Gefahr" (MapPanel.cpp). Ganze Texte werden ersetzt.
+None => Keine
+Minimal => Minimal
+Low => Niedrig
+Moderate => Mittel
+High => Hoch

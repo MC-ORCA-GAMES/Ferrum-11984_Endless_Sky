@@ -1,0 +1,38 @@
+# Copyright (c) 2014 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+
+# Conversations shown when launching from a planet with insufficiently equipped ships.
+conversation "flight check: no energy!"
+	scene "scene/engine2"
+	`Du hast genug Horrorgeschichten über die Unfälle gehört, die passieren, wenn Bordsysteme ausfallen, um dich restlos von der Notwendigkeit eines Sicherheitschecks vor dem Start zu überzeugen. Während du dem komplexen Konzert aus Summen, Rattern und Klicken der <ship> beim Aufwärmen lauschst, gehst du im Kopf die Checkliste durch. Computer: in Ordnung. Lebenserhaltung: in Ordnung.`
+	`	Alles läuft glatt, bis es darum geht, deine Systeme für einen Testlauf hochzufahren... und du feststellst, dass dein Generator nicht genug Strom dafür erzeugt. Du musst entweder ein paar Batterien einbauen oder auf einen stärkeren Generator umsteigen.`
+	
+conversation "flight check: no thruster!"
+	scene "scene/engine2"
+	`Du hast genug Horrorgeschichten über die Unfälle gehört, die passieren, wenn Bordsysteme ausfallen, um dich restlos von der Notwendigkeit eines Sicherheitschecks vor dem Start zu überzeugen. Während du dem komplexen Konzert aus Summen, Rattern und Klicken der <ship> beim Aufwärmen lauschst, gehst du im Kopf die Checkliste durch. Computer: in Ordnung. Lebenserhaltung: in Ordnung.`
+	`	Alles läuft glatt, bis es darum geht, die Schubtriebwerke für einen Testlauf zu zünden... und du merkst, sehr zu deiner Verlegenheit, dass du gar keine Schubtriebwerke eingebaut hast. Zeit, zum Ausrüster zurückzugehen und das zu beheben!`
+
+conversation "flight check: no steering!"
+	scene "scene/engine"
+	`Du hast genug Horrorgeschichten über die Unfälle gehört, die passieren, wenn Bordsysteme ausfallen, um dich restlos von der Notwendigkeit eines Sicherheitschecks vor dem Start zu überzeugen. Während du dem komplexen Konzert aus Summen, Rattern und Klicken der <ship> beim Aufwärmen lauschst, gehst du im Kopf die Checkliste durch. Computer: in Ordnung. Lebenserhaltung: in Ordnung.`
+	`	Alles läuft glatt, bis es darum geht, die Steuertriebwerke für einen Testlauf zu zünden... und du merkst, sehr zu deiner Verlegenheit, dass du gar keine Steuerung eingebaut hast. Zeit, zum Ausrüster zurückzugehen und das zu beheben!`
+	
+conversation "flight check: overheating!"
+	scene "scene/engine"
+	`Du hast genug Horrorgeschichten über die Unfälle gehört, die passieren, wenn Bordsysteme ausfallen, um dich restlos von der Notwendigkeit eines Sicherheitschecks vor dem Start zu überzeugen. Während du dem komplexen Konzert aus Summen, Rattern und Klicken der <ship> beim Aufwärmen lauschst, gehst du im Kopf die Checkliste durch. Computer: in Ordnung. Lebenserhaltung: in Ordnung.`
+	`	Als du am Ende der Checkliste angekommen bist, ist es unangenehm warm geworden. Die Luft riecht nach Ozon und heißem Metall, und deine Kameras zeigen eine Dampf- oder Rauchfahne, die in der Nähe der Triebwerke aus dem Rumpf austritt. Wenn deine Systeme schon in der Atmosphäre so heiß laufen, werden sie wahrscheinlich überhitzen, sobald du im Vakuum bist. Du musst entweder Kühlsysteme einbauen oder einige Komponenten gegen wärmeärmere Alternativen tauschen.`
+
+conversation "flight check: no bunks!"
+	scene "outfit/bunk room"
+	`Du hast genug Horrorgeschichten über die Unfälle gehört, die passieren, wenn Bordsysteme ausfallen, um dich restlos von der Notwendigkeit eines Sicherheitschecks vor dem Start zu überzeugen. Während du dem komplexen Konzert aus Summen, Rattern und Klicken der <ship> beim Aufwärmen lauschst, gehst du im Kopf die Checkliste durch. Computer: in Ordnung. Lebenserhaltung: in Ordnung.`
+	`	Alles läuft glatt, doch plötzlich erscheint auf dem Diagnosebildschirm eine Aufforderung zur manuellen Bestätigung. Du rufst die Crew der <ship> an... und merkst, sehr zu deiner Verlegenheit, dass du gar keine Kojen eingebaut hast. Zeit, zum Ausrüster zurückzugehen und das zu beheben!`

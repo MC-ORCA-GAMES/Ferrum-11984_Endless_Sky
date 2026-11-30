@@ -1,0 +1,93 @@
+/* CategoryList.cpp
+Copyright (c) 2022 by Amazinite
+
+Endless Sky is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later version.
+
+Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program. If not, see <https://www.gnu.org/licenses/>.
+*/
+
+#include "CategoryList.h"
+
+#include "DataNode.h"
+
+#include <algorithm>
+#include <limits>
+#include <ranges>
+
+using namespace std;
+
+
+
+bool CategoryList::Category::SortHelper(const Category &a, const Category &b)
+{
+	if(a.precedence == b.precedence)
+		return a.name < b.name;
+	return a.precedence < b.precedence;
+}
+
+
+
+void CategoryList::Load(const DataNode &node)
+{
+	for(const DataNode &child : node)
+	{
+		// Use the given precedence. If no precedence is given, use the previous
+		// precedence + 1.
+		if(child.Size() > 1)
+			currentPrecedence = child.Value(1);
+		Category cat(child.Token(0), currentPrecedence++);
+
+		// If a given category name already exists, its precedence will be updated.
+		auto it = ranges::find_if(list, [&cat](const Category &c) noexcept -> bool {
+			return cat.name == c.name;
+		});
+		if(it != list.end())
+			it->precedence = cat.precedence;
+		else
+			list.push_back(cat);
+	}
+}
+
+
+
+void CategoryList::Clear()
+{
+	list.clear();
+	currentPrecedence = 0;
+}
+
+
+
+void CategoryList::Sort()
+{
+	sort(list.begin(), list.end());
+}
+
+
+
+bool CategoryList::Contains(const string &name) const
+{
+	const auto it = ranges::find_if(list, [&name](const Category &c) noexcept -> bool {
+		return name == c.name;
+	});
+	return it != list.end();
+}
+
+
+
+CategoryList::Category CategoryList::GetCategory(const string &name) const
+{
+	const auto it = ranges::find_if(list, [&name](const Category &c) noexcept -> bool {
+		return name == c.name;
+	});
+	if(it != list.end())
+		return *it;
+	return Category("", numeric_limits<int>::max());
+}

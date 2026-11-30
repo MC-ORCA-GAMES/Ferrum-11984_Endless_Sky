@@ -1,0 +1,357 @@
+# GENERIERT von tools/ferrum_jobs_bauen.py - nicht von Hand aendern (sonst beim naechsten Lauf weg).
+# Standardauftraege fuer die FERRUM-Karte (Auftragstafel im Raumhafen), deutsch.
+
+phrase "ferrum fracht besuch"
+	word
+		`Du bist auf <planet>, aber nicht die ganze Ladung ist im System. Warte besser auf deine Begleiter, bevor du hier abliefern kannst.`
+		`<planet> ist das Ziel, doch nicht alle deine Schiffe sind schon da. Wenn der Konvoi vollständig ist, geht die Abladung schneller.`
+
+phrase "ferrum fracht bezahlt"
+	word
+		`Du lädst <cargo> ab, der Hafenmeister quittiert den Empfang, und die Überweisung über <payment> geht noch an der Rampe ein.`
+		`Die Lieferung ist angekommen. Ein müder Frachtmeister zählt nach, stempelt den Schein und überweist dir <payment>.`
+		`Die Kisten verschwinden in der Halle. Du bekommst deinen Beleg und <payment> auf dein Konto.`
+
+phrase "ferrum passagiere besuch"
+	word
+		`Du bist auf <planet>, aber nicht alle Passagiere sind im System. Warte besser auf deine Begleiter, bevor du sie aussteigen lässt.`
+
+phrase "ferrum passagiere bezahlt"
+	word
+		`Deine Passagiere (<passengers>) steigen aus, einer nickt dir zu, und <payment> werden dir gutgeschrieben.`
+		`Du verabschiedest dich von deinen Gästen (<passengers>) und bekommst <payment> für die Fahrt.`
+
+phrase "ferrum kopfgeld erledigt"
+	word
+		`Der Gesuchte ist erledigt. Kurz darauf trifft eine Meldung der Behörde ein: Das Kopfgeld über <payment> wurde angewiesen.`
+		`Das Wrack treibt ruhig davon. Du meldest den Abschuss, und die Prämie über <payment> wird dir überwiesen.`
+
+mission "FERRUM Fracht (kurz)"
+	name "Lieferung nach <planet>"
+	description "Liefere <cargo> nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	cargo random 5 2 .1
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 1 2
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Passagiere (kurz)"
+	name "Passagiere nach <planet>"
+	description "Bring <fare> nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	passengers 1 10 .9
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 1 2
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum passagiere besuch"
+	on complete
+		payment
+		payment 800
+		dialog phrase "ferrum passagiere bezahlt"
+
+mission "FERRUM Fracht (mittel)"
+	name "Lieferung nach <planet>"
+	description "Liefere <cargo> nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	cargo random 8 3 .1
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 3 5
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Passagiere (mittel)"
+	name "Passagiere nach <planet>"
+	description "Bring <fare> nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	passengers 1 10 .9
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 3 5
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum passagiere besuch"
+	on complete
+		payment
+		payment 1600
+		dialog phrase "ferrum passagiere bezahlt"
+
+mission "FERRUM Fracht (weit)"
+	name "Lieferung nach <planet>"
+	description "Liefere <cargo> nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	cargo random 12 4 .1
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 6 10
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Passagiere (weit)"
+	name "Passagiere nach <planet>"
+	description "Bring <fare> nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	passengers 1 10 .9
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 6 10
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum passagiere besuch"
+	on complete
+		payment
+		payment 3000
+		dialog phrase "ferrum passagiere bezahlt"
+
+mission "FERRUM Eilfracht (kurz)"
+	name "Eilige Lieferung nach <planet>"
+	description "Diese Fracht (<cargo>) wird dringend erwartet. Liefere sie bis <date> nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	deadline
+	to offer
+		random < 60
+	cargo random 6 2 .1
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 1 2
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Eilfracht (mittel)"
+	name "Eilige Lieferung nach <planet>"
+	description "Diese Fracht (<cargo>) wird dringend erwartet. Liefere sie bis <date> nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	deadline
+	to offer
+		random < 60
+	cargo random 6 2 .1
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 3 5
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Erz (mittel)"
+	name "Erzlieferung nach <planet>"
+	description "Die Schmelzen auf <destination> warten auf Schwermetall. Liefere <cargo> bis <date>. Bezahlung: <payment>."
+	repeat
+	job
+	deadline
+	cargo "Heavy Metals" 10 4 .1
+	source
+		government "INDEPENDENT MINERS"
+	destination
+		distance 2 6
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Erz (weit)"
+	name "Weite Erzlieferung nach <planet>"
+	description "Eine große Ladung Schwermetall (<cargo>) soll nach <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	cargo "Heavy Metals" 15 5 .1
+	source
+		government "INDEPENDENT MINERS"
+	destination
+		distance 5 10
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		payment 2000
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Bergungsgut (mittel)"
+	name "Bergungsgut nach <planet>"
+	description "Die SALVAGE GUILD schickt <cargo> an <destination>. Bezahlung: <payment>."
+	repeat
+	job
+	cargo Industrial 8 3 .1
+	source
+		government "SALVAGE GUILD"
+	destination
+		distance 2 6
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Proben (mittel)"
+	name "Proben nach <planet>"
+	description "Das RESEARCH COLLECTIVE braucht <cargo> auf <destination>, möglichst schnell und ohne Erschütterung. Bezahlung: <payment>."
+	repeat
+	job
+	deadline
+	to offer
+		random < 70
+	cargo Electronics 4 2 .1
+	source
+		government "RESEARCH COLLECTIVE"
+	destination
+		distance 2 6
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Medizin (kurz)"
+	name "Medizin nach <planet>"
+	description "<cargo> werden auf <destination> dringend gebraucht. Liefere sie bis <date>. Bezahlung: <payment>."
+	repeat
+	job
+	deadline
+	to offer
+		random < 60
+	cargo Medical 5 3 .1
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	destination
+		distance 1 4
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		payment 500
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Luxusgut (mittel)"
+	name "Luxusgüter nach <planet>"
+	description "Eine Kiste <cargo> geht nach <destination>. Sei vorsichtig, der Empfänger zahlt gut: <payment>."
+	repeat
+	job
+	to offer
+		random < 50
+	cargo "Luxury Goods" 3 2 .1
+	source
+		government "KARDOX AUTHORITY" "FRONTIER TRADERS"
+	destination
+		distance 2 7
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS"
+	on visit
+		dialog phrase "ferrum fracht besuch"
+	on complete
+		payment
+		payment 1500
+		dialog phrase "ferrum fracht bezahlt"
+
+mission "FERRUM Kopfgeld (Raeuber)"
+	name "Gesuchter Räuber bei <system>"
+	description "Ein kleiner Räuber namens <npc> überfällt Händler in der Nähe von <system>. Schalte ihn bis <day> aus. Prämie: <payment>."
+	repeat
+	job
+	deadline 14
+	"apparent payment" 30000
+	to offer
+		random < 55
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	npc kill
+		government "PIRATE CLANS"
+		personality staying marked target tracked
+		system
+			distance 1 4
+			not government "KARDOX AUTHORITY" "SECURITY DIRECTORATE"
+		fleet "FERRUM Piraten Raeuber"
+		dialog phrase "ferrum kopfgeld erledigt"
+		on kill
+			payment 30000
+			fail
+
+mission "FERRUM Kopfgeld (Pirat)"
+	name "Gesuchter Pirat bei <system>"
+	description "Der Pirat <npc> bedroht seit Wochen die Routen bei <system>. Schalte ihn bis <day> aus. Prämie: <payment>."
+	repeat
+	job
+	deadline 14
+	"apparent payment" 80000
+	to offer
+		"combat rating" > 8
+		random < 55
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	npc kill
+		government "PIRATE CLANS"
+		personality staying marked target tracked
+		system
+			distance 2 6
+			government "PIRATE CLANS"
+		fleet "FERRUM Piraten"
+		dialog phrase "ferrum kopfgeld erledigt"
+		on kill
+			payment 80000
+			fail
+
+mission "FERRUM Kopfgeld (Verband)"
+	name "Gesuchter Piratenverband bei <system>"
+	description "Ein schwerer Verband unter <npc> plündert Konvois bei <system>. Schalte ihn bis <day> aus. Prämie: <payment>."
+	repeat
+	job
+	deadline 14
+	"apparent payment" 220000
+	to offer
+		"combat rating" > 25
+		random < 45
+	source
+		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+	npc kill
+		government "PIRATE CLANS"
+		personality staying marked target tracked
+		system
+			distance 3 8
+			government "PIRATE CLANS"
+		fleet "FERRUM Piraten Schwer"
+		dialog phrase "ferrum kopfgeld erledigt"
+		on kill
+			payment 220000
+			fail

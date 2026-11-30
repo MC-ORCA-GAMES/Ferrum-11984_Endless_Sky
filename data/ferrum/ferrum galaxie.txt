@@ -1,0 +1,70 @@
+# GENERIERT von tools/ferrum_galaxie_bauen.py - nicht von Hand aendern.
+# Hintergrund-Kacheln und Regionsnamen der FERRUM-Karte (Zeichnung unter der Karte, skaliert mit dem Zoom).
+
+galaxy "FERRUM Galaxie 1"
+	pos -6250 -1350
+	sprite "ui/ferrum/galaxie 1"
+
+galaxy "FERRUM Galaxie 2"
+	pos -3550 -1350
+	sprite "ui/ferrum/galaxie 2"
+
+galaxy "FERRUM Galaxie 3"
+	pos -6250 1350
+	sprite "ui/ferrum/galaxie 3"
+
+galaxy "FERRUM Galaxie 4"
+	pos -3550 1350
+	sprite "ui/ferrum/galaxie 4"
+
+galaxy "label ferrum amboss-guertel"
+	pos -4496 516
+	sprite "label/ferrum/amboss-guertel"
+
+galaxy "label ferrum aschenkrone"
+	pos -4031 1409
+	sprite "label/ferrum/aschenkrone"
+
+galaxy "label ferrum der-abgrund"
+	pos -3306 -613
+	sprite "label/ferrum/der-abgrund"
+
+galaxy "label ferrum dunkelwald"
+	pos -4281 -1087
+	sprite "label/ferrum/dunkelwald"
+
+galaxy "label ferrum essenfeld"
+	pos -4939 -721
+	sprite "label/ferrum/essenfeld"
+
+galaxy "label ferrum glutbank"
+	pos -5794 -939
+	sprite "label/ferrum/glutbank"
+
+galaxy "label ferrum hellmark"
+	pos -5624 182
+	sprite "label/ferrum/hellmark"
+
+galaxy "label ferrum kardox-mark"
+	pos -4988 23
+	sprite "label/ferrum/kardox-mark"
+
+galaxy "label ferrum kupferdrift"
+	pos -5195 1395
+	sprite "label/ferrum/kupferdrift"
+
+galaxy "label ferrum rostsaum"
+	pos -3573 388
+	sprite "label/ferrum/rostsaum"
+
+galaxy "label ferrum schlackenfeld"
+	pos -6364 78
+	sprite "label/ferrum/schlackenfeld"
+
+galaxy "label ferrum sternenfriedhof"
+	pos -6520 1029
+	sprite "label/ferrum/sternenfriedhof"
+
+galaxy "label ferrum todessaum"
+	pos -5831 -1640
+	sprite "label/ferrum/todessaum"

@@ -1,0 +1,7 @@
+# Nebel-Hintergrund (haze) aus dem FERRUM-Galaxiehimmel
+
+**Was:** Endless Sky zeichnet pro System ein flaches Nebelbild ("haze") hinter die Sterne (16 gedrehte Kopien, Parallaxe). Echte Skyboxen gehen nicht (Draufsicht, kein Rundumhimmel). Darum rechnet `tools/ferrum_haze_bauen.py` aus dem Generator des Mutterspiels (`esg-material/galaxiehimmel/ferrum_galaxiehimmel.html`) **pro Region ein Bild** (13 Stueck): Beobachter = Kartenmitte-naechstes System, Blick mit der meisten Farbe, ohne Sterne, Helligkeit -> Alpha, weicher runder Rand.
+**Daten:** `ferrum_import.py` schreibt `haze "ferrum haze/<region>"` in jedes System (`HAZE_AN = False` schaltet es ab). Bilder: `images/ferrum haze/<region>.png` (Zip `ferrum_haze.zip`, in den Projektordner entpacken).
+**Einstellungen (30.11.):** Dein Code steht in `tools/haze_einstellung.txt` (neb 3, mw 3, ex 0.5, nf 2.5, ohne Sterne); `haze-bauen.bat` = Doppelklick, rechnet alles neu (`--code`). Die mitgelieferten Bilder sind damit gerechnet.
+**Aufruf:** `python tools/ferrum_haze_bauen.py [--size 768] [--neu] [--mw/--neb/--ex/--staerke/--maxalpha]` (braucht playwright+chromium, pillow, numpy; vorhandene Bilder werden uebersprungen, `--neu` rechnet neu).
+**30.11. Nutzer: zu hell -> Standard jetzt `--staerke .9 --maxalpha .25`; mitgelieferte Bilder: Alpha halbiert.** **Stand:** gebaut, Vorschau sieht nach weichen Farbwolken aus (eher pastellig/milchig). **Im Spiel NICHT gesehen**, kein Neubau der EXE noetig. Wenn zu hell: `--maxalpha`/`--staerke` kleiner; zu bunt: `--neb` kleiner; dann `--neu`.

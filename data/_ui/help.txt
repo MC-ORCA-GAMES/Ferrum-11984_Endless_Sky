@@ -1,0 +1,216 @@
+# Copyright (c) 2016 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+
+help "bank"
+	`Das ist die Bank. Hier kannst du neue Hypotheken aufnehmen, sofern dein Einkommen und deine Kredithistorie es erlauben. Die Bank ist außerdem ein guter Ort, um einen Überblick über deine täglichen Ausgaben zu bekommen: Hypothekenraten, Gehälter der Crew usw.`
+	`Wenn du eine Hypothek früher abzahlst, zahlst du weniger Zinsen an die Bank. Manchmal ist es aber klüger, das Geld stattdessen in ein größeres Schiff zu stecken, das dir mehr Einkommen bringt.`
+
+help "bank advanced"
+	`Wenn du bei der Bank einen Betrag eingibst, kannst du eine genaue Zahl eintippen oder die Kürzel K, M, B und T für Tausend, Millionen, Milliarden und Billionen benutzen. Zum Beispiel zählt die Eingabe "100k" als 100.000 Credits.`
+	`Gibst du mehr ein, als du oder die Bank zur Verfügung haben, wird automatisch der größtmögliche Wert genommen. Gibst du zum Beispiel "1m" ein, um einen Kredit über 100.000 Credits abzuzahlen, wird nur der Kredit komplett getilgt, ohne dass du etwas drauflegst, solange du genug Credits hast.`
+
+help "dead"
+	`Oje! Du bist gerade gestorben. Das Universum kann für neue Kapitäne ein gefährlicher Ort sein!`
+	`Zum Glück wird dein Spiel jedes Mal automatisch gespeichert, wenn du einen Planeten verlässt. Um deinen letzten Spielstand zu laden, drücke <Show main menu>, um zum Hauptmenü zurückzukehren, und klicke dann auf "Manage Pilots" (Piloten verwalten) und "Enter Ship" (Schiff betreten).`
+
+help "disabled"
+	`Dein Schiff wurde gerade außer Gefecht gesetzt! Bevor ein feindliches Schiff dir den Rest gibt, solltest du jemanden finden, der dir hilft.`
+	`Drücke <Select next ship>, um alle Schiffe in diesem System der Reihe nach durchzugehen. Hast du ein freundliches Schiff ausgewählt, drücke <Talk to selected ship>, um es anzufunken. Dann kannst du um Hilfe bitten, und das Schiff kommt herüber und flickt dich wieder zusammen.`
+	`Falls das Schiff, das dich außer Gefecht gesetzt hat, noch in der Nähe ist, musst du es vielleicht zuerst anfunken und bestechen, damit es dich in Ruhe lässt.`
+
+help "hiring"
+	`Zusätzliche Crew anzuheuern lohnt sich nur, wenn du vorhast, feindliche Schiffe zu kapern. Jedes Crewmitglied außer dir selbst bekommt 100 Credits pro Tag. Größere Schiffe brauchen mehr als ein Crewmitglied, aber beim Kauf heuerst du automatisch die Mindestzahl an.`
+	`Crewmitglieder nehmen Platz weg, der sonst für Passagiere genutzt werden könnte.`
+
+help "jobs"
+	`Aufträge anzunehmen ist ein sicherer Weg, Geld zu verdienen. Besondere Missionen werden im Raumhafen angeboten, alltäglichere Aufträge hängen an der Auftragstafel (Job Board). Die meisten besonderen Missionen werden nur einmal angeboten: Wenn du eine ablehnst, bekommst du sie nicht noch einmal.`
+	`Die Bezahlung hängt davon ab, wie weit du reisen musst und wie viel du transportierst. Aufträge mit Zeitlimit zahlen extra, aber wenn du die Frist verpasst, bekommst du nichts.`
+	`Wenn du dir einen Ruf als guter Kämpfer erarbeitest, werden neue Aufträge verfügbar, zum Beispiel Konvoi-Begleitung und Kopfgeldjagd.`
+
+help "lost 1"
+	`Hier draußen ist nichts. Der einzige Weg zu einem anderen Sternensystem führt durch den Hyperraum. Solange dir der Treibstoff nicht ausgegangen ist, kannst du mit <Initiate hyperspace jump> springen. Um das Zielsystem zu wählen, öffne die Karte mit <View star map>.`
+	`Du kannst jederzeit mit <Show main menu> zum Hauptmenü zurückkehren. Alle Tastenbelegungen kannst du in den Einstellungen (Preferences) ansehen und ändern.`
+
+help "lost 2"
+	`Du scheinst dich verirrt zu haben. Das Universum ist groß und kompliziert, und hier draußen nimmt dich niemand an die Hand. Sieh dir am besten die Tastenbelegung an (drücke <Show main menu>, um das Hauptmenü zu öffnen, und klicke dann auf "Preferences"), um herauszufinden, was los ist. Es gibt außerdem ein Handbuch mit viel mehr Informationen. Gehe dazu auf endless-sky.github.io und klicke auf "Manual".`
+
+help "lost 3"
+	`Die Leere zwischen den Sternen ist kalt und still. Dein Schiff, eine winzige Oase der Wärme, treibt allein hier draußen, nur beleuchtet vom fernen Licht kalter, gleichgültiger Sonnen. Die Entfernungen zwischen den Sternen sind gewaltig, mehr als der menschliche Geist fassen kann. Du könntest dein ganzes Leben hier draußen treiben und nie einen anderen Stern erreichen.`
+	`Oder du drückst <Initiate hyperspace jump> und benutzt deinen Hyperantrieb. Damit kommst du viel schneller ans Ziel.`
+
+help "lost 4"
+	`Hier draußen im endlosen Himmel hast du die Freiheit, mit deinem winzigen neuen Raumschiff zu tun, was du willst. Werde Kapitän einer Handelsflotte. Oder Kopfgeldjäger. Entdecke fremdartige außerirdische Gesellschaften und mächtige neue Technik.`
+	`Oder du treibst einfach weiter hier im leeren Raum. Falls du diese Nachrichten nicht alle ignoriert hast, weißt du schon, dass du in ein anderes Sternensystem springen kannst: Wähle es auf der Karte aus (die du mit <View star map> öffnest), schließe die Karte und drücke <Initiate hyperspace jump>.`
+
+help "lost 5"
+	`Das Summen deines Triebwerks ist das einzige Geräusch. Je weiter du dich von der Mitte dieses Sternensystems entfernt hast, desto seltener hört man sogar das gelegentliche Ticken winziger Meteoriten an der Hülle, jetzt ist auch das verstummt. Der tiefe Weltraum ist völlig still und seltsam schön. Ein anderer Kapitän würde sich hier vielleicht langweilen, aber du fühlst dich zufrieden und im Frieden.`
+	`Oder du bist einfach richtig, richtig schlecht darin, herauszufinden, wie man dieses Spiel spielt.`
+
+help "lost 6"
+	`Du gleitest immer tiefer in die zenartige Ruhe des Weltraums. Das Tao, das ausgesprochen werden kann, ist nicht das wahre Tao. Das Spiel, das gespielt werden muss, ist nicht das wahre Spiel. Du lässt alles Verlangen los: den Wunsch, <Show main menu> zu drücken und in den Einstellungen nachzusehen, wie du dein Schiff steuerst. Den Wunsch, mit <View star map> die anderen Orte zu sehen, zu denen du reisen kannst. Du gibst sogar den Wunsch auf, <Initiate hyperspace jump> zu drücken und in irgendeine Richtung zu springen, in die du gerade schaust. Die Erleuchtung schwebt am Rand deines Bewusstseins, so nah, dass du sie fast greifen kannst.`
+
+# Note to future proofreaders: "vasty nothingness" is a reference to Firefly, see http://signal.serenityfirefly.com/mmx/segment/view.php/2253
+help "lost 7"
+	`Die Leere flüstert deiner Seele ihr Geheimnis zu: Im Weltraum, sagt sie, geht es nicht um Laser oder Explosionen. Es geht nicht darum, Weltraumpiraten zu bekämpfen oder die Galaxis zu retten. Nein, die wahre Botschaft der Leere ist die völlige Einsamkeit, die du hier im Treiben gefunden hast: ein winziger Fleck Wärme, unbedeutend neben dem gewaltigen Nichts zwischen den Sternen und den Billionen über Billionen Seelen stolzer Menschen und undurchschaubarer Außerirdischer, denen du nie begegnen wirst.`
+	`Die innere Stimme, die dich drängt, irgendetwas zu tun, nur nicht weiter hier zu treiben, verstummt...`
+
+help "map"
+	`Diese Karte zeigt alle Sternensysteme, die du kennst, und die Hyperraum-Verbindungen zwischen ihnen. Du kannst auf der Karte eine Route planen, indem du auf das Zielsystem klickst. Um zu diesem System zu springen, schließe die Karte und drücke <Initiate hyperspace jump>.`
+	`Mit F kannst du die Karte nach einem bestimmten System oder Planeten durchsuchen.`
+
+help "map advanced"
+	`Je mehr du von der Galaxis erkundest, desto mächtiger wird die Sternenkarte. Ein Klick auf ein entferntes System plant automatisch die schnellste Route dorthin. Mit Umschalt+Klick auf Systeme planst du eine Route zwischen ihnen, mit Strg+Klick wählst du ein System aus, ohne eine Route dorthin festzulegen.`
+	`Die Karte hat viele weitere nützliche Modi. Klicke auf eine der Schaltflächen unten rechts, um mehr zu erfahren.`
+
+help "map advanced ports"
+	`Die Häfen-Ansicht (Ports) zeigt dir, wo Systeme mit Raumhäfen liegen, und dazu jede Menge weitere Informationen. Ein Klick auf den Systemnamen, die Regierung des Systems, die Zeilen unter dem Namen jedes Planeten oder eine Handelsware färbt die Karte anders ein. Die Farbbedeutung siehst du rechts am Bildschirmrand.`
+	`Ein Klick auf den Namen eines Planeten oder auf einen Planeten in der Orbit-Karte rechts zeigt die Beschreibung des Planeten, falls du ihn schon besucht hast. Ein Klick auf einen Planeten in der Orbit-Karte weist außerdem deinen Autopiloten an, nach der Ankunft in diesem System am Ende deiner Sprungroute auf diesem Planeten zu landen.`
+	`Ein Rechtsklick auf einen Ort in der Orbit-Karte schickt deine Begleitschiffe an diesen Ort im gewählten System.`
+
+help "map advanced shops"
+	`Die Karten für Werft und Ausrüster zeigen jeweils die Schiffe und Ausrüstungsteile, die auf allen Planeten verkauft werden, die du schon gesehen hast. Schiffe und Ausrüstung sind in Kategorien eingeteilt, die du durch Klick auf den Kategorienamen zuklappen kannst. Mit Umschalt+Klick auf einen Kategorienamen klappst du alle Kategorien auf einmal zu oder auf.`
+	`Jedes Schiff und jedes Ausrüstungsteil kann angeklickt werden, dann siehst du seine Werte, und alle Planeten, auf denen es verkauft wird, werden hervorgehoben. Mit Umschalt+Klick auf ein weiteres Schiff oder Teil, wenn du schon eines ausgewählt hast, werden die Werte nebeneinander mit dem zuvor gewählten angezeigt.`
+	`Mit F kannst du die Werft- und Ausrüsterkarten nach einem bestimmten Schiff oder Ausrüstungsteil durchsuchen.`
+
+help "map advanced stars"
+	`Der Sternenmodus zeigt die Sterne auf der Systemkarte. Du kannst ihn auch mit T einschalten. Die Sterne in einem System bestimmen, wie viel Sonnenenergie und Sonnenwind für Solarkollektoren bzw. Staustrahl-Sammler (Ramscoops) zur Verfügung stehen.`
+
+help "map advanced danger"
+	`Die Galaxis kann ein gefährlicher Ort sein! Piraten überfallen manche Systeme häufiger oder stärker als andere, und ein schlecht geschützter Konvoi lockt sie in vielen Systemen an. Um die relative Gefahr verschiedener Systeme einzuschätzen, klicke auf das Warnsymbol neben dem Systemnamen.`
+
+help "multiple ships"
+	`Jetzt, wo du mehr als ein Schiff hast, kannst du die Schiffe deiner Flotte per Klicken und Ziehen in der Werft, beim Ausrüster oder im Pilotenfenster umsortieren, solange du gelandet bist. Das erste Schiff in der Liste ist dein Flaggschiff.`
+	`Du kannst Begleitschiffe im Pilotenfenster auch "parken".`
+
+help "shop with multiple ships"
+	`Wenn du mehrere ähnliche Schiffe deiner Flotte auf einmal auswählen willst, doppelklicke auf eines davon. Andere Schiffe vom selben Modell mit derselben Ausrüstung werden dann zur Auswahl hinzugefügt.`
+
+help "player info"
+	`Das Pilotenfenster enthält viele Informationen über deinen Piloten, darunter Vermögen, Kampfrang, Gehalt und Lizenzen.`
+	`Es enthält außerdem eine Liste aller Schiffe, die du besitzt. Klicke auf ein Schiff und dann auf den Reiter für Schiffsinfos, oder doppelklicke darauf, um mehr Informationen zu diesem Schiff zu sehen.`
+	`Das Logbuch deines Piloten und deine laufenden Missionen erreichst du über die Schaltflächen unter dem Fenster.`
+	`Das Pilotenfenster kannst du jederzeit mit <View player info> öffnen, auch mitten im Flug. Einige Funktionen sind aber nur im gelandeten Zustand verfügbar.`
+
+help "fleet management"
+	`Du kannst auf die Spaltenköpfe klicken, um deine Flotte vorübergehend zu sortieren. Um diese Reihenfolge dauerhaft zu machen, drücke die Schaltfläche "Save Order".`
+	`Du kannst Schiffe auch parken, indem du sie auswählst und "Park" drückst, oder mit "Park Local" oder "Park All". Geparkte Schiffe starten nicht, folgen dir nicht und kosten kein Crew-Gehalt. Mitten im Flug kannst du Schiffe weder parken noch wieder freigeben.`
+
+help "ship info"
+	`Im Reiter für Schiffsinfos kannst du jederzeit detaillierte Informationen über die Schiffe deiner Flotte ansehen. Dazu gehört alles, was du auch in der Werft oder beim Ausrüster sehen könntest, sowie die Fracht und die Passagiere auf jedem Schiff.`
+	`Schiffe kannst du in diesem Fenster umbenennen, indem du auf den Schiffsnamen klickst. Solange du auf einem Planeten gelandet bist, kannst du die Anordnung von Geschützen und Türmen ändern, indem du den Namen einer Waffe auf einen anderen Geschütz- oder Turmplatz ziehst. Im Flug kannst du einzelne Frachtstücke abwerfen, indem du auf den Namen der Fracht klickst.`
+
+help "multiple ship controls"
+	`Sobald du im Weltraum mehrere eigene Schiffe hast, kannst du diesen Begleitschiffen Befehle geben. Befehle gehen an alle ausgewählten Begleitschiffe, oder, wenn keines ausgewählt ist, an alle. Begleitschiffe wählst du aus, indem du sie im Weltraum anklickst, auf das Schiffssymbol unten links im Bildschirm klickst oder im Weltraum einen Rahmen um eine Gruppe aufziehst. Die Tasten für die Begleiterbefehle findest du in den Einstellungen.`
+	`Begleitschiffe kannst du auch mit der Maus steuern. Ein Rechtsklick auf einen leeren Punkt im Raum befiehlt ihnen, dorthin zu fliegen und die Position zu halten. Ein Rechtsklick auf ein feindliches Schiff befiehlt ihnen, das Feuer darauf zu konzentrieren, und ein Rechtsklick auf ein freundliches Ziel lässt sie ihm folgen.`
+	`Begleitschiffe kannst du in Kontrollgruppen speichern, indem du Strg+Zifferntaste drückst. Alle ausgewählten Begleitschiffe werden dann an diese Zifferntaste gebunden, und ein Druck darauf wählt die Gruppe aus.`
+	`Die Verwaltung von Schiffsgruppen geht im Flug oder in der Werft, beim Ausrüster und im Pilotenfenster.`
+
+help "fleet asteroid mining"
+	`Mit einem Asteroidenscanner und einer Flotte kannst du deine Flotte beim Abbau helfen und die abgebauten Rohstoffe einsammeln lassen.`
+	`Wenn dein Begleitschiff oder Jäger keine Waffen, aber Frachtraum hat, jagt es stattdessen abgebauten Rohstoffen hinterher, statt selbst abzubauen.`
+
+help "fleet asteroid mining shortcuts"
+	`Kurzbefehle für das Zielen auf Asteroiden:`
+	`	<Select nearest asteroid> wählt den nächsten Asteroiden aus, wenn du einen Asteroidenscanner hast.`
+	`	<Fleet: Fight my target> lässt deine Flotte den anvisierten Asteroiden abbauen.`
+	`	<Fleet: Harvest flotsam> schaltet um, ob deine Flotte versucht, Treibgut einzusammeln.`
+	``
+	`Alternatives Zielen:`
+	`	Linksklick - visiert einen Asteroiden an, ohne ihn abzubauen.`
+	`	Rechtsklick - lässt deine Flotte einem Asteroiden nachjagen und ihn abbauen.`
+
+help "fleet harvest tutorial"
+	`Du kannst deinem Begleitschiff befehlen, abgeworfene Fracht oder Asteroiden-Treibgut aufzusammeln.`
+	``
+	`<Fleet: Harvest flotsam> befiehlt deiner Flotte, Treibgut einzusammeln, wenn sie freien Frachtraum hat.`
+	``
+	`Rüste einen Asteroidenscanner aus, um mehr zu erfahren.`
+
+help "fighters transfer cargo"
+	`Wenn du in den Einstellungen "Fighters transfer cargo" aktivierst, geben Drohnen und Jäger deiner Flotte ihre Fracht an ihr Mutterschiff ab, sofern dort Platz ist. Ist der Frachtraum eines Jägers voll, kehrt er automatisch zum Mutterschiff zurück.`
+	``
+	`Drohnen und Jäger geben ihre Fracht ab, sobald sie aus irgendeinem Grund an ihrem Mutterschiff andocken.`
+
+help "try out fighters transfer cargo"
+	`Du hast ein Trägerschiff, das Jäger einsetzen kann, um abgeworfenes Material einzusammeln, wenn der Jäger Frachtraum hat.`
+	``
+	`	Aktiviere in den Einstellungen (Preferences) im Bereich Gameplay die Option "Fighters transfer cargo", um mehr zu erfahren.`
+
+help "navigation"
+	`Willkommen am Himmel! Um zu einem anderen Sternensystem zu reisen, drücke <View star map>, öffne die Karte und klicke auf das Zielsystem. Dein Hyperantrieb kann nur entlang der "Verbindungen" reisen, die auf deiner Karte eingezeichnet sind. Schließe nach der Zielwahl die Karte und drücke <Initiate hyperspace jump>, um dorthin zu springen.`
+	`Dein Schiff springt erst, wenn du die Sprungtaste loslässt. Sobald du Begleitschiffe hast, kannst du die Taste gedrückt halten, damit sie sich bereit machen, und sie dann loslassen, damit alle gleichzeitig springen.`
+	`Wenn du in einem neuen System ankommst, kannst du mit <Land on planet / station> auf jedem bewohnten Planeten dort landen.`
+	`Und keine Sorge wegen Zusammenstößen mit Asteroiden oder anderen Schiffen: Dein Schiff fliegt sicher darunter oder darüber hinweg.`
+
+help "outfitter"
+	`Hier kannst du neue Ausrüstung für dein Schiff kaufen. Dein Schiff hat nur begrenzten "Ausrüstungsplatz" (outfit space), und die meisten Teile verbrauchen etwas davon.`
+	`Manche Teile haben weitere Anforderungen. Zum Beispiel darf nur ein Teil deines Ausrüstungsplatzes für Triebwerke oder Waffen genutzt werden; das sind die "Triebwerkskapazität" (engine capacity) und die "Waffenkapazität" (weapon capacity) deines Schiffs. Geschütze und Raketenwerfer brauchen außerdem einen freien "Geschützschacht" (gun port), Türme einen freien "Turmplatz" (turret mount). Raketen kannst du außerdem nur kaufen, wenn der passende Werfer eingebaut ist.`
+	`Benutze das Mausrad oder klicke und ziehe, um die Ansicht zu scrollen.`
+	`Wie im Handels- und im Werftfenster kannst du Umschalt, Strg oder Alt gedrückt halten, um 5, 20 oder 500 Teile auf einmal zu kaufen, zu verkaufen oder zu verschieben, oder mehrere Tasten für größere Mengen.`
+	`Mit F kannst du den Ausrüster nach einem bestimmten Teil durchsuchen.`
+
+help "shipyard"
+	`Hier kannst du neue Schiffe kaufen.`
+	`Benutze das Mausrad oder klicke und ziehe, um die Ansicht zu scrollen.`
+	`Wie im Handels- und im Ausrüsterfenster kannst du Umschalt, Strg oder Alt gedrückt halten, um 5, 20 oder 500 Schiffe auf einmal zu kaufen, oder mehrere Tasten für größere Mengen.`
+	`Du kannst die Kurztasten B zum Kaufen, S zum Verkaufen des Schiffs samt Ausrüstung und R zum Verkaufen des Schiffs unter Behalt der Ausrüstung benutzen, wenn der Planet einen Ausrüster hat.`
+	`Mit F kannst du die Werft nach einem bestimmten Schiff durchsuchen.`
+
+help "cargo management"
+	`Manchmal willst du Ausrüstung direkt in deinen Frachtraum kaufen, statt sie einzubauen.`
+	`Du kannst die folgenden Kurztasten oder die Schaltflächen benutzen, um Ausrüstung zu verschieben:`
+	`- "B" zum Kaufen und Einbauen von Ausrüstung`
+	`- "S" zum Verkaufen von Ausrüstung aus Frachtraum, Planetenlager oder Schiff (in dieser Reihenfolge)`
+	`- "I" zum Einbauen von Ausrüstung aus Frachtraum und/oder Lager (in dieser Reihenfolge)`
+	`- "U" zum Ausbauen von Ausrüstung aus deinem Schiff ins Planetenlager oder zum Ausladen von Ausrüstung aus dem Frachtraum ins Planetenlager (in dieser Reihenfolge)`
+	`- "C" zum Verschieben von Ausrüstung aus dem Planetenlager und/oder vom Ausrüster (nach Bezahlung) in den Frachtraum`
+	`- "R" zum Verschieben von Ausrüstung aus deinem Frachtraum (falls dort welche ist), sonst zum Ausbauen ins Planetenlager`
+	`Ausrüstung in deinem Frachtraum kann bei jedem Ausrüster kostenlos eingebaut werden.`
+
+help "uninstalling and storage"
+	`Das Planetenlager ist nützlich, wenn du Ausrüstung zwischen Schiffen austauschen, für später aufbewahren oder einfach verschiedene Kombinationen ausprobieren willst.`
+	`Ausrüstung im Planetenlager oder im Frachtraum kann kostenlos eingebaut werden.`
+	`Wenn du ein Ausrüstungsteil bei einem Ausrüster verkaufst, kannst du es sofort zum selben Preis zurückkaufen, solange du den Planeten nicht verlässt.`
+	`Du musst dir also nicht unbedingt Sorgen machen, Ausrüstung ins Planetenlager auszubauen, wenn du Ausrüstung umbaust.`
+
+help "outfitter with multiple ships"
+	`Du kannst Ausrüstung auf mehreren Schiffen gleichzeitig verwalten. Strg+Klick auf ein Schiffssymbol fügt es deiner Auswahl hinzu. Mit Umschalt+Klick wählst du einen Bereich von Schiffen aus.`
+	`Wenn mehr als ein Schiff ausgewählt ist, kannst du Ausrüstung bei allen diesen Schiffen gleichzeitig einbauen oder entfernen. Außerdem sind alle ausgewählten Schiffe, in die das gerade gewählte Teil eingebaut ist, mit einem Zeiger neben ihrem Symbol in der Seitenleiste markiert.`
+	`Begleitschiffe kannst du in Kontrollgruppen speichern, indem du eine Zifferntaste bei gedrückter Strg-Taste drückst. Alle ausgewählten Begleitschiffe werden dann an diese Zifferntaste gebunden und können jederzeit durch erneutes Drücken wieder ausgewählt werden.`
+	`Die Verwaltung von Schiffsgruppen geht im Flug oder in der Werft, beim Ausrüster und im Pilotenfenster.`
+
+help "locked ships"
+	`Fast jedes Schiff im 31. Jahrhundert hat Schutzvorrichtungen in den Computersystemen, damit Eindringlinge es nicht kapern können. Der Schutz von Flug- und Navigationssystemen hat Umgehungen für Notfälle, aber andere Systeme wie Waffen und der Zugang zu den Passagierquartieren sind gesperrt und können nicht benutzt werden.`
+	`	Die meisten gesperrten Schiffe werden für einen Bruchteil ihres ursprünglichen Werts an Schrottplätze verkauft. Du kannst aber auch einen Spezialisten das ganze Schiff neu verkabeln lassen und es selbst fliegen. Das Umverkabeln ist allerdings nicht billig...`
+
+help "stranded"
+	`Hoppla! Dir ist gerade in einem unbewohnten Sternensystem der Treibstoff ausgegangen. Zum Glück sind andere Schiffe bereit, dir zu helfen.`
+	`Drücke <Select next ship>, um alle Schiffe in diesem System der Reihe nach durchzugehen. Hast du ein freundliches Schiff ausgewählt, drücke <Talk to selected ship>, um es anzufunken. Dann kannst du um Hilfe bitten, und wenn es Treibstoff übrig hat, fliegt es herüber und überträgt etwas auf dein Schiff. Für das andere Schiff ist das am einfachsten, wenn dein Schiff fast stillsteht.`
+
+help "trading"
+	`Das ist das Handelsfenster. Verdiene Geld, indem du Waren in einem System billig kaufst und woanders teurer verkaufst. Die Karte mit den Warenpreisen in anderen Systemen siehst du mit <View star map>. Zum Kaufen oder Verkaufen klicke auf [buy] oder [sell], oder wähle eine Zeile mit den Pfeiltasten und drücke "+" oder "-" (oder Enter und Entf).`
+	`Du kannst 5 Tonnen auf einmal kaufen, indem du Umschalt gedrückt hältst, 20 mit Strg, 500 mit Alt, oder größere Mengen, indem du zwei oder sogar alle drei Tasten zugleich hältst.`
+	`Andere Dinge in deinem Frachtraum verkaufst du mit den Schaltflächen links. "Sell Minables" verkauft Material, das von Asteroiden und anderem Weltraumschrott abgebaut wurde. "Sell Outfits" verkauft alle anderen Ausrüstungsteile im Frachtraum.`
+
+help "friendly disabled"
+	`Dieses Schiff ist außer Gefecht gesetzt und braucht deine Hilfe, um wieder flottgemacht zu werden! Wenn du <Board selected ship> drückst, fliegst du zu dem Schiff und bringst es wieder in Gang. Mach es aber nur, wenn gerade niemand versucht, dich umzubringen, sonst könntet ihr ins Kreuzfeuer geraten!`
+
+help "control ship with mouse"
+	`Du hast die Steuerung deines Schiffs mit der Maus aktiviert.`
+	``
+	`Der Bug deines Schiffs dreht sich immer zum Mauszeiger.`
+	`<Forward thrust> dient zum Schub nach vorn.`
+	`<Reverse> dient zum Rückwärtsschub.`
+	`Ein Rechtsklick feuert die Primärwaffen ab.`
+	`<Mouse turning (hold)> schaltet die Mausdrehung um, solange es gedrückt gehalten wird.`
+	`Der Befehl "hinfliegen und halten" wird vom rechten auf den mittleren Mausknopf gelegt.`

@@ -1,0 +1,9 @@
+# FERRUM Laeden (von Hand). Mining-Ausruester: gibt es an Stationen der INDEPENDENT MINERS und der SALVAGE GUILD ab Zone 1
+# (siehe shop_lines in tools/ferrum_import.py). Nur Originalausruestung, bis eigene FERRUM-Sachen da sind.
+outfitter "FERRUM Bergbau"
+	"Mining Laser"
+	"Mining Laser Turret"
+	"Asteroid Scanner"
+	"Tractor Beam"
+	"Cargo Expansion"
+	"Outfits Expansion"

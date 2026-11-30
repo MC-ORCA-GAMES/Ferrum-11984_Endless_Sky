@@ -1,0 +1,15 @@
+Music player => Musik-Player
+Music shuffle => Musik zufällig
+Previous => Zurück
+<< Previous => << Zurück
+Next >> => Weiter >>
+Play => Abspielen
+Pause => Pause
+Shuffle: on => Zufall: an
+Shuffle: off => Zufall: aus
+Playing: => Spielt:
+Paused: => Pausiert:
+Nothing is playing. => Es läuft nichts.
+The music player is off (Settings > Other). => Der Musik-Player ist aus (Einstellungen > Other).
+[Esc] close => [Esc] schließen
+[F6] back  [F7] play/pause  [F8] next  [F9] close => [F6] zurück  [F7] Pause/Play  [F8] weiter  [F9] schließen

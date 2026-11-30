@@ -1,0 +1,2176 @@
+# Copyright (c) 2016 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+
+# Fleet management:
+tip "parked"
+	`(geparkt)`
+
+
+# Ship tooltips:
+
+## Ship info:
+tip "ship: model:"
+	`Das Modell dieses Schiffs.`
+
+tip "ship: category:"
+	`Die Kategorie, zu der das Modell dieses Schiffs gehört.`
+
+tip "ship: license:"
+	`Eine Lizenz, die zum Kauf dieses Schiffs nötig ist.`
+	`Lizenzen können unter Umständen separat gekauft oder durch das Erfüllen bestimmter Aufgaben verdient werden.`
+
+tip "ship: This ship will sell for:"
+	`Eine Aufschlüsselung des Werts dieses Schiffs.`
+
+tip "ship: empty hull:"
+	`Der Preis, für den dieses Schiff selbst ohne eingebaute Ausrüstung verkauft würde.`
+
+tip "ship:   + outfits:"
+	`Der Preis, für den die gesamte Ausrüstung dieses Schiffs verkauft würde.`
+
+tip "ship: cost:"
+	`Der gesamte Credit-Wert dieses Schiffs.`
+	`Gegenstände verlieren mit der Zeit an Wert. Wenn du heute gebrauchte Gegenstände verkauft hast, kannst du sie zum selben Preis zurückkaufen.`
+
+tip "ship: rewiring cost:"
+	`Die Kosten für das Neuverkabeln dieses Schiffs. Durch das Neuverkabeln werden alle Systeme des Schiffs freigeschaltet.`
+
+tip "ship: fleet cost:"
+	`Wie viel dieses Schiff von deiner Flottenkapazität belegt. Dein Flaggschiff und geparkte Begleitschiffe zählen nicht zur Kapazität. Im gelandeten Zustand darfst du die Kapazität überschreiten, kannst dann aber nicht starten.`
+
+tip "ship: shields:"
+	`Gesamte Schildstärke.`
+	`Die meisten Waffen können deine Hülle erst beschädigen, wenn die Schilde aufgebraucht sind. Manche Waffeneffekte, etwa Hitzeschaden, werden schlimmer, sobald die Schilde unten sind.`
+
+tip "ship: shields (charge):"
+	`Gesamte Schildstärke und Regenerationsrate pro Sekunde.`
+	`Die meisten Waffen können deine Hülle erst beschädigen, wenn die Schilde aufgebraucht sind. Manche Waffeneffekte, etwa Hitzeschaden, werden schlimmer, sobald die Schilde unten sind.`
+
+tip "ship: hull:"
+	`Gesamte Hüllenstärke.`
+	`Schiffe mit höherer Hüllenstärke können im Verhältnis zu ihrer Gesamtstärke mehr Schaden einstecken, bevor sie außer Gefecht sind: Die kleinsten Schiffe fallen aus, wenn ihre Hüllenstärke unter etwa 45 % sinkt, sehr große Schiffe erst bei etwa 10 %.`
+
+tip "ship: hull (repair):"
+	`Gesamte Hüllenstärke und Reparaturrate pro Sekunde.`
+	`Schiffe mit höherer Hüllenstärke können im Verhältnis zu ihrer Gesamtstärke mehr Schaden einstecken, bevor sie außer Gefecht sind: Die kleinsten Schiffe fallen aus, wenn ihre Hüllenstärke unter etwa 45 % sinkt, sehr große Schiffe erst bei etwa 10 %.`
+
+tip "ship: disabled at:"
+	`Sinkt die Hüllenintegrität dieses Schiffs unter diesen Wert, ist es außer Gefecht. Außer Gefecht gesetzte Schiffe verlieren jede Funktion; andere Schiffe können sie reparieren oder entern, um sie zu plündern oder zu kapern.`
+	`Schiffe mit höherer Hüllenstärke können im Verhältnis zu ihrer Gesamtstärke mehr Schaden einstecken, bevor sie außer Gefecht sind: Die kleinsten Schiffe fallen aus, wenn ihre Hüllenstärke unter etwa 45 % sinkt, sehr große Schiffe erst bei etwa 10 %.`
+
+tip "ship: mass:"
+	`Masse in Tonnen.`
+	`Je höher die Masse eines Schiffs, desto langsamer dreht und beschleunigt es bei gleichen Triebwerken, und desto höher ist seine maximale Hitze vor der Überhitzung.`
+
+tip "ship: mass with no cargo:"
+	`Masse dieses Schiffs ohne Fracht und Jäger.`
+	`Je höher die Masse eines Schiffs, desto langsamer dreht und beschleunigt es bei gleichen Triebwerken, und desto höher ist seine maximale Hitze vor der Überhitzung.`
+
+tip "ship: cargo space:"
+	`Tonnen an Fracht (Waren, Missionsfracht und geplünderte Ausrüstung), die dieses Schiff transportieren kann.`
+
+tip "ship: required crew / bunks:"
+	`Crewmitglieder, die zum Betrieb dieses Schiffs nötig sind, und die Gesamtzahl der verfügbaren Kojen. Zusätzliche Kojen können für Passagiere oder zusätzliche Crew genutzt werden.`
+
+tip "ship: fuel:"
+	`Der aktuelle Treibstoffvorrat dieses Schiffs. Ein normaler Hyperantriebssprung verbraucht 100 Treibstoff.`
+
+tip "ship: fuel capacity:"
+	`Die Treibstoffmenge, die dieses Schiff fassen kann. Ein normaler Hyperantriebssprung verbraucht 100 Treibstoff. Treibstoff wird kostenlos aufgefüllt, wenn du auf einem bewohnten Planeten landest.`
+
+tip "ship: movement:"
+	`Wie schnell dieses Schiff beschleunigen und drehen kann.`
+
+tip "ship: movement (full - no cargo):"
+	`Wie schnell dieses Schiff beschleunigen und drehen kann, wenn der Frachtraum voll ist, im Vergleich zu leer.`
+
+tip "ship: max speed:"
+	`Die Höchstgeschwindigkeit dieses Schiffs mit Schubtriebwerken. Der Effekt von Nachbrennern ist nicht eingerechnet, es sei denn, es sind keine normalen Schubtriebwerke eingebaut.`
+
+tip "ship: acceleration:"
+	`Wie schnell dieses Schiff Geschwindigkeit aufbaut. Je höher die Masse eines Schiffs (einschließlich Fracht und mitgeführter Jäger), desto langsamer beschleunigt es.`
+
+tip "ship:     w/ afterburner:"
+	`Bewegung, wenn sowohl die Haupttriebwerke als auch die Nachbrenner aktiv sind.`
+
+tip "ship:     reversed:"
+	`Bewegung mit den Rückwärtstriebwerken.`
+
+tip "ship: turning:"
+	`Drehrate in Grad pro Sekunde. Je höher die Masse eines Schiffs (einschließlich Fracht und mitgeführter Jäger), desto langsamer dreht es.`
+
+tip "ship: outfit space free:"
+	`Tonnen an Platz, den dieses Schiff für Ausrüstung hat (einschließlich Waffen und Triebwerken).`
+
+tip "ship:     weapon capacity:"
+	`Tonnen an Waffen, die dieses Schiff aufnehmen kann. (Zum Einbau einer Waffe muss außerdem genug Gesamt-Ausrüstungsplatz frei sein.)`
+
+tip "ship:     engine capacity:"
+	`Tonnen an Triebwerken, die dieses Schiff aufnehmen kann. (Zum Einbau eines Triebwerks muss außerdem genug Gesamt-Ausrüstungsplatz frei sein.)`
+
+tip "ship: gun ports free:"
+	`Wie viele Geschütze dieses Schiff aufnehmen kann. Das umfasst die meisten Raketen und Sekundärwaffen, die geradeaus nach vorn feuern.`
+
+tip "ship: turret mounts free:"
+	`Wie viele Türme auf diesem Schiff montiert werden können. Türme feuern in Richtung des aktuell gewählten Ziels, statt wie Geschütze geradeaus nach vorn.`
+
+tip "ship: fighter bays:"
+	`Die Anzahl der Schiffe aus der Kategorie "Fighter" (Jäger), die dieses Schiff tragen kann.`
+
+tip "ship: drone bays:"
+	`Die Anzahl der Schiffe aus der Kategorie "Drone" (Drohne), die dieses Schiff tragen kann.`
+
+
+## Ship heat and energy summary fields:
+tip "ship: idle:"
+	`Pro Sekunde erzeugte Energie und Hitze, wenn dieses Schiff im Leerlauf ist, also keine Waffen abfeuert, sich nicht bewegt und keine anderen Systeme nutzt.`
+
+tip "ship: moving:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff dreht und Schub gibt. Enthält die Kosten für einen eingebauten Nachbrenner, oder die Kosten für Rückwärtsschub, falls diese höher sind als die für Vorwärtsschub. Das kommt zum "Leerlauf"-Wert hinzu.`
+
+tip "ship: thrusting:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff Schub gibt. Das kommt zum "Leerlauf"-Wert hinzu.`
+
+tip "ship: reversing:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff die Rückwärtstriebwerke nutzt. Das kommt zum "Leerlauf"-Wert hinzu.`
+
+tip "ship: afterburner:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff seinen Nachbrenner nutzt. Das kommt zum "Leerlauf"-Wert hinzu.`
+
+tip "ship: turning:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff dreht. Das kommt zum "Leerlauf"-Wert hinzu.`
+
+tip "ship: firing:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff alle Waffen abfeuert. Das kommt zum "Leerlauf"-Wert hinzu. Beachte: Waffen können im Moment des Feuerns mehr Energie oder Hitze verbrauchen oder erzeugen als hier angegeben; dies ist der Durchschnittswert über die Zeit.`
+
+tip "ship: shields / hull:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff gleichzeitig Schilde auflädt und die Hülle repariert. Das kommt zum "Leerlauf"-Wert hinzu.`
+
+tip "ship: repairing hull:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff die Hülle repariert. Das kommt zum "Leerlauf"-Wert hinzu.`
+
+tip "ship: charging shields:"
+	`Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff seine Schilde auflädt. Das kommt zum "Leerlauf"-Wert hinzu.`
+
+tip "ship: net change:"
+	`Die Summe der oben genannten Energie- und Hitzewerte pro Sekunde. Das ist der schlimmste Fall, wenn alle möglichen Systeme gleichzeitig aktiv sind.`
+
+tip "ship: capacity:"
+	`Energiekapazität erlaubt einem Schiff, vorübergehend mehr Energie zu ziehen, als es erzeugt, und lässt sich durch den Einbau von Batterien erhöhen.`
+	`Hitzekapazität ist die höchste Hitzeerzeugung, bei der dein Schiff auf Dauer nicht überhitzt; sie hängt von der Masse des Schiffs ab. Ist der Wert der "Nettoänderung" bei Hitze größer als dieser Wert, kann sich das Schiff selbst überhitzen. Waffen mit hoher Hitze pro Schuss können dich auch überhitzen, wenn die "Nettoänderung" unter der Hitzekapazität liegt.`
+
+tip "ship: surge:"
+	`Diesem Schiff fehlt ein Energiespeicher. Das ist daher die größte Energiemenge, die ein System dieses Schiffs in einem einzigen Augenblick ziehen kann, etwa für einen einzelnen Waffenschuss. Systeme, die zum Aktivieren mehr Energie brauchen, sind unbenutzbar.`
+
+
+## Outfit categories:
+tip "ship: Guns:"
+	`Waffen, die fest montiert sind (sie feuern in Blickrichtung deines Schiffs) und keine Munition brauchen.`
+
+tip "ship: Turrets:"
+	`Waffen, die in jede Richtung feuern können und dein aktuell gewähltes Ziel verfolgen.`
+
+tip "ship: Secondary Weapons:"
+	`Waffen, die Munition brauchen (die separat gekauft werden muss).`
+
+tip "ship: Ammunition:"
+	`Ausrüstung, die als Munition für andere Waffen dient. Um diese Munition zu verfeuern, brauchst du einen passenden Werfer.`
+
+tip "ship: Systems:"
+	`Ausrüstung, die allgemeinen Platz belegt, nicht den für Triebwerke oder Waffen reservierten Platz.`
+
+tip "ship: Power:"
+	`Ausrüstung, die entweder Energie liefert oder die erzeugte Energie speichert.`
+
+tip "ship: Engines:"
+	`Schubtriebwerke und Steuersysteme, die bestimmen, wie schnell sich dein Schiff bewegt.`
+
+tip "ship: Hand to Hand:"
+	`Waffen, die deine Crew benutzt, wenn sie versucht, ein Schiff zu kapern.`
+
+tip "ship: Special:"
+	`Ausrüstung, die in keine andere Kategorie passt.`
+
+tip "ship: Unique:"
+	`Ausrüstung von unglaublicher Seltenheit. Einmal verloren, lässt sie sich nicht wiederbeschaffen.`
+
+
+
+# Outfit tooltips:
+
+## Outfitter labels:
+tip "license:"
+	`Eine Lizenz, die zum Kauf dieser Ausrüstung nötig ist.`
+	`Lizenzen können unter Umständen separat gekauft oder durch das Erfüllen bestimmter Aufgaben verdient werden.`
+
+tip "sells for:"
+	`Der Verkaufspreis dieses Teils in Credits. Ausrüstung und Schiffe verlieren mit der Zeit an Wert (Wiederverkaufswert), und Beute ist von Anfang an komplett abgewertet.`
+
+
+## Boolean attributes:
+tip "This outfit is considered an atrocity."
+	`Regierungen, die nach illegalen Waren scannen, greifen dich an, wenn sie diesen Gegenstand im Weltraum bei dir entdecken, oder verhaften dich, wenn er bei der Landung gefunden wird.`
+
+
+## Normal attributes:
+tip "acceleration multiplier:"
+	`Verändert die Beschleunigung des Schiffs um den angegebenen Faktor.`
+
+tip "active cooling:"
+	`Kühlleistung pro Sekunde bei voller Stärke. Aktive Kühlung braucht Energie, läuft aber bei niedriger Hitze mit geringerer Kühlrate und geringerem Energiebedarf. Die Kühlleistung ist proportional zur Temperatur deines Schiffs und erreicht den vollen Wert nur, wenn du kurz vor der Überhitzung stehst.`
+
+tip "afterburner energy:"
+	`Pro Sekunde verbrauchte Energie beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner shields:"
+	`Pro Sekunde am Schiff verursachter Schildschaden beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner hull:"
+	`Pro Sekunde am Schiff verursachter Hüllenschaden beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner fuel:"
+	`Pro Sekunde verbrauchter Treibstoff beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner discharge:"
+	`Pro Sekunde angesammelte Schildentladung beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner corrosion:"
+	`Pro Sekunde angesammelte Hüllenkorrosion beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner ion:"
+	`Pro Sekunde angesammelte Ionisierung beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner scramble:"
+	`Pro Sekunde angesammelte Störung (Scrambling) beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner leakage:"
+	`Pro Sekunde angesammelter Treibstoffverlust beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner burn:"
+	`Pro Sekunde angesammelte exotherme Wechselwirkungen beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner slowing:"
+	`Pro Sekunde angesammelte Triebwerksinterferenz beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner disruption:"
+	`Pro Sekunde angesammelte Schildinterferenz beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner heat:"
+	`Pro Sekunde erzeugte Hitze beim Einsatz dieses Nachbrenners.`
+
+tip "afterburner thrust:"
+	`Von diesem Nachbrenner erzeugter Schub.`
+
+tip "asteroid scan power:"
+	`Ermöglicht das Scannen von Asteroiden. Die Reichweite dieses Asteroidenscanners ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "atmosphere scan:"
+	`Diese Art des Scannens kann dein Schiff nicht durchführen, aber dieses Teil könnte für bestimmte Missionen nützlich sein.`
+
+tip "automaton:"
+	`Ein Schiff mit diesem Attribut braucht keine Crew zum Betrieb, auch wenn es Ausrüstung hat, die normalerweise zusätzliche Crew erfordert. In diesem Zustand kannst du es jedoch nicht als Flaggschiff benutzen.`
+
+tip "bunks:"
+	`Die Anzahl der Personen (Passagiere oder Crew), die dein Schiff aufnehmen kann.`
+
+tip "burn protection:"
+	`Schutz vor Brandschaden. Erhöht um den angegebenen Faktor, wie viel Brandschaden ein Schiff aushält, bevor seine Hitze so stark steigt wie bei einem ungeschützten Schiff.`
+
+tip "burn resistance:"
+	`Pro Sekunde abgewehrter Brandschaden.`
+
+tip "burn resistance energy:"
+	`Pro Sekunde verbrauchte Energie bei der Abwehr von Brandschaden.`
+
+tip "burn resistance fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Brandschaden.`
+
+tip "burn resistance heat:"
+	`Pro Sekunde erzeugte Hitze bei der Abwehr von Brandschaden.`
+
+tip "capture attack:"
+	`Erhöht die "Stärke" eines Crewmitglieds, wenn es ein anderes Schiff angreift, um es zu kapern. Jedes Crewmitglied kann nur eine Waffe auf einmal führen, benutzt aber die mit der höchsten Kampfkraft.`
+
+tip "capture defense:"
+	`Erhöht die "Stärke" eines Crewmitglieds, wenn es sich gegen den Versuch wehrt, dieses Schiff zu kapern. Jedes Crewmitglied kann nur eine Waffe auf einmal führen, benutzt aber die mit der höchsten Kampfkraft.`
+
+tip "cargo:"
+	`Tonnen an Fracht, die dieses Schiff gerade transportiert, von der Höchstmenge.`
+
+tip "cargo scan:"
+	`Ermöglicht das Scannen der Fracht deines Zielschiffs aus bis zu dieser Entfernung.`
+
+tip "cargo scan power:"
+	`Ermöglicht das Scannen der Fracht deines Zielschiffs. Die Reichweite dieses Frachtscanners ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "cargo scan speed:"
+	`Bestimmt, wie lange ein Frachtscan dauert. Ein höherer Wert bedeutet einen schnelleren Scan.`
+
+tip "cargo scan efficiency:"
+	`Die Höchstgeschwindigkeit dieses Frachtscanners ist proportional zur Quadratwurzel dieses Werts. Die tatsächliche Scangeschwindigkeit hängt von mehreren Faktoren ab: Ziele, die weiter entfernt sind oder einen größeren Frachtraum haben, brauchen länger.`
+
+tip "cargo scan opacity:"
+	`Erhöht die Zeit, die andere Schiffe für einen Frachtscan dieses Schiffs brauchen. Ein Wert von eins wirkt sich auf die Dauer so aus, als käme eine Tonne Frachtraum mehr zum Scannen hinzu.`
+
+tip "cargo space:"
+	`Tonnen an Frachtraum für Waren, Missionsfracht und geplünderte Ausrüstung, die dieses Teil hinzufügt.`
+
+tip "cargo space needed:"
+	`Tonnen an Frachtraum, die dieses Teil verbraucht.`
+
+tip "cloak:"
+	`Dieses Teil lässt dein Schiff sich tarnen. Der Wert gibt an, wie lange es dauert, die Tarnung vollständig ein- oder auszuschalten. Getarnte Schiffe können nicht feuern, außer sie haben das Attribut "cloaked firing".`
+
+tip "cloak by mass:"
+	`Dieses Teil lässt dein Schiff sich tarnen. Der Wert gibt an, wie lange es dauert, die Tarnung bei einem Schiff mit 1000 Masse vollständig ein- oder auszuschalten. Je höher die Masse, desto langsamer arbeitet die Tarnung, je niedriger, desto schneller. Getarnte Schiffe können nicht feuern, außer sie haben das Attribut "cloaked firing".`
+
+tip "cloaking energy:"
+	`Pro Sekunde verbrauchte Energie bei aktiver Tarnung.`
+
+tip "cloaking fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei aktiver Tarnung.`
+	
+tip "cloaking heat:"
+	`Pro Sekunde erzeugte Hitze bei aktiver Tarnung.`
+
+tip "cloaking shields:"
+	`Pro Sekunde verbrauchte Schilde bei aktiver Tarnung.`
+
+tip "cloaking shield delay:"
+	`Dieses Schiff kann seine Schilde während der Tarnung nicht regenerieren; stattdessen wächst eine Verzögerung der Schildregeneration, je länger es getarnt ist.`
+
+tip "cloaking hull:"
+	`Pro Sekunde verbrauchte Hülle bei aktiver Tarnung.`
+
+tip "cloaking repair delay:"
+	`Dieses Schiff kann seine Hülle während der Tarnung nicht regenerieren; stattdessen wächst eine Verzögerung der Hüllenregeneration, je länger es getarnt ist.`
+
+tip "cloak hull protection:"
+	`Schutz vor Waffen, die Hüllenschaden verursachen, solange die Tarnung aktiv ist. Erhöht um den angegebenen Faktor, wie viel Hüllenschaden ein Schiff aushält, bevor es so viel Energie verliert wie ein ungeschütztes Schiff.`
+
+tip "cloak shield protection:"
+	`Schutz vor Waffen, die Schildschaden verursachen, solange die Tarnung aktiv ist. Erhöht um den angegebenen Faktor, wie viel Schildschaden ein Schiff aushält, bevor es so viel Energie verliert wie ein ungeschütztes Schiff.`
+
+tip "cloak phasing:"
+	`Bei aktiver Tarnung können Waffen dieses Schiff nicht treffen und fliegen einfach hindurch.`
+
+tip "cloaked firing:"
+	`Dieses Gerät versteckt dich so effizient, dass du beim Tarnen schießen darfst und dabei nur diesen Betrag an Tarnung verlierst, bevor du wieder getarnt bist. Ein negativer Wert bedeutet, dass Schießen die Tarnung gar nicht behindert.`
+
+tip "cloak hull threshold:"
+	`Liegt deine Hülle unter diesem Wert (als Anteil zwischen 0 und 1), kann die Tarnvorrichtung nicht mehr arbeiten.`
+
+tip "cooling:"
+	`Pro Sekunde abgeführte Hitze. Das greift, wenn die eingebaute Wärmeableitung deines Schiffs nicht ausreicht, um eine Überhitzung zu verhindern.`
+
+tip "cooling energy:"
+	`Pro Sekunde verbrauchte Energie, wenn die aktive Kühlung mit voller Stärke läuft (weil sich die Temperatur deines Schiffs der Überhitzungsschwelle nähert).`
+
+tip "cooling inefficiency:"
+	`Störung der Kühlfähigkeit deines Schiffs. Die Kühlsysteme sind bei einer Kühlineffizienz von 5 nur noch zu etwa 75 % wirksam und bei 10 nur noch zu 30 %.`
+
+tip "corrosion protection:"
+	`Schutz vor Korrosionsschaden. Erhöht um den angegebenen Faktor, wie viel Korrosionsschaden ein Schiff aushält, bevor es so viel Hülle verliert wie ein ungeschütztes Schiff.`
+
+tip "corrosion resistance:"
+	`Pro Sekunde abgewehrter Korrosionsschaden.`
+
+tip "corrosion resistance energy:"
+	`Pro Sekunde verbrauchte Energie bei der Abwehr von Korrosionsschaden.`
+
+tip "corrosion resistance fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Korrosionsschaden.`
+
+tip "corrosion resistance heat:"
+	`Pro Sekunde erzeugte Hitze bei der Abwehr von Korrosionsschaden.`
+
+tip "cost:"
+	`Die Kosten dieses Teils in Credits.`
+	`Gegenstände verlieren mit der Zeit an Wert. Wenn du heute gebrauchte Gegenstände verkauft hast, kannst du sie zum selben Preis zurückkaufen.`
+
+tip "discharge protection:"
+	`Schutz vor Schildentladungsschaden. Erhöht um den angegebenen Faktor, wie viel Entladungsschaden ein Schiff aushält, bevor es so viel Schildkraft verliert wie ein ungeschütztes Schiff.`
+
+tip "discharge resistance:"
+	`Wie viel Schildentladungsschaden dieses Schiff pro Sekunde abwehren kann.`
+
+tip "discharge resistance energy:"
+	`Pro Sekunde verbrauchte Energie bei der Abwehr von Entladungsschaden.`
+
+tip "discharge resistance fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Entladungsschaden.`
+
+tip "discharge resistance heat:"
+	`Pro Sekunde erzeugte Hitze bei der Abwehr von Entladungsschaden.`
+
+tip "disruption protection:"
+	`Schutz vor Schildzerrüttungsschaden (Disruption). Erhöht um den angegebenen Faktor, wie viel Zerrüttungsschaden ein Schiff aushält, bevor seine Schilde so zerrüttet sind wie die eines ungeschützten Schiffs.`
+
+tip "disruption resistance:"
+	`Pro Sekunde abgewehrter Zerrüttungsschaden (Disruption).`
+
+tip "disruption resistance energy:"
+	`Pro Sekunde verbrauchte Energie bei der Abwehr von Zerrüttungsschaden (Disruption).`
+
+tip "disruption resistance fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Zerrüttungsschaden (Disruption).`
+
+tip "disruption resistance heat:"
+	`Pro Sekunde erzeugte Hitze bei der Abwehr von Zerrüttungsschaden (Disruption).`
+
+tip "drag:"
+	`Begrenzt die Höchstgeschwindigkeit eines Schiffs.`
+	
+tip "drag reduction:"
+	`Verringert den Luftwiderstand (Drag). Erhöht die Höchstgeschwindigkeit eines Schiffs um den angegebenen Faktor.`
+
+tip "energy capacity:"
+	`Die Energiemenge, die dieses Teil der Energiekapazität deines Schiffs hinzufügt. So kannst du vorübergehend mehr Leistung nutzen, als deine Generatoren erzeugen.`
+
+tip "energy consumption:"
+	`Pro Sekunde verbrauchte Energie im Flug.`
+	
+tip "energy generation:"
+	`Pro Sekunde erzeugte Energie. Hat dein Schiff andere Waffen als Strahlwaffen, brauchst du wahrscheinlich auch Batterien zum Speichern von Energie.`
+
+tip "docked energy generation:"
+	`Pro Sekunde erzeugte Energie zum Laden der Batterien angedockter Jäger.`
+
+tip "docked energy heat:"
+	`Pro Sekunde erzeugte Hitze beim Laden der Batterien angedockter Jäger.`
+
+tip "engine capacity needed:"
+	`Tonnen an Triebwerksplatz, die dieses Teil belegt.`
+
+tip "energy protection:"
+	`Schutz vor Energieschaden. Erhöht um den angegebenen Faktor, wie viel Energieschaden ein Schiff aushält, bevor es so viel Energie verliert wie ein ungeschütztes Schiff.`
+
+tip "flotsam chance:"
+	`Die Wahrscheinlichkeit, dass dieses Teil als Treibgut abfällt, wenn das Schiff, in das es eingebaut ist, zerstört wird.`
+
+tip "force protection:"
+	`Schutz vor der Wucht von Waffentreffern. Erhöht um den angegebenen Faktor, wie viel äußere Kraft ein Schiff aushält, bevor es so weit bewegt wird wie ein ungeschütztes Schiff.`
+
+tip "fuel capacity:"
+	`Die Menge, die dieses Teil zur Treibstoffkapazität eines Schiffs hinzufügt. Ein normaler Hyperantriebssprung verbraucht 100 Treibstoff. Treibstoff wird kostenlos aufgefüllt, wenn du auf einem bewohnten Planeten landest.`
+
+tip "fuel consumption:"
+	`Pro Sekunde verbrauchter Treibstoff im Flug.`
+	
+tip "fuel energy:"
+	`Pro Sekunde erzeugte Energie beim Verbrauch von Treibstoff.`
+	
+tip "fuel generation:"
+	`Pro Sekunde erzeugter Treibstoff.`
+
+tip "docked fuel generation:"
+	`Pro Sekunde erzeugter Treibstoff zum Betanken angedockter Jäger.`
+
+tip "fuel heat:"
+	`Pro Sekunde erzeugte Hitze beim Verbrauch von Treibstoff.`
+
+tip "fuel protection:"
+	`Schutz vor Treibstoffschaden. Erhöht um den angegebenen Faktor, wie viel Treibstoffschaden ein Schiff aushält, bevor es so viel Treibstoff verliert wie ein ungeschütztes Schiff.`
+
+tip "gun ports needed:"
+	`Diese Waffe belegt einen Geschützschacht. Geschütze feuern immer geradeaus nach vorn, Türme in Richtung deines aktuell gewählten Ziels.`
+
+tip "heat dissipation:"
+	`Wie wirksam dieses Schiff überschüssige Hitze abstrahlt.`
+
+tip "heat generation:"
+	`Pro Sekunde erzeugte Hitze. Die Hitzeerzeugung kann durch "Kühl"-Ausrüstung ausgeglichen werden. Überschreitet dein Schiff seine Höchsthitze, muss es sich vorübergehend abschalten, um abzukühlen.`
+
+tip "docked heat generation:"
+	`Pro Sekunde erzeugte Hitze, solange Jäger angedockt sind.`
+
+tip "heat protection:"
+	`Schutz vor Hitzeschaden. Erhöht um den angegebenen Faktor, wie viel Hitzeschaden ein Schiff aushält, bevor seine Hitze so stark steigt wie bei einem ungeschützten Schiff.`
+
+tip "heat capacity:"
+	`Erhöht die Höchsthitze, die dieses Schiff aushält, bevor es überhitzt. Ein Wert von eins wirkt sich auf die Höchsthitze eines Schiffs so aus wie eine Tonne Masse, ohne die Auswirkungen der Masse auf die Bewegung.`
+
+tip "hull (repair):"
+	`Gesamte Hüllenstärke und Reparaturrate pro Sekunde.`
+
+tip "hull:"
+	`Erhöht die gesamte Hüllenstärke des Schiffs.`
+
+tip "hull energy:"
+	`Pro Sekunde verbrauchte Energie bei der Reparatur der Hülle.`
+
+tip "docked hull energy:"
+	`Pro Sekunde verbrauchte Energie bei der Reparatur der Hülle angedockter Jäger.`
+
+tip "delayed hull energy:"
+	`Zusätzliche pro Sekunde verbrauchte Energie bei der Hüllenreparatur nach Ablauf der Reparaturverzögerung.`
+
+tip "hull energy multiplier:"
+	`Verändert die bei der Hüllenreparatur verbrauchte Energie um den angegebenen Faktor.`
+
+tip "hull fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Reparatur der Hülle.`
+
+tip "docked hull fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Reparatur der Hülle angedockter Jäger.`
+
+tip "delayed hull fuel:"
+	`Zusätzlicher pro Sekunde verbrauchter Treibstoff bei der Hüllenreparatur nach Ablauf der Reparaturverzögerung.`
+
+tip "hull fuel multiplier:"
+	`Verändert den bei der Hüllenreparatur verbrauchten Treibstoff um den angegebenen Faktor.`
+
+tip "hull heat:"
+	`Pro Sekunde erzeugte Hitze bei der Reparatur der Hülle.`
+
+tip "docked hull heat:"
+	`Pro Sekunde erzeugte Hitze bei der Reparatur der Hülle angedockter Jäger.`
+
+tip "delayed hull heat:"
+	`Zusätzliche pro Sekunde erzeugte Hitze bei der Hüllenreparatur nach Ablauf der Reparaturverzögerung.`
+
+tip "hull heat multiplier:"
+	`Verändert die bei der Hüllenreparatur erzeugte Hitze um den angegebenen Faktor.`
+
+tip "hull multiplier:"
+	`Verändert die gesamte Hüllenstärke des Schiffs um den angegebenen Faktor.`
+
+tip "hull repair rate:"
+	`Hüllenstärke, die pro Sekunde repariert werden kann. Reparaturen verbrauchen meist Energie und können auch Hitze erzeugen.`
+
+tip "docked hull repair rate:"
+	`Hüllenstärke, die pro Sekunde repariert werden kann, nur für angedockte Jäger. Reparaturen verbrauchen meist Energie und können auch Hitze erzeugen.`
+
+tip "delayed hull repair rate:"
+	`Zusätzliche Hüllenstärke, die nach Ablauf der Reparaturverzögerung pro Sekunde repariert werden kann.`
+
+tip "repair delay:"
+	`Die Anzahl der Sekunden, bis nach einem Hüllenschaden zusätzliche Hüllenreparaturen beginnen.`
+
+tip "disabled repair delay:"
+	`Die Anzahl der Sekunden, bis nach dem Außergefechtsetzen Hüllenreparaturen beginnen.`
+	
+tip "disabled recovery time:"
+	`Die Anzahl der Sekunden, die ein außer Gefecht gesetztes Schiff braucht, um sich selbst zu reparieren.`
+	
+tip "disabled recovery energy:"
+	`Die Energiekosten, die ein außer Gefecht gesetztes Schiff für seine Selbstreparatur braucht.`
+
+tip "disabled recovery fuel:"
+	`Die Treibstoffkosten, die ein außer Gefecht gesetztes Schiff für seine Selbstreparatur braucht.`
+	
+tip "disabled recovery heat:"
+	`Die Hitze, die bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+
+tip "disabled recovery ionization:"
+	`Der Ionenschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+
+tip "disabled recovery scrambling:"
+	`Der Störungsschaden (Scrambling), der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+
+tip "disabled recovery disruption:"
+	`Der Zerrüttungsschaden (Disruption), der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+
+tip "disabled recovery slowing:"
+	`Der Verlangsamungsschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+
+tip "disabled recovery discharge:"
+	`Der Entladungsschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+
+tip "disabled recovery corrosion:"
+	`Der Korrosionsschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+
+tip "disabled recovery leak:"
+	`Der Leckschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+	
+tip "disabled recovery burning:"
+	`Der Brandschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.`
+
+tip "self destruct time:"
+	`Die Anzahl der Sekunden, bis sich ein außer Gefecht gesetztes Schiff selbst zerstört.`
+
+tip "random self destruct time:"
+	`Der Selbstzerstörungsablauf eines außer Gefecht gesetzten Schiffs kann um diese Zeitspanne schwanken.`
+
+tip "absolute threshold:"
+	`Die verbleibende Hüllenstärke, bei der das Schiff außer Gefecht gesetzt wird. Dieses Attribut hat Vorrang vor anderen Attributen, die die Ausfallschwelle verändern.`
+
+tip "hull threshold:"
+	`Verändert den Hüllenstärkewert, bei dem das Schiff außer Gefecht gesetzt wird.`
+
+tip "threshold percentage:"
+	`Verändert den Prozentsatz der verbleibenden Hüllenstärke, bei dem das Schiff außer Gefecht gesetzt wird.`
+
+tip "hull protection:"
+	`Schutz vor direktem Hüllenschaden. Erhöht um den angegebenen Faktor, wie viel Hüllenschaden ein Schiff aushält, bevor es so viel Hülle verliert wie ein ungeschütztes Schiff.`
+
+tip "hull repair multiplier:"
+	`Verändert die pro Sekunde reparierte Hüllenstärke um den angegebenen Faktor.`
+
+tip "cloaked repair multiplier:"
+	`Verändert die pro Sekunde reparierte Hüllenstärke um den angegebenen Faktor, solange eine Tarnvorrichtung aktiv ist.`
+
+tip "illegal:"
+	`Anzahl der Credits, die du als Strafe zahlen musst, wenn du dieses Teil mit dir führst.`
+
+tip "income:"
+	`Anzahl der Credits, die du pro Tag erhältst, solange du dieses Teil besitzt, auch wenn es nicht aktiv benutzt wird.`
+	
+tip "inertia reduction:"
+	`Verringert die effektive Schiffsmasse. Erhöht um den angegebenen Faktor, wie schnell ein Schiff beschleunigt.`
+
+tip "ion protection:"
+	`Schutz vor Ionenschaden. Verändert um den angegebenen Faktor, wie viel Ionenschaden ein Schiff aushält, bevor es so viel Energie verliert wie ein ungeschütztes Schiff.`
+
+tip "scramble protection:"
+	`Schutz vor Waffenstörungsschaden (Scrambling). Erhöht um den angegebenen Faktor, wie viel Störungsschaden ein Schiff aushält, bevor seine Waffen so gestört sind wie die eines ungeschützten Schiffs.`
+
+tip "ion resistance:"
+	`Pro Sekunde abgewehrter Ionenschaden.`
+
+tip "ion resistance energy:"
+	`Pro Sekunde verbrauchte Energie bei der Abwehr von Ionenschaden.`
+
+tip "ion resistance fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Ionenschaden.`
+
+tip "ion resistance heat:"
+	`Pro Sekunde erzeugte Hitze bei der Abwehr von Ionenschaden.`
+
+tip "landing speed:"
+	`Geschwindigkeit, mit der dieses Schiff scheinbar landet oder durch ein Wurmloch fliegt.`
+
+tip "scramble resistance:"
+	`Pro Sekunde abgewehrter Störungsschaden (Scrambling).`
+
+tip "scramble resistance energy:"
+	`Pro Sekunde verbrauchte Energie bei der Abwehr von Störungsschaden (Scrambling).`
+
+tip "scramble resistance fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Störungsschaden (Scrambling).`
+
+tip "scramble resistance heat:"
+	`Pro Sekunde erzeugte Hitze bei der Abwehr von Störungsschaden (Scrambling).`
+
+tip "jump speed:"
+	`Die Höchstgeschwindigkeit, mit der sich das Schiff bewegen darf, damit ein Sprung eingeleitet werden kann.`
+
+tip "jump duration:"
+	`Nach dem Einleiten eines Sprungs ist das die Zeit, die das Schiff braucht, um in das Zielsystem einzutreten.`
+
+tip "hyperdrive fuel:"
+	`Treibstoff, der beim Sprung zwischen Systemen mit diesem Hyperantrieb verbraucht wird.`
+
+tip "jump drive fuel:"
+	`Treibstoff, der beim Sprung zwischen Systemen mit diesem Sprungantrieb verbraucht wird.`
+
+tip "jump range:"
+	`Die größte Entfernung, die dieser Antrieb überspringen kann.`
+
+tip "jump mass cost:"
+	`Pro 100 Tonnen Masse beim Springen verbrauchter Treibstoff. Wird zum Sprungtreibstoff addiert.`
+
+tip "jump base mass:"
+	`Verändert, wie stark die Masse deines Schiffs in die Sprungkosten eingeht. Schiffe unter dieser Masse haben billigere Sprünge als der Grund-Sprungtreibstoff, Schiffe darüber teurere.`
+
+tip "leak protection:"
+	`Schutz vor Leckschaden. Erhöht um den angegebenen Faktor, wie viel Leckschaden ein Schiff aushält, bevor es so viel Treibstoff verliert wie ein ungeschütztes Schiff.`
+
+tip "leak resistance:"
+	`Pro Sekunde abgewehrter Leckschaden.`
+
+tip "leak resistance energy:"
+	`Pro Sekunde verbrauchte Energie bei der Abwehr von Leckschaden.`
+
+tip "leak resistance fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Leckschaden.`
+
+tip "leak resistance heat:"
+	`Pro Sekunde erzeugte Hitze bei der Abwehr von Leckschaden.`
+
+tip "maintenance costs:"
+	`Pro Tag ausgegebene Credits für die Wartung dieses Teils. Auch wenn ein Schiff geparkt oder ein Teil im Frachtraum ist, musst du die Wartung weiter bezahlen.`
+
+tip "map:"
+	`Die Anzahl der Sternensysteme, die diese Karte enthält.`
+
+tip "mass:"
+	`Masse in Tonnen.`
+	`Je höher die Masse eines Schiffs, desto langsamer dreht und beschleunigt es bei gleichen Triebwerken, und desto höher ist seine maximale Hitze vor der Überhitzung.`
+
+tip "operating costs:"
+	`Pro Tag ausgegebene Credits für die Wartung dieses Teils, wenn es aktiv benutzt wird.`
+
+tip "operating income:"
+	`Pro Tag erhaltene Credits, wenn dieses Teil aktiv benutzt wird.`
+
+tip "outfit scan:"
+	`Ermöglicht das Scannen der Ausrüstung deines Zielschiffs aus bis zu dieser Entfernung.`
+
+tip "outfit scan power:"
+	`Ermöglicht das Scannen der Ausrüstung deines Zielschiffs. Die Reichweite dieses Ausrüstungsscanners ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "outfit scan speed:"
+	`Bestimmt, wie lange ein Ausrüstungsscan dauert. Ein höherer Wert bedeutet einen schnelleren Scan.`
+
+tip "outfit scan efficiency:"
+	`Die Höchstgeschwindigkeit dieses Ausrüstungsscanners ist proportional zur Quadratwurzel dieses Werts. Die tatsächliche Scangeschwindigkeit hängt von mehreren Faktoren ab: Ziele, die weiter entfernt sind oder mehr Ausrüstungsplatz haben, brauchen länger.`
+
+tip "outfit scan opacity:"
+	`Erhöht die Zeit, die andere Schiffe für einen Ausrüstungsscan dieses Schiffs brauchen. Ein Wert von eins wirkt sich auf die Dauer so aus, als käme eine Tonne Ausrüstungsplatz mehr zum Scannen hinzu.`
+
+tip "outfit space added:"
+	`Tonnen an Allzweckplatz, die dieses Teil bereitstellt.`
+
+tip "outfit space needed:"
+	`Tonnen an Allzweckplatz, die dieses Teil verbraucht. Manche Teile verbrauchen zusätzlich Waffen- oder Triebwerksplatz.`
+
+tip "overheat damage rate:"
+	`Pro Sekunde erlittener Hüllenschaden bei Überhitzung. Der Überhitzungsschaden wächst damit, wie weit das Schiff über der Überhitzungsschwelle liegt.`
+
+tip "overheat damage threshold:"
+	`Erhöht den Prozentsatz über der Überhitzung, ab dem der Überhitzungsschaden beginnt.`
+
+tip "optical jamming:"
+	`Verringert die Fähigkeit optisch gelenkter Raketen, dein Schiff zu verfolgen, was vor allem bei größeren Schiffen nützlich ist. Je mehr optische Störung eingebaut ist, desto größer ist die Entfernung, aus der Raketen gestört werden können, und desto wahrscheinlicher fliegt eine gestörte Rakete in eine zufällige Richtung davon.`
+
+tip "optical size:"
+	`Beeinflusst die Zielverfolgungsstärke optisch gelenkter Raketen, die dieses Schiff anvisieren. Ein größerer Wert bedeutet, dass das Schiff leichter verfolgt werden kann.`
+
+tip "piercing:"
+	`Prozentsatz des Schadens dieser Waffe, der zur Hülle durchsickert, solange die Schilde des Ziels noch aktiv sind.`
+
+tip "piercing protection:"
+	`Schutz vor durchdringenden Waffen (Piercing). Erhöht um den angegebenen Faktor die Durchdringung, die nötig ist, damit derselbe Anteil des Waffenschadens die Schilde eines Schiffs umgeht.`
+
+tip "piercing resistance:"
+	`Bei allen eintreffenden Geschossen abgewehrte Durchdringung, die verhindert, dass Schaden durch die Schilde zur Hülle durchsickert.`
+
+tip "radar jamming:"
+	`Verringert die Fähigkeit radargelenkter Raketen, dein Schiff zu verfolgen. Je mehr Radarstörung eingebaut ist, desto größer ist die Entfernung, aus der Raketen gestört werden können, und desto wahrscheinlicher fliegt eine gestörte Rakete in eine zufällige Richtung davon.`
+
+tip "ramscoop:"
+	`Füllt Treibstoff auf, indem er den Sternenwind einsammelt. Staustrahl-Sammler (Ramscoops) sind in der Nähe eines Sterns wirksamer. Baust du mehrere ein, ist jeder weitere weniger wirksam: Du brauchst vier Ramscoops, um die doppelte Laderate eines einzelnen zu erreichen.`
+
+tip "required crew:"
+	`Verändert die Anzahl der Crewmitglieder, die dieses Schiff braucht, um diesen Betrag.`
+
+tip "mandatory crew:"
+	`Verändert die Anzahl der Crewmitglieder, die dieses Schiff braucht, um diesen Betrag. Vorgeschriebene Crew kann nicht durch Automatisierung ersetzt werden.`
+
+tip "reverse thrust:"
+	`Von Triebwerken erzeugter Rückwärtsschub. Mit Rückwärtsschub kann ein Schiff abbremsen, ohne sich umdrehen zu müssen.`
+
+tip "reverse thrusting energy:"
+	`Pro Sekunde verbrauchte Energie beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting heat:"
+	`Pro Sekunde erzeugte Hitze beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting shields:"
+	`Pro Sekunde am Schiff verursachter Schildschaden beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting hull:"
+	`Pro Sekunde am Schiff verursachter Hüllenschaden beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting fuel:"
+	`Pro Sekunde verbrauchter Treibstoff beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting discharge:"
+	`Pro Sekunde angesammelte Schildentladung beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting corrosion:"
+	`Pro Sekunde angesammelte Hüllenkorrosion beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting ion:"
+	`Pro Sekunde angesammelte Ionisierung beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting scramble:"
+	`Pro Sekunde angesammelte Störung (Scrambling) beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting leakage:"
+	`Pro Sekunde angesammelter Treibstoffverlust beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting burn:"
+	`Pro Sekunde angesammelte exotherme Wechselwirkungen beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting slowing:"
+	`Pro Sekunde angesammelte Triebwerksinterferenz beim Einsatz der Rückwärtstriebwerke.`
+
+tip "reverse thrusting disruption:"
+	`Pro Sekunde angesammelte Schildinterferenz beim Einsatz der Rückwärtstriebwerke.`
+
+tip "scan interference:"
+	`Fähigkeit, der Entdeckung zu entgehen, wenn ein Schiff illegale Ausrüstung oder Fracht an Bord hat. Eine Abschirmung von 1 blockt 50 % der Scanversuche, 3 blockt 75 % und 9 blockt 90 %.`
+
+tip "scram drive:"
+	`Erlaubt dir zu springen, ohne anzuhalten, solange deine Geschwindigkeit innerhalb dieses Bereichs zur Sprungrichtung ausgerichtet ist.`
+
+tip "self destruct:"
+	`Die Wahrscheinlichkeit, dass sich dieses Schiff selbst zerstört, wenn du versuchst, es zu entern oder zu kapern.`
+
+tip "board self destruct:"
+	`Die Wahrscheinlichkeit, dass sich dieses Schiff selbst zerstört, wenn du versuchst, es zu entern.`
+
+tip "capture self destruct:"
+	`Die Wahrscheinlichkeit, dass sich dieses Schiff selbst zerstört, wenn du versuchst, es zu kapern.`
+
+tip "shield energy:"
+	`Pro Sekunde verbrauchte Energie beim Aufladen der Schilde.`
+
+tip "docked shield energy:"
+	`Pro Sekunde verbrauchte Energie beim Aufladen der Schilde angedockter Jäger.`
+
+tip "delayed shield energy:"
+	`Zusätzliche pro Sekunde verbrauchte Energie beim Aufladen der Schilde nach Ablauf der Schildverzögerung.`
+
+tip "shield energy multiplier:"
+	`Verändert die beim Aufladen der Schilde verbrauchte Energie um den angegebenen Faktor.`
+
+tip "shield fuel:"
+	`Pro Sekunde verbrauchter Treibstoff beim Aufladen der Schilde.`
+
+tip "docked shield fuel:"
+	`Pro Sekunde verbrauchter Treibstoff beim Aufladen der Schilde angedockter Jäger.`
+
+tip "delayed shield fuel:"
+	`Zusätzlicher pro Sekunde verbrauchter Treibstoff beim Aufladen der Schilde nach Ablauf der Schildverzögerung.`
+
+tip "shield fuel multiplier:"
+	`Verändert den beim Aufladen der Schilde verbrauchten Treibstoff um den angegebenen Faktor.`
+
+tip "shield heat:"
+	`Pro Sekunde erzeugte Hitze beim Aufladen der Schilde.`
+
+tip "docked shield heat:"
+	`Pro Sekunde erzeugte Hitze beim Aufladen der Schilde angedockter Jäger.`
+
+tip "delayed shield heat:"
+	`Zusätzliche pro Sekunde erzeugte Hitze beim Aufladen der Schilde nach Ablauf der Schildverzögerung.`
+
+tip "shield heat multiplier:"
+	`Verändert die beim Aufladen der Schilde erzeugte Hitze um den angegebenen Faktor.`
+
+tip "shield generation:"
+	`Pro Sekunde aufgeladene Schildpunkte. Das Aufladen der Schilde verbraucht meist Energie und kann auch Hitze erzeugen.`
+
+tip "docked shield generation:"
+	`Pro Sekunde aufgeladene Schildpunkte, nur für angedockte Jäger. Das Aufladen der Schilde verbraucht meist Energie und kann auch Hitze erzeugen.`
+
+tip "delayed shield generation:"
+	`Zusätzliche pro Sekunde aufgeladene Schildpunkte nach Ablauf der Schildverzögerung.`
+
+tip "shield generation multiplier:"
+	`Verändert die pro Sekunde aufgeladenen Schildpunkte um den angegebenen Faktor.`
+
+tip "cloaked regen multiplier:"
+	`Verändert die pro Sekunde aufgeladenen Schildpunkte um den angegebenen Faktor, solange eine Tarnvorrichtung aktiv ist.`
+
+tip "high shield permeability:"
+	`Dieser Prozentsatz des gesamten eintreffenden Schadens umgeht die Schilde und trifft direkt die Hülle, solange die Schilde voll sind.`
+
+tip "low shield permeability:"
+	`Dieser Prozentsatz des gesamten eintreffenden Schadens umgeht die Schilde und trifft direkt die Hülle, wenn die Schilde gegen null gehen.`
+
+tip "cloaked shield permeability:"
+	`Dieser Prozentsatz des gesamten eintreffenden Schadens umgeht die Schilde und trifft direkt die Hülle, solange du getarnt bist.`
+
+tip "shields:"
+	`Erhöht die gesamte Schildstärke des Schiffs.`
+
+tip "shield multiplier:"
+	`Verändert die gesamte Schildstärke des Schiffs um den angegebenen Faktor.`
+
+tip "shield delay:"
+	`Die Anzahl der Sekunden, bis nach einem Schildschaden die zusätzliche Schilderzeugung beginnt.`
+
+tip "depleted shield delay:"
+	`Die Anzahl der Sekunden, bis nach dem Aufbrauchen deiner Schilde die zusätzliche Schilderzeugung beginnt.`
+
+tip "shield protection:"
+	`Schutz vor Schildschaden. Erhöht um den angegebenen Faktor, wie viel Schildschaden ein Schiff aushält, bevor es so viele Schilde verliert wie ein ungeschütztes Schiff.`
+
+tip "silent jumps:"
+	`Verhindert, dass ein Schiff beim Ein- oder Ausflug in ein System Hyperantriebs- oder Sprungantriebsgeräusche macht.`
+
+tip "silent scans:"
+	`Verhindert, dass ein Schiff Scangeräusche abgibt.`
+
+tip "slowing protection:"
+	`Schutz vor Verlangsamungsschaden. Erhöht um den angegebenen Faktor, wie viel Verlangsamungsschaden ein Schiff aushält, bevor es so stark verlangsamt ist wie ein ungeschütztes Schiff.`
+
+tip "slowing resistance:"
+	`Pro Sekunde abgewehrter Verlangsamungsschaden.`
+
+tip "slowing resistance energy:"
+	`Pro Sekunde verbrauchte Energie bei der Abwehr von Verlangsamungsschaden.`
+
+tip "slowing resistance fuel:"
+	`Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Verlangsamungsschaden.`
+
+tip "slowing resistance heat:"
+	`Pro Sekunde erzeugte Hitze bei der Abwehr von Verlangsamungsschaden.`
+
+tip "solar collection:"
+	`Erzeugte Energie in Abhängigkeit davon, wie weit dieses Schiff vom Stern im Zentrum des Systems entfernt ist.`
+
+tip "solar heat:"
+	`Erzeugte Hitze in Abhängigkeit davon, wie weit dieses Schiff vom Stern im Zentrum des Systems entfernt ist.`
+
+tip "strategic scan power:"
+	`Strategische Scanner zeigen dir, wenn das Ziel in Reichweite ist, seine Entfernung zu dir, maximale Geschützreichweite, maximale Turmreichweite, aktuelle Geschwindigkeit, maximale Beschleunigung und Drehgeschwindigkeit. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "tactical scan power:"
+	`Taktische Scanner zeigen dir, wenn das Ziel in Reichweite ist, seine Crewstärke sowie Treibstoff-, Hitze- und Energiewerte. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "acceleration scan power:"
+	`Mobilitätsscanner zeigen dir, wenn das Ziel in Reichweite ist, seine aktuelle maximale Beschleunigung. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "crew scan power:"
+	`Crewscanner zeigen dir, wenn das Ziel in Reichweite ist, seine Crewstärke. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "energy scan power:"
+	`Energiescanner zeigen dir, wenn das Ziel in Reichweite ist, seinen Energiestand. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "fuel scan power:"
+	`Treibstoffscanner zeigen dir, wenn das Ziel in Reichweite ist, seinen Treibstoffstand. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "maneuver scan power:"
+	`Manöverscanner zeigen dir, wenn das Ziel in Reichweite ist, seine aktuelle maximale Drehgeschwindigkeit. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "mobility scan power:"
+	`Mobilitätsscanner zeigen dir, wenn das Ziel in Reichweite ist, seine aktuelle Geschwindigkeit und maximale Beschleunigung. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "range finder power:"
+	`Entfernungsmesser zeigen dir die Entfernung vom Mittelpunkt deines Schiffs zum Mittelpunkt deines Ziels. Es gibt keine Reichweitenbegrenzung.`
+
+tip "thermal scan power:"
+	`Wärmescanner zeigen dir, wenn das Ziel in Reichweite ist, seinen Wärmezustand. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "velocity scan power:"
+	`Mobilitätsscanner zeigen dir, wenn das Ziel in Reichweite ist, seine aktuelle Geschwindigkeit. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "weapon scan power:"
+	`Waffenscanner zeigen dir, wenn das Ziel in Scannerreichweite ist, die maximale Reichweite seiner Waffen. Genauer: die größte Reichweite aller Waffen in einem Geschützanschluss und die größte Reichweite aller Waffen in einem Turmanschluss. Diese Reichweiten schließen den Waffenversatz ein und zeigen daher die maximale Entfernung vom Schiffsmittelpunkt, die seine Schüsse erreichen. Die Scannerreichweite ist proportional zur Quadratwurzel dieses Werts.`
+
+tip "thrust:"
+	`Von Triebwerken erzeugter Schub. Höherer Schub erhöht Beschleunigung und Höchstgeschwindigkeit eines Schiffs. Je mehr Masse ein Schiff hat, desto mehr Schub braucht es für dieselbe Beschleunigung.`
+
+tip "thrusting energy:"
+	`Pro Sekunde verbrauchte Energie beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting heat:"
+	`Pro Sekunde erzeugte Hitze beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting shields:"
+	`Pro Sekunde am Schiff verursachter Schildschaden beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting hull:"
+	`Pro Sekunde am Schiff verursachter Hüllenschaden beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting fuel:"
+	`Pro Sekunde verbrauchter Treibstoff beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting discharge:"
+	`Pro Sekunde angesammelte Schildentladung beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting corrosion:"
+	`Pro Sekunde angesammelte Hüllenkorrosion beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting ion:"
+	`Pro Sekunde angesammelte Ionisierung beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting scramble:"
+	`Pro Sekunde angesammelte Störung (Scrambling) beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting leakage:"
+	`Pro Sekunde angesammelter Treibstoffverlust beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting burn:"
+	`Pro Sekunde angesammelte exotherme Wechselwirkungen beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting slowing:"
+	`Pro Sekunde angesammelte Triebwerksinterferenz beim Einsatz der Schubtriebwerke.`
+
+tip "thrusting disruption:"
+	`Pro Sekunde angesammelte Schildinterferenz beim Einsatz der Schubtriebwerke.`
+
+tip "turn:"
+	`Von Triebwerken erzeugte Drehkraft. Je mehr Masse ein Schiff hat, desto mehr Drehkraft braucht es für dieselbe Drehrate.`
+
+tip "turn multiplier:"
+	`Verändert die Drehrate des Schiffs um den angegebenen Faktor.`
+
+tip "turning energy:"
+	`Pro Sekunde verbrauchte Energie beim Drehen.`
+
+tip "turning heat:"
+	`Pro Sekunde erzeugte Hitze beim Drehen.`
+
+tip "turning shields:"
+	`Pro Sekunde am Schiff verursachter Schildschaden beim Drehen.`
+
+tip "turning hull:"
+	`Pro Sekunde am Schiff verursachter Hüllenschaden beim Drehen.`
+
+tip "turning fuel:"
+	`Pro Sekunde verbrauchter Treibstoff beim Drehen.`
+
+tip "turning discharge:"
+	`Pro Sekunde angesammelte Schildentladung beim Drehen.`
+
+tip "turning corrosion:"
+	`Pro Sekunde angesammelte Hüllenkorrosion beim Drehen.`
+
+tip "turning ion:"
+	`Pro Sekunde angesammelte Ionisierung beim Drehen.`
+
+tip "turning scramble:"
+	`Pro Sekunde angesammelte Störung (Scrambling) beim Drehen.`
+
+tip "turning leakage:"
+	`Pro Sekunde angesammelter Treibstoffverlust beim Drehen.`
+
+tip "turning burn:"
+	`Pro Sekunde angesammelte exotherme Wechselwirkungen beim Drehen.`
+
+tip "turning slowing:"
+	`Pro Sekunde angesammelte Triebwerksinterferenz beim Drehen.`
+
+tip "turning disruption:"
+	`Pro Sekunde angesammelte Schildinterferenz beim Drehen.`
+
+tip "inertialess thrust:"
+	`Von Triebwerken erzeugter trägheitsloser Schub. Höherer Schub erhöht Beschleunigung und Höchstgeschwindigkeit eines Schiffs. Je mehr Masse ein Schiff hat, desto mehr Schub braucht es für dieselbe Beschleunigung.`
+	`Trägheitsloser Flug wird über den Schubregler hoch- oder heruntergeregelt, um die Geschwindigkeit des Schiffs zu steuern. Das Schiff bewegt sich immer in Blickrichtung mit der am Regler eingestellten Geschwindigkeit.`
+
+tip "inertialess braking:"
+	`Von Triebwerken erzeugtes trägheitsloses Bremsen. Bestimmt, wie schnell du beim trägheitslosen Flug den Schubregler zurücknehmen kannst.`
+
+tip "inertialess flight energy:"
+	`Pro Sekunde verbrauchte Energie während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight heat:"
+	`Pro Sekunde erzeugte Hitze während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight shields:"
+	`Pro Sekunde am Schiff verursachter Schildschaden während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight hull:"
+	`Pro Sekunde am Schiff verursachter Hüllenschaden während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight fuel:"
+	`Pro Sekunde verbrauchter Treibstoff während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight discharge:"
+	`Pro Sekunde angesammelte Schildentladung während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight corrosion:"
+	`Pro Sekunde angesammelte Hüllenkorrosion während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight ion:"
+	`Pro Sekunde angesammelte Ionisierung während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight scramble:"
+	`Pro Sekunde angesammelte Störung (Scrambling) während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight leakage:"
+	`Pro Sekunde angesammelter Treibstoffverlust während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight burn:"
+	`Pro Sekunde angesammelte exotherme Wechselwirkungen während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight slowing:"
+	`Pro Sekunde angesammelte Triebwerksinterferenz während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "inertialess flight disruption:"
+	`Pro Sekunde angesammelte Schildinterferenz während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.`
+
+tip "turret mounts needed:"
+	`Diese Waffe kann in jede Richtung feuern und verfolgt dein aktuell gewähltes Ziel. Sie belegt eine der Turmhalterungen deines Schiffs.`
+
+tip "weapon capacity needed:"
+	`Tonnen an Waffenplatz, die dieses Teil belegt.`
+
+tip "scan brightness:"
+	`Verändert die Wahrscheinlichkeit, dass dieses illegale Teil bei einem Frachtscan auftaucht. Je höher die Helligkeit, desto wahrscheinlicher entdeckt es ein Scan. Eine Scan-Helligkeit von 5 hat dieselbe Entdeckungschance wie ein Teil mit 5 Tonnen.`
+
+tip "scan concealment:"
+	`Verbirgt eine entsprechende Masse illegaler Fracht vor Frachtscans, sodass du dafür nicht bestraft wirst. Eine Scan-Verschleierung von 10 lässt bis zu 10 Tonnen illegale Fracht bei Frachtscans nicht auftauchen.`
+
+
+## Weapon attributes:
+tip "ammo:"
+	`Die Art der Ausrüstung, die diese Waffe beim Feuern verbraucht.`
+
+tip "ammo usage:"
+	`Einheiten an Munition, die diese Waffe beim Feuern verbraucht.`
+
+tip "range:"
+	`Gesamtreichweite dieser Waffe.`
+
+tip "velocity:"
+	`Die Anfangsgeschwindigkeit der von dieser Waffe abgefeuerten Geschosse. Bei manchen Waffen beschleunigen oder bremsen die Geschosse unterwegs von diesem Anfangswert aus.`
+
+tip "dropoff modifier:"
+	`Der Multiplikator, der auf den Schaden dieser Waffe angewendet wird, sobald das Geschoss die maximale Abfallreichweite erreicht hat.`
+
+tip "dropoff range:"
+	`Die Anfangs- und Endreichweite, zwischen denen der Schaden dieser Waffe von 100 % auf den angezeigten Abfallmodifikator sinkt.`
+
+tip "shield damage / second:"
+	`Pro Sekunde verursachter Schildschaden.`
+
+tip "hull damage / second:"
+	`Pro Sekunde verursachter Hüllenschaden.`
+
+tip "minable damage / second:"
+	`Pro Sekunde verursachter Schaden an abbaubaren Objekten (Minables).`
+
+tip "fuel damage / second:"
+	`Pro Sekunde vom Ziel verlorener Treibstoff, wenn es von dieser Waffe getroffen wird. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Ein negativer Betrag bedeutet, dass Treibstoff hinzugefügt wird.`
+
+tip "heat damage / second:"
+	`Erhöht die Hitze des Ziels um diesen Betrag pro Sekunde. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "energy damage / second:"
+	`Verringert die Energie des Ziels um diesen Betrag pro Sekunde. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "ion damage / second:"
+	`Verringert die Energie des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Ionisierung lässt mit der Zeit langsam nach.`
+
+tip "scrambling damage / second:"
+	`Erhöht die Wahrscheinlichkeit von Waffenausfällen beim Ziel. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Störung (Scrambling) lässt mit der Zeit langsam nach.`
+
+tip "slowing damage / second:"
+	`Verringert Drehrate, Beschleunigung und Höchstgeschwindigkeit des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Verlangsamung lässt mit der Zeit nach.`
+
+tip "disruption damage / second:"
+	`Lässt Waffenschaden zur Hülle "durchsickern", auch wenn die Schilde oben sind. Die Schildzerrüttung (Disruption) lässt mit der Zeit nach, und weitere Zerrüttung hinzuzufügen wird schwieriger, je mehr Schaden an den Schilden vorbeisickert, statt sie zu zerrütten.`
+
+tip "discharge damage / second:"
+	`Von dieser Waffe pro Sekunde über die Zeit verursachter Schildschaden.`
+
+tip "corrosion damage / second:"
+	`Von dieser Waffe pro Sekunde über die Zeit verursachter Hüllenschaden.`
+
+tip "leak damage / second:"
+	`Von dieser Waffe pro Sekunde über die Zeit verursachter Treibstoffschaden.`
+
+tip "burn damage / second:"
+	`Von dieser Waffe pro Sekunde über die Zeit verursachter Hitzeschaden.`
+
+tip "% shield damage / second:"
+	`Pro Sekunde verursachter Schildschaden, als Prozentsatz der gesamten Schildstärke des Ziels.`
+
+tip "% hull damage / second:"
+	`Pro Sekunde verursachter Hüllenschaden, als Prozentsatz der gesamten Hüllenstärke des Ziels.`
+
+tip "% minable damage / second:"
+	`Pro Sekunde verursachter Schaden an abbaubaren Objekten, als Prozentsatz der gesamten Lebenskraft des Ziels.`
+
+tip "% fuel damage / second:"
+	`Pro Sekunde verursachter Treibstoffverlust als Prozentsatz der gesamten Treibstoffkapazität des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "% heat damage / second:"
+	`Erhöht die Hitze des Ziels um diesen Betrag pro Sekunde, als Prozentsatz seiner maximalen Hitzekapazität. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "% energy damage / second:"
+	`Verringert die Energie des Ziels um diesen Betrag pro Sekunde, als Prozentsatz seiner Energiekapazität. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "firing energy / second:"
+	`Pro Sekunde verbrauchte Energie.`
+
+tip "firing heat / second:"
+	`Pro Sekunde erzeugte Hitze.`
+
+tip "firing fuel / second:"
+	`Pro Sekunde verbrauchter Treibstoff.`
+
+tip "firing hull / second:"
+	`Pro Sekunde an deinem Schiff verursachter Hüllenschaden.`
+
+tip "firing shields / second:"
+	`Pro Sekunde an deinem Schiff verursachter Schildschaden.`
+
+tip "firing ion / second:"
+	`Verringert den Energiestand für einige Zeit, nachdem diese Waffe abgefeuert wurde.`
+
+tip "firing scramble / second:"
+	`Erhöht die Wahrscheinlichkeit von Waffenausfällen für einige Zeit, nachdem diese Waffe abgefeuert wurde.`
+
+tip "firing slowing / second:"
+	`Verringert Drehrate, Beschleunigung und Höchstgeschwindigkeit des Schiffs, wenn diese Waffe abgefeuert wird. Die Verlangsamung lässt mit der Zeit nach.`
+
+tip "firing disruption / second:"
+	`Zerrüttet die Schilde des Schiffs nach dem Abfeuern dieser Waffe, sodass Schaden feindlicher Waffen zur Hülle "durchsickern" kann, auch wenn die Schilde oben sind. Die Schildzerrüttung lässt mit der Zeit nach, doch wenn du sie dir selbst zufügst, verliert sie nicht an Wirkung, wenn deine Schilde durchlässiger werden.`
+
+tip "firing discharge / second:"
+	`Verringert die Schilde für einige Zeit, nachdem diese Waffe abgefeuert wurde.`
+
+tip "firing corrosion / second:"
+	`Verringert die Hülle für einige Zeit, nachdem diese Waffe abgefeuert wurde.`
+
+tip "firing leak / second:"
+	`Verringert den Treibstoff für einige Zeit, nachdem diese Waffe abgefeuert wurde.`
+
+tip "firing burn / second:"
+	`Erhöht die Hitze für einige Zeit, nachdem diese Waffe abgefeuert wurde.`
+
+tip "% firing energy / second:"
+	`Pro Sekunde verbrauchte Energie, als Prozentsatz deiner gesamten Energiekapazität.`
+
+tip "% firing heat / second:"
+	`Erhöht deine Hitze um diesen Betrag pro Sekunde, als Prozentsatz deiner maximalen Hitzekapazität.`
+
+tip "% firing fuel / second:"
+	`Pro Sekunde verbrauchter oder verlorener Treibstoff, als Prozentsatz des gesamten Treibstoffs des Schiffs.`
+
+tip "% firing hull / second:"
+	`Pro Sekunde an deinem Schiff verursachter Hüllenschaden, als Prozentsatz deiner gesamten Hüllenstärke.`
+
+tip "% firing shields / second:"
+	`Pro Sekunde an deinem Schiff verursachter Schildschaden, als Prozentsatz deiner gesamten Schildstärke.`
+
+tip "shots / second:"
+	`Pro Sekunde von dieser Waffe abgefeuerte Geschosse. Waffen, die dauerhaft feuern, brauchen keine Batterien, wenn die Energieerzeugung des Schiffs pro Sekunde höher ist als der Feuerenergiebedarf der Waffe pro Sekunde. Manche Dauerfeuerwaffen feuern nur einen Bruchteil der Zeit; dann muss die Energieerzeugung des Schiffs höher sein als der Feuerenergiebedarf der Waffe geteilt durch die Feuerzeit, damit keine Batterien nötig sind.`
+
+tip "turret turn rate:"
+	`Grad, die dieser Turm pro Sekunde drehen kann.`
+
+tip "turret turn multiplier:"
+	`Verändert die Turmdrehrate auf diesem Schiff um den angegebenen Faktor.`
+
+tip "arc:"
+	`Der Winkelbereich des von dieser Waffe gebotenen Schutzes, in Grad.`
+
+tip "homing type:"
+	`Wie dieses Geschoss sein Ziel verfolgt. Geschosse mit "direct" fliegen geradewegs auf ihr Ziel zu, Geschosse mit "leading" halten vor und berechnen den Vorhalt ihrer Flugbahn.`
+
+tip "tracking:"
+	`Die Fähigkeit dieses Geschosses, die Zielerfassung zu halten.`
+
+tip "optical tracking:"
+	`Die Fähigkeit dieses Geschosses, eine optische Zielerfassung zu halten; sie hängt von der Größe des Ziels ab und wird durch optische Störausrüstung negativ beeinflusst.`
+
+tip "infrared tracking:"
+	`Die Fähigkeit dieses Geschosses, eine Infrarot-Zielerfassung zu halten; sie hängt vom Hitzestand des Zielschiffs und der Entfernung zur Rakete ab. IR-gelenkte Raketen werden genauer, je näher sie ihrem Ziel sind.`
+
+tip "radar tracking:"
+	`Die Fähigkeit dieses Geschosses, eine Radar-Zielerfassung zu halten; sie wird durch die Radarstörausrüstung des Zielschiffs negativ beeinflusst.`
+
+tip "shield damage / shot:"
+	`Pro Schuss verursachter Schildschaden.`
+
+tip "hull damage / shot:"
+	`Pro Schuss verursachter Hüllenschaden.`
+
+tip "minable damage / shot:"
+	`Pro Schuss verursachter Schaden an abbaubaren Objekten, anstelle von Hüllenschaden.`
+
+tip "fuel damage / shot:"
+	`Pro Schuss vom Ziel verlorener Treibstoff, wenn es von dieser Waffe getroffen wird. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Ein negativer Betrag bedeutet, dass Treibstoff hinzugefügt wird.`
+
+tip "heat damage / shot:"
+	`Erhöht die Hitze des Zielschiffs um diesen Betrag pro Schuss. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "energy damage / shot:"
+	`Verringert die Energie des Zielschiffs um diesen Betrag pro Schuss. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "ion damage / shot:"
+	`Erhöht die Ionisierung des Ziels um diesen Betrag pro Schuss. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Ionisierung verringert die Energie des Ziels und lässt mit der Zeit langsam nach.`
+
+tip "scrambling damage / shot:"
+	`Erhöht die Wahrscheinlichkeit von Waffenausfällen beim Ziel. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Störung (Scrambling) lässt mit der Zeit langsam nach.`
+
+tip "slowing damage / shot:"
+	`Verringert Drehrate, Beschleunigung und Höchstgeschwindigkeit des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Verlangsamung lässt mit der Zeit nach.`
+
+tip "disruption damage / shot:"
+	`Lässt Waffenschaden zur Hülle "durchsickern", auch wenn die Schilde oben sind. Die Schildzerrüttung (Disruption) lässt mit der Zeit nach, und weitere Zerrüttung hinzuzufügen wird schwieriger, je mehr Schaden an den Schilden vorbeisickert, statt sie zu zerrütten.`
+
+tip "discharge damage / shot:"
+	`Von dieser Waffe pro Schuss über die Zeit verursachter Schildschaden.`
+
+tip "corrosion damage / shot:"
+	`Von dieser Waffe pro Schuss über die Zeit verursachter Hüllenschaden.`
+
+tip "leak damage / shot:"
+	`Von dieser Waffe pro Schuss über die Zeit verursachter Treibstoffschaden.`
+
+tip "burn damage / shot:"
+	`Von dieser Waffe pro Schuss über die Zeit verursachter Hitzeschaden.`
+
+tip "% shield damage / shot:"
+	`Pro Schuss verursachter Schildschaden, als Prozentsatz der gesamten Schildstärke deines Ziels.`
+
+tip "% hull damage / shot:"
+	`Pro Schuss verursachter Hüllenschaden, als Prozentsatz der gesamten Hüllenstärke deines Ziels.`
+
+tip "% minable damage / shot:"
+	`Verursachter Schaden an abbaubaren Objekten als Prozentsatz der gesamten Lebenskraft des Ziels, anstelle von relativem Hüllenschaden.`
+
+tip "% fuel damage / shot:"
+	`Pro Schuss verursachter Treibstoffverlust als Prozentsatz der gesamten Treibstoffkapazität des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "% heat damage / shot:"
+	`Erhöht die Hitze des Zielschiffs um diesen Betrag pro Schuss, als Prozentsatz seiner maximalen Hitzekapazität. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "% energy damage / shot:"
+	`Verringert die Energie des Zielschiffs um diesen Betrag pro Schuss, als Prozentsatz seiner Energiekapazität. Nur halb so wirksam, solange die Schilde des Ziels oben sind.`
+
+tip "firing energy / shot:"
+	`Pro Schuss verbrauchte Energie. Eine Waffe feuert nicht, wenn in den Batterien des Schiffs nicht mindestens diese Energiemenge gespeichert ist.`
+
+tip "firing heat / shot:"
+	`Pro Schuss erzeugte Hitze.`
+
+tip "firing fuel / shot:"
+	`Pro Schuss verbrauchter Treibstoff.`
+
+tip "firing hull / shot:"
+	`Pro Schuss an deinem Schiff verursachter Hüllenschaden.`
+
+tip "firing shields / shot:"
+	`Pro Schuss an deinem Schiff verursachter Schildschaden.`
+
+tip "firing ion / shot:"
+	`Verringert die Energie des Schiffs. Die Ionisierung lässt mit der Zeit langsam nach.`
+
+tip "firing scramble / shot:"
+	`Erhöht die Wahrscheinlichkeit von Waffenausfällen für einige Zeit, nachdem diese Waffe abgefeuert wurde.`
+
+tip "firing slowing / shot:"
+	`Verringert Drehrate, Beschleunigung und Höchstgeschwindigkeit des Schiffs. Die Verlangsamung lässt mit der Zeit nach.`
+
+tip "firing disruption / shot:"
+	`Lässt Waffenschaden zur Hülle des Schiffs "durchsickern", auch wenn die Schilde oben sind. Die Schildzerrüttung (Disruption) lässt mit der Zeit nach, doch wenn du sie dir selbst zufügst, verliert sie nicht an Wirkung, wenn deine Schilde durchlässiger werden.`
+
+tip "firing discharge / shot:"
+	`Von dieser Waffe pro Schuss über die Zeit an deinem Schiff verursachter Schildschaden.`
+
+tip "firing corrosion / shot:"
+	`Von dieser Waffe pro Schuss über die Zeit an deinem Schiff verursachter Hüllenschaden.`
+
+tip "firing leak / shot:"
+	`Pro Schuss über die Zeit an deinem Schiff verursachter Treibstoffschaden.`
+
+tip "firing burn / shot:"
+	`Pro Schuss über die Zeit an deinem Schiff verursachter Hitzeschaden.`
+
+tip "% firing energy / shot:"
+	`Pro Schuss verbrauchte Energie, als Prozentsatz der gesamten Energiekapazität des Schiffs.`
+
+tip "% firing heat / shot:"
+	`Pro Schuss erzeugte Hitze, als Prozentsatz der maximalen Hitzekapazität des Schiffs.`
+
+tip "% firing fuel / shot:"
+	`Pro Schuss verbrauchter oder verlorener Treibstoff, als Prozentsatz des gesamten Treibstoffs des Schiffs.`
+
+tip "% firing hull / shot:"
+	`Pro Schuss an deinem Schiff verursachter Hüllenschaden, als Prozentsatz deiner gesamten Hüllenstärke.`
+
+tip "% firing shields / shot:"
+	`Pro Schuss an deinem Schiff verursachter Schildschaden, als Prozentsatz deiner gesamten Schildstärke.`
+
+tip "inaccuracy:"
+	`Maximale Ungenauigkeit dieser Waffe in Grad. Ein Wert von eins bedeutet, dass die Waffe höchstens ein Grad am Ziel vorbeizielt.`
+
+tip "blast radius:"
+	`Alles innerhalb dieser Entfernung (auch freundliche Schiffe) wird beschädigt, wenn die Waffe etwas trifft.`
+
+tip "missile strength:"
+	`Der Widerstand dieses Geschosses gegen Abwehrschüsse von Raketenabwehr.`
+
+tip "anti-missile:"
+	`Die Stärke der Raketenabwehr-Schüsse. Höhere Werte machen es leichter, stärkere Geschosse zu zerstören.`
+
+tip "tractor beam:"
+	`Die Geschwindigkeit, mit der diese Waffe Treibgut zu sich heranzieht.`
+
+tip "mining precision:"
+	`Ein Maß dafür, wie gut diese Waffe beim Abbau wertvolles Material schont. Waffen mit positiver Präzision liefern höhere Erträge, negative Präzision liefert geringere. Manche abbaubaren Objekte sind zäher als andere und lassen sich daher weniger leicht in ihrem Ertrag verändern.`
+
+
+
+# Shop Tips:
+tip "outfitter: b"
+	`Beim Ausrüster kaufen und in die aktuell gewählten Schiffe einbauen.`
+	`Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal zu kaufen. Halte mehrere dieser Tasten gedrückt für größere Mengen.`
+
+tip "outfitter: s"
+	`Aus Frachtraum, Lager oder den aktuell gewählten Schiffen verkaufen, in dieser Reihenfolge.`
+	`Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal zu verkaufen. Halte mehrere dieser Tasten gedrückt für größere Mengen.`
+
+tip "outfitter: i"
+	`Aus Frachtraum oder Lager in die aktuell gewählten Schiffe einbauen, in dieser Reihenfolge.`
+	`Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal einzubauen. Halte mehrere dieser Tasten gedrückt für größere Mengen.`
+
+tip "outfitter: u"
+	`Aus den aktuell gewählten Schiffen ausbauen, in den Frachtraum, wenn dort Platz ist, sonst ins Lager.`
+	`Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal auszubauen. Halte mehrere dieser Tasten gedrückt für größere Mengen.`
+
+tip "outfitter: c"
+	`Das Teil wenn möglich aus dem Planetenlager in den Frachtraum übertragen. Sonst beim Ausrüster kaufen.`
+	`Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal zu verschieben. Halte mehrere dieser Tasten gedrückt für größere Mengen.`
+
+tip "outfitter: r"
+	`Das Teil aus Frachtraum, den aktuell gewählten Schiffen oder vom Ausrüster ins Planetenlager verschieben, in dieser Reihenfolge.`
+	`Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal einzulagern. Halte mehrere dieser Tasten gedrückt für größere Mengen.`
+
+tip "shipyard: b"
+	`Dieses Schiff kaufen.`
+	`Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Schiffe auf einmal zu kaufen. Halte mehrere dieser Tasten gedrückt für größere Mengen.`
+
+tip "shipyard: s"
+	`Die gewählten Schiffe samt Ausrüstung verkaufen.`
+
+tip "shipyard: r"
+	`Die gewählten Schiffe neu verkabeln und ihre Bordcomputer freischalten.`
+
+tip "shipyard: u"
+	`Die Rümpfe der gewählten Schiffe verkaufen, die Ausrüstung aber im Lager behalten.`
+
+
+
+# Flight checks:
+tip "no bunks!"
+	`Dieses Schiff braucht Crew zum Betrieb, hat aber keine Kojen.`
+
+tip "overheating!"
+	`Die Ausrüstung dieses Schiffs erzeugt so viel Hitze, dass es im Moment des Starts überhitzen würde. Du musst entweder mehr Kühlung einbauen oder einige der Hitze erzeugenden Teile entfernen.`
+
+tip "no energy!"
+	`Dieses Schiff hat keine Energiequelle für seine Systeme. Du musst eine Art Generator einbauen.`
+
+tip "no fuel!"
+	`Dieses Schiff hat nicht genug Treibstoff, um seine Systeme mit Energie zu versorgen. Du musst die Treibstoffkapazität erhöhen.`
+
+tip "no thruster!"
+	`Dieses Schiff kann sich nicht bewegen. Du musst Schubtriebwerke einbauen.`
+
+tip "no steering!"
+	`Dieses Schiff kann sich nicht drehen. Du musst Steuersysteme einbauen.`
+
+tip "locked systems"
+	`Du hast keinen Zugriff auf die Computersysteme dieses Schiffs. Bis du das Schiff in einer Werft neu verkabelst, sind seine Fähigkeiten eingeschränkt, und es kann nicht dein Flaggschiff sein.`
+
+tip "insufficient bunks?"
+	`Dieses Schiff hat nicht genug Kojen für seine Crew. Es könnte zu zufälligen Zeiten nicht mehr reagieren.`
+
+tip "insufficient heat?"
+	`Dieses Schiff ist im Leerlauf zu kalt, um einige seiner Triebwerke zu nutzen. Seine Bewegung kann behindert sein, wenn es keine andere Möglichkeit hat, Hitze zu erzeugen.`
+
+tip "afterburner only?"
+	`Das einzige Schubtriebwerk dieses Schiffs ist ein Nachbrenner. Es kann sich eventuell nicht bewegen, wenn dem Nachbrenner der Treibstoff ausgeht.`
+
+tip "reverse only?"
+	`Dieses Schiff hat ein Rückwärtstriebwerk, aber kein Vorwärtstriebwerk. Es könnte sehr schwer zu manövrieren sein.`
+
+tip "battery only?"
+	`Dieses Schiff kann keine Energie erzeugen. Es könnte liegen bleiben und sich nicht mehr bewegen können, wenn seine Batterien leer sind.`
+
+tip "limited thrust?"
+	`Die Energieversorgung dieses Schiffs reicht nicht aus, um die Schubtriebwerke mit voller Leistung zu betreiben. Höchstgeschwindigkeit und Beschleunigung werden geringer sein.`
+
+tip "limited turn?"
+	`Die Energieversorgung dieses Schiffs reicht nicht aus, um die Steuerung mit voller Leistung zu betreiben. Die Drehrate wird geringer sein.`
+
+tip "limited movement?"
+	`Die Energieversorgung dieses Schiffs reicht nicht aus, um Schubtriebwerke und Steuerung gleichzeitig zu betreiben. Die Bewegung wird eingeschränkt sein.`
+
+tip "solar power?"
+	`Dieses Schiff wird ausschließlich mit Solarenergie betrieben. Es kann schwierig zu manövrieren sein, wenn du zu weit vom Zentrum eines Sternensystems wegfliegst, weil deine Triebwerke dann nur einen Bruchteil der benötigten Leistung haben.`
+
+tip "fuel?"
+	`Dieses Schiff verbraucht Treibstoff, hat aber zu wenig Speicher. Beim Start wäre ihm sofort der Treibstoff ausgegangen.`
+
+tip "no hyperdrive?"
+	`Dieses Schiff hat keinen Hyperantrieb. Beim Start könnte es dieses Sternensystem nicht verlassen.`
+
+tip "no fuel?"
+	`Dieses Schiff hat zu wenig Treibstoffkapazität für einen Hyperraumsprung. Beim Start könnte es dieses Sternensystem nicht verlassen.`
+
+tip "no bays?"
+	`Es sind nicht genug Hangars frei, um dieses Schiff mitzuführen. Beim Start könnte es dieses Sternensystem nicht verlassen.`
+
+tip "insufficient energy to fire?"
+	`Dieses Schiff hat zu wenig Energiespeicher, um eine eingebaute Waffe abzufeuern. Baue Teile ein, die deinen Energiespeicher erhöhen, oder stelle, falls du keinen Energiespeicher hast, sicher, dass deine "Surge"-Energie größer ist als die Feuerenergie pro Schuss deiner Waffen.`
+
+
+
+# Controls
+tip "Forward thrust"
+	`Dein Flaggschiff nach vorn beschleunigen.`
+
+tip "Turn left"
+	`Dein Flaggschiff nach links drehen.`
+
+tip "Turn right"
+	`Dein Flaggschiff nach rechts drehen.`
+
+tip "Reverse"
+	`Dein Flaggschiff entgegen seiner aktuellen Flugrichtung drehen. Sind Rückwärtstriebwerke eingebaut, rückwärts beschleunigen.`
+	`Mit <shift> hältst du dein Schiff an.`
+
+tip "Fire afterburner"
+	`Den Nachbrenner deines Flaggschiffs zünden, falls einer eingebaut ist.`
+
+tip "Auto steer"
+	`Ist die Einstellung "Automatic aiming" aus, wird das automatische Zielen aktiviert, solange diese Taste gehalten wird.`
+
+tip "Land on planet / station"
+	`Auf dem gewählten Planeten landen. Ist kein Planet gewählt, wird automatisch einer zum Landen gewählt, oder es wird versucht, auf dem Planeten zu landen, über dem du bei niedriger Geschwindigkeit direkt bist. Ist schon ein Planet gewählt, springt doppeltes Antippen zum nächsten Planeten.`
+
+tip "Initiate hyperspace jump"
+	`Einen Hyperraumsprung gemäß deinem aktuellen Reiseplan einleiten. Hast du keinen Reiseplan, wird ein Sprung in die nächstgelegene Richtung deiner Blickrichtung eingeleitet. Gedrückt gehalten, befiehlt es deinen Begleitschiffen, sich bereit zu machen, und leitet den Sprung erst beim Loslassen ein.`
+	`Mit <shift> springt deine Flotte erst, wenn jedes Schiff der Flotte für jedes System des Reiseplans bereit ist, statt dass du die Taste in jedem System neu halten musst.`
+
+tip "View star map"
+	`Das Sternenkarten-Fenster öffnen.`
+
+tip "View player info"
+	`Das Pilotenfenster öffnen.`
+
+tip "Select nearest hostile ship"
+	`Das nächste feindliche Schiff auswählen.`
+	`Mit <shift> wird das nächste Schiff unabhängig von seiner Feindlichkeit gewählt.`
+
+tip "Select next ship"
+	`Das nächste Schiff im System auswählen, das kein Begleitschiff ist, und dabei alle Schiffe durchgehen.`
+	`Mit <shift> gehst du die Begleitschiffe durch.`
+
+tip "Talk to selected ship"
+	`Das gewählte Schiff oder den gewählten Planeten anfunken. Sind Schiff und Planet gewählt, wird das Schiff angefunkt.`
+	`Mit <shift> wird der Planet angefunkt.`
+
+tip "Board selected ship"
+	`Das gewählte Schiff entern. Ist kein enterbares Schiff gewählt, wird anhand der Einstellung "Boarding target priority" ein Schiff zum Entern ausgewählt.`
+	`Mit <shift> wird ein Begleitschiff zum Entern ausgewählt.`
+
+tip "Select nearest asteroid"
+	`Den nächsten Asteroiden anhand der Einstellung "Target asteroid based on" auswählen.`
+
+tip "Scan selected ship"
+	`Das gewählte Schiff scannen, wenn du Ausrüstungs- oder Frachtscanner eingebaut hast.`
+
+tip "Fire primary weapon"
+	`Alle Primärwaffen deines Flaggschiffs abfeuern. Die Einstellung "automatic firing" feuert nur die Waffen ab, die in Reichweite deines Ziels sind.`
+
+tip "Toggle turret tracking"
+	`Die Einstellung "Turret tracking" zwischen "focused" und "opportunistic" umschalten. Mehr Details im Tooltip der Einstellung "Turret tracking" im Reiter Settings.`
+
+tip "Select secondary weapon"
+	`Zur nächsten Sekundärwaffe deines Flaggschiffs wechseln. Nach dem Durchgehen aller Sekundärwaffen einzeln werden alle Sekundärwaffen zugleich gewählt, danach keine Waffe.`
+	`Sekundärwaffen können auch durch Klick auf ihre Symbole im HUD gewählt werden. Mit Strg+Klick wählst du mehrere Waffen.`
+
+tip "Fire secondary weapon"
+	`Die gewählten Sekundärwaffen deines Flaggschiffs abfeuern.`
+
+tip "Toggle cloaking device"
+	`Die Tarnvorrichtungen deiner Flotte, falls eingebaut, ein- oder ausschalten.`
+
+tip "Turret aim override (hold)"
+	`Türme zielen zum Mauszeiger, solange diese Taste gehalten wird. Ist die Einstellung "Aim turrets with mouse" aktiv, ist es umgekehrt.`
+
+tip "Mouse turning (hold)"
+	`Dein Flaggschiff dreht sich zur Maus, solange diese Taste gehalten wird. Damit die Mausdrehung immer aktiv ist, aktiviere die Einstellung "Control ship with mouse". Ist diese Einstellung aktiv, schaltet das Halten dieser Taste die Mausdrehung aus.`
+
+tip "Show main menu"
+	`Das Hauptmenü öffnen.`
+
+tip "Toggle fullscreen"
+	`Umschalten, ob das Spiel im Vollbildmodus läuft.`
+
+tip "Toggle fast-forward"
+	`Einen 3-fachen Schnellvorlauf umschalten. Der Schnellvorlauf kann durch die Einstellung "Interrupt fast-forward" automatisch beendet werden. Ist die Taste auf Feststelltaste gelegt, bestimmt der Zustand der Feststelltaste den Schnellvorlauf.`
+
+tip "Pause"
+	`Die Zeit im Spiel anhalten. Du kannst weiterhin Schiffe wählen, Befehle geben und Menüs bedienen.`
+
+tip "Show help"
+	`Die Hilfedialoge anzeigen, die zu deinem aktuellen Fenster und deiner Situation passen. Nutzt dieselben Hilfedialoge wie die Einstellung "Reactivate first-time help" und zwingt sie zum Erscheinen, auch wenn sie schon einmal erschienen sind.`
+
+tip "View message log"
+	`Das Logfenster öffnen, das Statusmeldungen und Funksprüche anderer Schiffe enthält, die seit dem Laden des aktuellen Piloten empfangen wurden.`
+
+tip "Toggle performance info"
+	`Die Einstellung "Show CPU / GPU load" umschalten.`
+
+tip "Deploy / recall fighters"
+	`Mitgeführte Schiffe (z. B. Jäger, Drohnen) deiner Flotte ausschleusen oder zurückrufen. Erfordert Trägerschiffe mit Platz für die mitgeführten Schiffe.`
+	`Mitgeführte Schiffe können automatisch zum Träger zurückkehren, wenn sie beschädigt sind, und nach der Reparatur wieder ausrücken, je nach Einstellung "Damaged fighters retreat".`
+	`Mit gehaltener <shift>-Taste oder bei deaktivierter genannter Einstellung bleiben Jäger ausgeschleust, bis sie manuell zurückgerufen werden.`
+
+tip "Fleet: Fight my target"
+	`Befiehl deiner ganzen Flotte, das Feuer auf das gewählte Ziel zu konzentrieren. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese. Dieser Befehl kann auch per Rechtsklick auf ein feindliches Schiff gegeben werden.`
+
+tip "Fleet: Toggle hold fire"
+	`Befiehl deiner Flotte, das Feuer einzustellen, außer sie bekommt danach ein bestimmtes Ziel zugewiesen. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese.`
+
+tip "Fleet: Gather around me"
+	`Befiehl deiner Flotte, sich um dein Flaggschiff zu sammeln. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese. Du kannst Begleitschiffen auch befehlen, sich um ein anderes Schiff zu sammeln, indem du mit Rechtsklick auf ein freundliches Schiff klickst.`
+	`Mit <shift> änderst du das Formationsmuster deiner Flotte.`
+
+tip "Fleet: Hold position"
+	`Befiehl deiner Flotte, ihre aktuelle Position zu halten. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese. Dieser Befehl kann auch per Rechtsklick auf leeren Raum gegeben werden.`
+
+tip "Fleet: Toggle ammo usage"
+	`Die Einstellung "Escorts expend ammo" umschalten.`
+
+tip "Fleet: Harvest flotsam"
+	`Befiehl deiner Flotte, nahes Treibgut (z. B. abgeworfene Fracht) einzusammeln. Die Einstellung "Flotsam collection" muss deinen Begleitschiffen erlauben, Treibgut aufzusammeln.`
+
+tip "Fleet: Scan my target"
+	`Befiehl deiner Flotte, ein Ziel zu scannen. Erfordert, dass deine Begleitschiffe Fracht- oder Ausrüstungsscanner eingebaut haben. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese.`
+
+
+
+# Settings
+tip "Main zoom factor"
+	`Den Hauptzoomfaktor erhöhen (die Größe von Oberfläche und Spielgeschehen). Springt auf 100 zurück, wenn der Zoom die Grenzen deines Bildschirms überschreitet.`
+
+tip "View zoom factor"
+	`Den Zoomfaktor der Spielansicht im Flug erhöhen. Kann auch mit den Tasten + und - und dem Mausrad geändert werden.`
+
+tip "Text alignment"
+	`Legt die horizontale Textausrichtung von Absätzen in der gesamten Oberfläche fest.`
+	`- "left": linksbündig.`
+	`- "right": rechtsbündig.`
+	`- "center": zentriert.`
+	`- "justified": Blocksatz, mit zusätzlichem Abstand zwischen den Wörtern, damit der Text an beiden Rändern abschließt.`
+
+tip "UI font size"
+	`Legt die Schriftgröße für Text in verschiedenen Teilen der Oberfläche fest. Beachte, dass das nur Text betrifft, der in Bereichen angezeigt wird, die sich vergrößern oder scrollen lassen, um eine größere Schrift aufzunehmen. Willst du die Größe des gesamten Texts erhöhen, erhöhe den Hauptzoomfaktor.`
+
+tip "Screen mode"
+	`Umschalten, ob das Spiel im Fenster- oder Vollbildmodus läuft. Kann auch mit der Steuerung "Toggle fullscreen" umgeschaltet werden.`
+
+tip "VSync"
+	`VSync zwischen aus, an und adaptiv umschalten (falls dein Computer es unterstützt).`
+
+tip "Camera acceleration"
+	`Bestimmt, wo die Bildschirmmitte beim Beschleunigen relativ zum Flaggschiff liegt.`
+	`- "off": Die Kamera ist auf das Flaggschiff fixiert.`
+	`- "on": Die Kamera folgt hinterher.`
+	`- "reversed": Die Kamera eilt voraus.`
+
+tip "Show CPU / GPU load"
+	`Zeigt CPU-Last, GPU-Last und Verbrauch an virtuellem Speicher oben am Bildschirm an. CPU- und GPU-Last werden als die Zeit angegeben, die das Berechnen bzw. Zeichnen jedes Bildes dauert. Die Prozentwerte geben an, wie lange das Berechnen oder Zeichnen jedes Bildes im Verhältnis zur Zielrate dauert, und die beträgt 60 Bilder/Sekunde für die GPU und 60 Ticks/Sekunde (oder 180 Ticks/Sekunde mit Schnellvorlauf) für die CPU. Eine Last von über 100 % bedeutet, dass das Spiel langsamer als die Zielrate läuft.`
+
+tip "Render motion blur"
+	`Umschalten, ob Bewegungsunschärfe für alle bewegten Objekte gerendert wird.`
+
+tip "Reduce large graphics"
+	`Die Größe sehr großer (Bilder mit mindestens 1 Million Pixeln) oder aller Grafiken auf die halben Abmessungen verkleinern. Oberflächen-Sprites sind ausgenommen. (Nicht empfohlen für hochauflösende Bildschirme, kann aber zum Freigeben von Speicher genutzt werden. Erfordert einen Spielneustart.)`
+
+tip "Defer loading images"
+	`Das Laden bestimmter Bilder aufschieben, sodass sie erst bei Bedarf geladen werden, statt beim ersten Öffnen des Spiels. Das ergibt eine kürzere Startzeit und geringeren VRAM-Verbrauch, aber du kannst erleben, dass Sprites beim Laden plötzlich erscheinen. Empfohlen für Systeme mit wenig VRAM. (Erfordert einen Spielneustart.)`
+
+tip "Draw background haze"
+	`Den Hintergrunddunst im Flug zeichnen.`
+
+tip "Draw starfield"
+	`Das Hintergrund-Sternenfeld im Flug zeichnen.`
+
+tip "Fixed starfield zoom"
+	`Das Hintergrund-Sternenfeld mit fester Zoomstufe zeichnen, statt sich mit der Zoomstufe der Ansicht zu ändern.`
+
+tip "Parallax background"
+	`Parallaxe für Objekte im Hintergrund hinzufügen, also für Dunst und Sternenfeld.`
+	`- "fancy": drei Parallaxe-Ebenen.`
+	`- "fast": eine Parallaxe-Ebene.`
+	`- "off": keine Parallaxe.`
+
+tip "Animate main menu background"
+	`Die Hintergrundsterne und den Dunst im Hauptmenü animieren.`
+
+tip "Show hyperspace flash"
+	`Beim Hyperraumsprung zwischen Systemen einen weißen Blitz erzeugen.`
+
+tip "Extended jump effects"
+	`Beim Springen zwischen Systemen zusätzliche Bewegungsunschärfe im Hintergrund hinzufügen. Die Optionen "medium" und "heavy" bestimmen, wie intensiv der Effekt ist.`
+
+tip "Ship outlines in shops"
+	`Steuert die Darstellung der Schiffssymbole deiner Flotte in Werft und Ausrüster.`
+	`- "fancy": wendet einen Sobel-Filter auf alle Schiffe an. Das kann bei großen Flotten und/oder auf leistungsschwachen Computern zu hoher GPU-Last führen.`
+	`- "fast": nutzt nur das Sprite des Schiffs.`
+
+tip "Ship outlines in HUD"
+	`Steuert die Darstellung der Symbole deines Flaggschiffs und des Zielschiffs im HUD.`
+	`- "fancy": wendet einen Sobel-Filter auf die Sprites an. Das kann bei manchen Schiffen auf sehr alten oder leistungsschwachen Computern zu hoher GPU-Last führen.`
+	`- "fast": nutzt nur das Sprite des Schiffs.`
+
+tip "Cloaked ship outlines"
+	`Steuert die Darstellung getarnter Begleitschiffe.`
+	`- "fancy": lässt das Schiff durchsichtig werden und zeichnet einen roten Umriss.`
+	`- "fast": färbt das Schiff einfach rot.`
+
+tip "Texture filtering"
+	`Wählt das Interpolationsverfahren beim Abtasten von Texturen. (Erfordert einen Spielneustart.)`
+	`- "linear": ergibt ein weicheres, unschärferes Bild.`
+	`- "nearest": ergibt ein schärferes, blockigeres Bild.`
+
+tip "Show status overlays"
+	`Zeigt im Flug Statusanzeigen über allen Schiffen an. Die Statusanzeigen zeigen Schilde und Hülle eines Schiffs.`
+	`- "off": Anzeigen erscheinen nie.`
+	`- "always on": Anzeigen erscheinen immer.`
+	`- "damaged": Anzeigen erscheinen nur bei Schiffen, die Schaden genommen haben.`
+	`- "on hit": Anzeigen erscheinen kurz bei Schiffen, die gerade Schaden genommen haben.`
+	`- "--": Diese Einstellung ist in den Untereinstellungen unten nach Schiffskategorie aufgeschlüsselt.`
+
+tip "   Show flagship overlay"
+	`Zeigt im Flug eine Statusanzeige über deinem Flaggschiff an.`
+
+tip "   Show escort overlays"
+	`Zeigt im Flug Statusanzeigen über deinen Begleitschiffen an.`
+
+tip "   Show enemy overlays"
+	`Zeigt im Flug Statusanzeigen über feindlichen Schiffen an.`
+
+tip "   Show neutral overlays"
+	`Zeigt im Flug Statusanzeigen über freundlichen und neutralen Schiffen an.`
+
+tip "Show missile overlays"
+	`Zeigt eine Anzeige über feindlichen Raketen an. Die Anzeige verrät die Gefahr der Raketen: Je stärker eine Rakete im Verhältnis zu den Trefferpunkten deines Flaggschiffs ist, desto intensiver wird sie dargestellt.`
+
+tip "Turret overlays"
+	`Zeigt Anzeigen an den Türmen deines Flaggschiffs mit toten Winkeln an. Mit "blindspots only" werden die Anzeigen nur gezeigt, wenn tote Winkel das Feuer der Türme blockieren.`
+
+tip "Show asteroid scanner overlay"
+	`Ist auf deinem Flaggschiff ein Asteroidenscanner eingebaut, wird eine Anzeige für nahe Asteroiden eingeblendet.`
+
+tip "Highlight ships"
+	`Legt fest, ob Schiffe im Flug hervorgehoben werden.`
+	`- "flagship": Dein Flaggschiff wird grün hervorgehoben.`
+	`- "owned ships": Dein Flaggschiff und alle deine Begleitschiffe werden hervorgehoben.`
+	`- "all": Alle Schiffe werden in ihrer Radarfarbe hervorgehoben.`
+
+tip "Rotate flagship in HUD"
+	`Dreht das Symbol deines Flaggschiffs im HUD passend zur tatsächlichen Drehung deines Flaggschiffs.`
+
+tip "Show planet labels"
+	`Zeigt eine Anzeige an nahen landbaren Planeten und Stationen an.`
+
+tip "Show mini-map"
+	`Steuert die Anzeige einer Minikarte der nahen Systeme.`
+	`- "off": Die Minikarte wird nie gezeigt.`
+	`- "when jumping": Die Minikarte erscheint nur beim Einleiten eines Hyperraumsprungs.`
+	`- "always on": Die Minikarte ist im Flug immer da.`
+
+tip "Clickable radar display"
+	`Aktiviert die Möglichkeit, über die Radar-Minikarte des Systems Befehle an deine Begleitschiffe zu schicken.`
+
+tip "Alert indicator"
+	`Steuert einen Hinweis, wenn feindliche Schiffe dein aktuelles System betreten.`
+	`- "off": Es gibt keinen Hinweis.`
+	`- "audio": Es ertönt eine Sirene.`
+	`- "visual": Ein Warnsymbol erscheint am Radar des Systems.`
+	`- "both": Es gibt sowohl den Ton- als auch den Bildhinweis.`
+
+tip "Extra fleet status messages"
+	`Zeigt zusätzliche Statusmeldungen über Begleitschiffe deiner Flotte an, zum Beispiel wenn sie zu wenig Crew haben oder Treibgut einsammeln.`
+
+tip "EVE-style mouse control"
+	`Nur mit der Maus steuern. Linksklick auf leeren Raum: dorthin fliegen. Doppelklick auf einen Planeten oder ein Schiff: annähern. Rechtsklick auf leeren Raum: anhalten. Rechtsklick auf ein Schiff: annähern. Rechtsklick auf einen Planeten: landen. Mittelklick: ein Ziel erfassen (auf leerem Raum: Ziele aufheben). Seitentasten: Fluggeschwindigkeit senken oder erhöhen. Gewählte Begleitschiffe bekommen ihre Befehle weiterhin wie bisher. Die Tastatur funktioniert weiter und bricht Mausflugbefehle ab.`
+
+tip "Control ship with mouse"
+	`Ist das aktiv, dreht sich dein Flaggschiff immer zur Maus. Um die Mausdrehung per Tastendruck zu aktivieren, siehe die Steuerung "Mouse turning (hold)".`
+
+tip "Aim turrets with mouse"
+	`Ist das aktiv, zielen deine Türme auf die Mausposition. Siehe die Tastenbelegung "Turret aim override (hold)", um per gehaltener Taste umzuschalten.`
+
+tip "Automatic aiming"
+	`Dreht dein Schiff automatisch zu deinem Ziel, um feste Waffen auszurichten.`
+	`Hast du mehrere feste Waffen mit unterschiedlichen Geschossgeschwindigkeiten, wird mit den Waffen mit dem höchsten Schaden pro Sekunde gezielt.`
+	`Hast du aktive und geladene nicht zielsuchende Waffen, die Munition verbrauchen, werden diese zum Zielen genutzt, damit deine begrenzte Munition etwas bringt, auch wenn deine Primärwaffen einen höheren Schaden pro Sekunde haben.`
+
+tip "Automatic firing"
+	`Feuert deine Primärwaffen automatisch ab, wenn dein Gegner in Reichweite der Waffe ist.`
+
+tip "Turret tracking"
+	`Die Strategie, die die Türme deiner Flotte beim Anvisieren von Feinden nutzen.`
+	`- "focused": Alle Türme greifen dasselbe Ziel an.`
+	`- "opportunistic": Türme visieren die Schiffe an, auf die sie am nächsten ausgerichtet sind, sodass mehrere Feinde gleichzeitig bekämpft werden können.`
+
+tip "Asteroid targeting"
+	`Die Strategie, die die Steuerung "Select nearest asteroid" zum Auswählen von Asteroiden nutzt.`
+	`- "proximity": wählt den nächsten Asteroiden.`
+	`- "expected value": wählt den Asteroiden mit dem höchsten Erwartungswert aller Beute bei seiner Zerstörung.`
+	`- "quality": wählt den Asteroiden mit dem wertvollsten Erz.`
+
+tip "Boarding target priority"
+	`Die Strategie, die die Steuerung "Board selected ship" zum Auswählen von Schiffen nutzt, wenn du keines anvisiert hast.`
+	`- "proximity": wählt das nächste Schiff.`
+	`- "value": wählt das wertvollste Schiff; der Wert wird geschätzt, wenn du die Ausrüstung des Schiffs nicht gescannt hast.`
+	`- "mixed": berücksichtigt den Wert geteilt durch die Entfernung zum Schiff.`
+
+tip "Escorts expend ammo"
+	`Die Strategie, nach der deine Begleitschiffe entscheiden, wann sie ihre Sekundärwaffen abfeuern. Kann mit der Steuerung "Fleet: Toggle ammo usage" umgeschaltet werden.`
+	`- "never": Deine Begleitschiffe benutzen nie ihre Sekundärwaffen.`
+	`- "frugal": Deine Begleitschiffe feuern ihre Sekundärwaffen nur, wenn ihre Trefferpunkte niedrig sind oder die Feinde im System stärker sind als deine Flotte und die Freundlichen.`
+	`- "always": Deine Begleitschiffe benutzen beim Feuern immer ihre Sekundärwaffen.`
+
+tip "   Regenerating ammo"
+	`Kann die Munition einer Sekundärwaffe im Flug nachwachsen, etwa Treibstoff durch einen Ramscoop, kannst du deinen Begleitschiffen sagen, diese Waffe großzügiger einzusetzen als Waffen mit begrenzter Munition.`
+	`- "default": Deine Begleitschiffe behandeln Sekundärwaffen mit nachwachsender Munition wie alle anderen Sekundärwaffen.`
+	`- "obey never": Deine Begleitschiffe nutzen nachwachsende Munition, wenn "Escorts expend ammo" auf frugal oder always steht, aber nicht, wenn es auf never steht.`
+	`- "freely": Deine Begleitschiffe benutzen beim Feuern immer ihre Sekundärwaffen mit nachwachsender Munition, auch wenn "Escorts expend ammo" auf never steht.`
+
+tip "Flotsam collection"
+	`Legt fest, welche deiner Schiffe Treibgut (im Weltraum schwebende Fracht) aufsammeln können. Treibgut wird automatisch aufgesammelt, wenn deine Schiffe es berühren.`
+	`- "off": Deine Schiffe sammeln nie Treibgut auf.`
+	`- "flagship only": Nur dein Flaggschiff sammelt Treibgut auf.`
+	`- "escorts only": Nur deine Begleitschiffe sammeln Treibgut auf.`
+	`- "on": Deine ganze Flotte sammelt Treibgut auf.`
+
+tip "Repair fighters in"
+	`Die Strategie zum Reparieren mitgeführter Schiffe (z. B. Jäger, Drohnen) deiner Flotte, solange sie an ihrem Träger angedockt sind.`
+	`- "series": repariert das Schiff mit den meisten Trefferpunkten, bis es voll repariert ist, und macht dann mit dem nächsten weiter.`
+	`- "parallel": repariert ständig das Schiff mit den wenigsten Trefferpunkten, sodass alle Schiffe gemeinsam an Trefferpunkten gewinnen.`
+
+tip "Damaged fighters retreat"
+	`Ausgeschleuste Jäger und Drohnen rufen sich automatisch zum Träger zurück, wenn ihre Gesundheit unter 50 % fällt, und rücken nach der Heilung über 75 % automatisch wieder aus, sofern kein manueller Rückrufbefehl gegeben wurde.`
+	`Können deine Jäger im angedockten Zustand nicht über diese Schwelle repariert werden, verlassen sie den Träger nicht, wenn du einen weiteren Ausschleusbefehl ohne gehaltene <shift>-Taste gibst.`
+	`Die Gesundheit eines Schiffs wird berechnet als Schilde plus die Hülle bis zu dem Punkt, an dem das Schiff außer Gefecht gesetzt wird.`
+
+tip "Fighters transfer cargo"
+	`Jäger übertragen beim Andocken ihre Fracht an ihr Trägerschiff.`
+
+tip "Rehire extra crew when lost"
+	`Heuert beim Landen zusätzliche Crew neu an, wenn du im Flug zusätzliche (nicht vorgeschriebene) Crew verloren hast.`
+
+tip "Automatically unpark flagship"
+	`Gibt ein Schiff, das an die erste Position der Schiffsliste gezogen wird, automatisch frei und macht es zu deinem Flaggschiff.`
+
+tip "Prioritize flagship use"
+	`Bei der Verteilung von Fracht und Passagieren auf deine Schiffe beim Start das Flaggschiff vor den Begleitschiffen bevorzugen. (Hat dein Flaggschiff nicht genug Platz, können einige Missionsfracht oder Passagiere trotzdem auf deine anderen Schiffe verlegt werden.)`
+
+tip "Deadline blink by distance"
+	`Bei Eilmissionen wird die Entfernung zum Ziel von der Frist abgezogen, um zu bestimmen, wie schnell die Kartenmarkierung blinken soll.`
+
+tip "Hide unexplored map regions"
+	`Legt einen dunklen Schleier über Regionen der Galaxis, die du noch nicht erkundet hast. Der Schleier hebt sich, wenn du Systeme erkundest.`
+
+tip "Show escort systems on map"
+	`Hast du Begleitschiffe, werden Systeme mit Begleitschiffen darin auf der Sternenkarte markiert.`
+
+tip "Show stored outfits on map"
+	`Hast du Ausrüstung auf einem Planeten eingelagert, werden Systeme mit eingelagerter Ausrüstung auf der Sternenkarte markiert.`
+
+tip "Always underline shortcuts"
+	`Unterstreicht bei allen Schaltflächen immer die Kurztaste. Wenn du in einem Fenster die Alt-Taste hältst, werden die Kurztasten auch unterstrichen, wenn diese Einstellung aus ist. Bei Schaltflächen mit einem doppelt unterstrichenen Zeichen ist die Kurztaste Umschalt plus das doppelt unterstrichene Zeichen.`
+
+tip "Reactivate first-time help"
+	`Die Hilfedialoge für das erste Mal wieder aktivieren.`
+
+tip "Interrupt fast-forward"
+	`Schaltet den Schnellvorlauf aus, sobald du landest oder im Flug ein Gespräch, ein Dialog oder ein anderes Fenster erscheint.`
+
+tip "Sell outfits without outfitter"
+	`Legt im Handelsfenster fest, ob die Schaltfläche "Sell Outfits" das Verkaufen von Ausrüstung auch dann erlaubt, wenn es keinen Ausrüster gibt, bei dem man sie zurückkaufen könnte.`
+
+tip "Confirm selling outfits"
+	`Legt im Handelsfenster fest, ob der Verkauf aller Ausrüstung im Frachtraum bestätigt werden muss.`
+
+tip "Confirm selling minables"
+	`Legt im Handelsfenster fest, ob der Verkauf von abbaubarem Material, Spezialgütern und anderem Treibgut, das du aufgesammelt hast, bestätigt werden muss.`
+
+tip "Sync FF to CapsLock"
+	`Ob der Schnellvorlauf mit dem Zustand der Feststelltaste (CapsLock) des Systems synchron sein soll. Die Standardeinstellung hält sie synchron, wenn die Schnellvorlauftaste die Feststelltaste ist.`
+
+tip "Landing zoom"
+	`Wendet beim Landen und Starten einen filmischen Zoom hinein und heraus an.`
+
+tip "Scroll speed"
+	`Die Geschwindigkeit des Scrollens in Fenstern, die scrollen können.`
+
+tip "Tooltip activation time"
+	`Wie lange du über einem Element verweilen musst, damit sein Tooltip erscheint.`
+
+tip "Date format"
+	`Das Format, in dem Datumsangaben im Spiel angezeigt werden.`
+
+tip "Parenthesize trade profits"
+	`Schaltet um, ob in der Häfen-Kartenansicht um mögliche Gewinne und Verluste Klammern gezeigt werden.`
+
+tip "Notify on destination"
+	`Steuert einen Hinweis, wenn du ein System betrittst, in dem ein Planet liegt, auf dem du für eine Mission landen musst.`
+	`- "off": Es wird kein Hinweis gegeben.`
+	`- "message": Zeigt eine Meldung mit den Planeten, auf denen du landen musst.`
+	`- "both": Zeigt die Meldung und spielt einen Benachrichtigungston.`
+
+tip "Save message log"
+	`Nimmt Nachrichtenprotokolle in die Pilotendateien auf, damit sie beim Schließen des Spiels oder Neuladen des Spielstands nicht verloren gehen. Das vergrößert die Spielstanddateien und kann die Ladezeiten erhöhen. Der gespeicherte Protokollverlauf kann im Nachrichtenprotokoll-Fenster gelöscht werden.`
+
+tip "Block screen saver"
+	`Ob dein Monitor sich dimmen und abschalten oder zum Bildschirmschoner wechseln darf, während das Spiel geöffnet ist.`
+
+tip "Auto refill ammo"
+	`Steuert, wie Munition aufgefüllt wird, wenn du den Ausrüster betrittst.`
+	`- "always": Munition wird automatisch aufgefüllt, wenn du die Credits dafür hast.`
+	`- "when free": Munition wird nur automatisch aufgefüllt, wenn sie dich nichts kostet, etwa wenn du Ersatzmunition im Frachtraum oder Lager hast.`
+	`- "ask": Du wirst beim Betreten des Ausrüsters gefragt, ob fehlende Munition aufgefüllt werden soll.`
+	`- "never": Du musst deine Munition immer von Hand auffüllen.`
+
+tip "Title bar theme"
+	`Wähle das Design der Titelleiste, oder lass "system default" stehen, um die Systemeinstellungen zu nutzen. (Verfügbar ab Windows 10; unter Windows 10 muss die Größe des Spielfensters geändert oder das Spiel neu gestartet werden, damit die Änderung wirkt.)`
+
+tip "Window rounding"
+	`Steuert das Aussehen der Fensterecken. (Verfügbar unter Windows 11.)`
+
+tip "Tribute confirmation"
+	`Ob ein Bestätigungsdialog angezeigt wird, wenn du versuchst, von einem Planeten Tribut zu verlangen.`
+	`- "off": Du wirst nie um Bestätigung gebeten.`
+	`- "friendly only": Du wirst nur bei Planeten um Bestätigung gebeten, denen gegenüber du freundlich gesinnt bist.`
+	`- "always": Du wirst immer um Bestätigung gebeten.`
+
+
+
+# Gamerules
+tip "Depreciative aging"
+	`Legt fest, ob altersbedingte Wertminderung aktiv ist. Auch wenn die Altersabschreibung ausgeschaltet ist, können gekaperte und geplünderte Güter separate Abschreibungswerte bekommen.`
+
+tip "Minimum value"
+	`Der niedrigste Wert, auf den ein Teil oder Schiff im Verhältnis zu seinem vollen Preis sinken kann. Alle gekauften Gegenstände starten bei 100 % Wert und sinken dann gemäß den anderen Abschreibungsregeln auf diesen Wert.`
+
+tip "Captured value"
+	`Der Wert, den gekaperte Teile und Schiffe haben. Ein Teil gilt als gekapert, wenn es in ein Schiff eingebaut ist, das gekapert wird. Eingebaute Teile, die vor dem Kapern aus dem Schiff genommen wurden, gelten stattdessen als geplündert.`
+	`Liegt dieser Wert über dem "Minimum value", sinken gekaperte Teile weiter auf den Mindestwert. Dieser Wert darf unter dem Mindestwert liegen; dann sind die Gegenstände auf diesen Wert festgelegt.`
+	`Beachte: Wenn du diesen Wert in einem bestehenden Spielstand änderst, beginnen früher gekaperte Gegenstände nicht zu altern, wenn der Wert über den "Minimum value" gesetzt wird.`
+
+tip "Plundered value"
+	`Der Wert, den geplünderte Teile haben. Ein Teil gilt als geplündert, wenn es in ein Schiff eingebaut war und bei einem Enterversuch aus diesem Schiff entfernt wird.`
+	`Liegt dieser Wert über dem "Minimum value", sinken geplünderte Teile weiter auf den Mindestwert. Dieser Wert darf unter dem Mindestwert liegen; dann sind die Teile auf diesen Wert festgelegt.`
+	`Beachte: Wenn du diesen Wert in einem bestehenden Spielstand änderst, beginnen früher geplünderte Gegenstände nicht zu altern, wenn der Wert über den "Minimum value" gesetzt wird.`
+
+tip "Jettisoned value"
+	`Der Wert, den Teile haben, die aus einem Schiff abgeworfen wurden oder die ein Schiff bei seiner Explosion fallen lässt. Ist er nicht gesetzt, behalten die Teile den Wert, den sie vor dem Abwurf hatten.`
+	`Liegt dieser Wert über dem "Minimum value", sinken abgeworfene Teile weiter auf den Mindestwert. Dieser Wert darf unter dem Mindestwert liegen; dann sind die Teile auf diesen Wert festgelegt.`
+	`Beachte: Wenn du diesen Wert in einem bestehenden Spielstand änderst, beginnen früher abgeworfene Gegenstände nicht zu altern, wenn der Wert über den "Minimum value" gesetzt wird.`
+
+tip "Cargo is plunder"
+	`Ist das falsch (false), gelten Teile, die aus dem Frachtraum eines Schiffs genommen wurden oder im Moment des Kaperns noch darin liegen, nicht als geplündert und werden mit dem "Minimum value" bewertet.`
+	`Ist das wahr (true), nutzen solche Teile stattdessen den "Plundered value".`
+
+tip "Grace period"
+	`Die Anzahl der Tage, die vergehen müssen, bevor ein neu gekauftes Teil oder Schiff an Wert zu verlieren beginnt. So hast du kurz Zeit, einen Gegenstand auszuprobieren und ihn zum vollen Wert zurückzuverkaufen, wenn er dir nicht gefällt.`
+
+tip "Maximum age"
+	`Die Anzahl der Tage, die nach Ende der Schonfrist vergehen müssen, bis ein Teil oder Schiff vollständig abgeschrieben ist.`
+
+tip "Daily depreciation"
+	`Der Prozentsatz des abschreibbaren Werts eines Gegenstands, den er von Tag zu Tag behält. Betrifft nur den exponentiellen Teil der Abschreibungsberechnung. Bei 100 % verliert ein Gegenstand trotzdem linear an Wert.`
+
+tip "Spawn attempt period"
+	`Die durchschnittliche Anzahl an Bildern, die das Spiel wartet, bevor es versucht, ein Personenschiff erscheinen zu lassen. Das Spiel würfelt in jedem Bild eine Zufallszahl zwischen 0 und diesem Wert minus eins. (Eine Sekunde hat 60 Bilder.) Fällt der Wert auf 0, wird ein Erscheinungsversuch für ein Personenschiff gemacht. Höhere Werte bedeuten also seltener erscheinende Personenschiffe.`
+
+tip "No spawn weight"
+	`Wird ein Erscheinungsversuch für ein Personenschiff gemacht, ist das das "Gewicht" der Chance, dass der Versuch fehlschlägt. Jedes Personenschiff hat ein "Gewicht", das seine Erscheinungschance bestimmt. Die Chance, dass ein einzelnes Personenschiff erscheint, ist sein Gewicht geteilt durch die Summe der Gewichte aller Personenschiffe und dieses Werts. Die Chance, dass ein Erscheinungsversuch fehlschlägt, ist also diese Zahl geteilt durch dieselbe Summe.`
+
+tip "NPC max mining time"
+	`Zufällig erscheinende NPCs mit der Persönlichkeit "mining" bauen im aktuellen System so viele Bilder lang ab, bevor sie sich etwas anderem zuwenden. Der Zweck dieser Grenze: Der Spieler soll NPC-Schiffe sehen können, die ihm zeigen, wie man abbaut, ohne dass das System von abbaubaren Asteroiden leergeräumt wird. Die Grenze gilt nicht für Abbauschiffe, die von einer Mission erzeugt werden.`
+
+tip "Universal frugal threshold"
+	`Schiffe mit der Persönlichkeit "frugal" benutzen Waffen, die Munition oder Treibstoff verbrauchen, nur, solange ihre Gesundheit (Schilde + Hülle - Hüllenstand bei Ausfall) bei oder unter diesem Prozentsatz liegt oder wenn die Feinde im System deutlich stärker sind als sie.`
+
+tip "Ships lock when captured"
+	`Legt fest, ob die Computer eines Schiffs beim Kapern "gesperrt" werden, wodurch einige ihrer Fähigkeiten ausfallen. Die Sperren eines Schiffs können durch Neuverkabeln in einer Werft entfernt werden.`
+	`Beschränkungen gesperrter Schiffe sind unter anderem: Sie können nicht dein Flaggschiff sein, keine Waffen abfeuern, keine Schildgeneratoren oder Hüllenreparatur nutzen, keine Jäger- oder Drohnenhangars nutzen und ihren Frachtraum oder ihre Kojen nicht für Missionen oder Handel verwenden.`
+
+tip "Rewiring cost multiplier"
+	`Wie viel das Neuverkabeln eines Schiffs kostet, im Verhältnis zum Chassispreis des Schiffs ohne Abschreibung.`
+
+tip "Locked hull value multiplier"
+	`Wie viel die Hülle eines Schiffs beim Verkauf einbringt, wenn seine Computersysteme gesperrt sind. Das wird mit der Abschreibung multipliziert.`
+
+tip "Universal ramscoop"
+	`Legt fest, ob der "universelle Ramscoop" bei allen Schiffen aktiv ist. Dieser Ramscoop liefert jedem Schiff eine sehr kleine Menge Treibstoff, egal ob ein echter Ramscoop eingebaut ist. Seine Stärke fällt viel stärker ab als bei normalen Ramscoops, sodass du so nah wie möglich an einem Stern sein musst, um echten Treibstoffgewinn zu haben. Ist er aktiv, musst du deinen Spielstand nicht neu laden, wenn dir der Treibstoff ausgeht und im System keine NPCs erscheinen, von denen du Treibstoff bekommen kannst.`
+
+tip "Minimum arrival distance"
+	`Die Mindest-Ankunftsentfernung für alle Systeme. Gilt für Hyperantrieb und Sprungantrieb. Hat das System eine definierte Ankunftsentfernung, die größer als dieser Wert ist, wird diese verwendet. Hat diese Spielregel den Wert "(unset)", wird immer der vom System definierte Wert genutzt.`
+
+tip "Minimum departure distance"
+	`Die Mindest-Abflugentfernung für alle Systeme. Ein Schiff kann ein System nur verlassen, wenn es weiter vom Systemzentrum entfernt ist als die Abflugentfernung. Hat ein System eine definierte Abflugentfernung, die größer als dieser Wert ist, wird diese verwendet.`
+
+tip "Habitable arrival distance"
+	`Ist das wahr, erzeugen Systeme ohne definierte Ankunftsentfernung eine, die der bewohnbaren Entfernung des Systems entspricht.`
+	`Beachte: Das unveränderte Spiel definiert keine Ankunftsentfernungen. Bei einem System ohne definierte Ankunftsentfernung erscheinen Schiffe in der Nähe eines bewohnten Planeten oder, falls es keinen gibt, nahe dem Systemzentrum.`
+
+tip "   Minimum distance"
+	`Ist die Spielregel "Habitable arrival distance" wahr, nutzen Systeme mit einer bewohnbaren Entfernung unter diesem Wert stattdessen diesen Wert als Ankunftsentfernung. Ist die Spielregel "Minimum arrival distance" gesetzt und höher als dieser Wert, wird stattdessen diese verwendet.`
+
+tip "   Maximum distance"
+	`Ist die Spielregel "Habitable arrival distance" wahr, nutzen Systeme mit einer bewohnbaren Entfernung über diesem Wert stattdessen diesen Wert als Ankunftsentfernung.`
+
+tip "Fleet multiplier"
+	`Ein globaler Multiplikator für die Erscheinungsrate zufälliger Flotten innerhalb von Systemen.`
+
+tip "Lock gamerules"
+	`Legt fest, ob Spielregeln geändert werden können, nachdem ein Pilot erstellt wurde. Ist das wahr, erscheint für diesen Piloten die Spielregel-Schaltfläche nicht mehr im Hauptmenü. Stellst du das bei einem bestehenden Piloten auf wahr, kommst du nach dem Verlassen nicht mehr zu diesem Menü zurück.`
+
+tip "Fighter crossfire immunity"
+	`Legt fest, welche mitgeführten Schiffe (Jäger und Drohnen) nach dem Außergefechtsetzen nur noch von Geschossen getroffen werden, wenn sie direkt anvisiert werden. Jäger und Drohnen sind zerbrechliche Schiffe, die für den Spieler schwer und/oder mühsam zu ersetzen sein können; diese Spielregel erhöht ihre Überlebensfähigkeit, ohne ihre Kampfkraft zu steigern. Außer Gefecht gesetzte mitgeführte Schiffe können weiterhin von Explosionen getroffen werden, ob von Waffen oder von explodierenden Schiffen.`
+	`- "none": Keine mitgeführten Schiffe sind betroffen.`
+	`- "player": Nur Schiffe im Besitz des Spielers sind betroffen.`
+	`- "all": Alle mitgeführten Schiffe sind betroffen.`
+
+tip "Universal ammo stocking"
+	`Legt fest, ob die Munition der meisten Sekundärwaffen, die du eingebaut hast oder im Frachtraum hast, bei jedem Ausrüster gekauft werden kann, auch wenn dieser Ausrüster Munition dieser Art normalerweise nicht verkauft. Die Beschreibung jeder Sekundärwaffe zeigt an, ob sie überall nachgekauft werden kann, wenn diese Regel gilt.`
+
+tip "Roll chance"
+	`Legt die Wahrscheinlichkeit fest, dass bei jedem Sprung in ein System ein Überfallflotten-Erscheinungsversuch stattfindet.`
+	`Überfallflotten sind feindliche Flotten, die in manchen Systemen erscheinen können, wenn die Frachtattraktivität deiner Flotte viel höher ist als ihre Abschreckung. (Das heißt: wenn du viel Frachtraum hast und nicht viel Feuerkraft, ihn zu verteidigen.) Ist diese Regel nicht 0 %, kannst du die Überfallchance deiner Flotte im Pilotenfenster ansehen.`
+
+tip "Attraction multiplier"
+	`Multipliziert den Überfall-Anziehungswert aller Schiffe deiner Flotte. 200 % bedeutet, dass du nur halb so viel Frachtraum für dieselbe Überfallchance brauchst, 50 % bedeutet, dass du doppelt so viel brauchst.`
+
+tip "Deterrence multiplier"
+	`Multipliziert den Überfall-Abschreckungswert aller Schiffe deiner Flotte. 200 % bedeutet, dass du nur halb so viel Feuerkraft für dieselbe Überfallchance brauchst, 50 % bedeutet, dass du doppelt so viel brauchst.`
+
+tip "Fleet spawn attempts"
+	`Bei jedem Sprung in ein System, wenn deine Flotte für Überfallflotten attraktiv ist und der Überfallwurf erfolgreich war, ist das die Höchstzahl an Flotten, die möglicherweise erscheinen können.`
+
+tip "Fleet size limitation"
+	`Legt fest, ob der Spieler nur eine begrenzte Anzahl an Begleitschiffen gleichzeitig aktiv haben kann. Ist das aktiv, werden dein Flaggschiff, geparkte Schiffe und mitgeführte Schiffe (Jäger und Drohnen) aus deiner Flottenkapazität ausgenommen. Du kannst dann keine Schiffe kapern, die dich über deine Kapazität bringen würden, und nicht von einem Planeten starten, wenn deine Kapazität erreicht ist.`
+	`- "none": Du kannst so viele Begleitschiffe haben, wie du willst.`
+	`- "ship cap": Du kannst nur bis zu einer bestimmten Anzahl an Begleitschiffen befehligen.`
+	`- "crew cap": Der Grund-Crewbedarf deiner aktiven Begleitschiffe darf eine bestimmte Grenze nicht überschreiten.`
+	`- "admin cap": Die Grenze ist an "Verwaltungskosten" gekoppelt, die jedes Schiff hat; größere Schiffe haben höhere Kosten.`
+
+tip "Default max escort count"
+	`Lautet die Flottengrößenbegrenzung "ship cap", ist das die Standard-Höchstzahl an Begleitschiffen, die du gleichzeitig aktiv haben kannst. Dieser Wert kann durch Story-Ereignisse erhöht werden. Eine Änderung bei einem bestehenden Piloten hat keine Wirkung.`
+
+tip "Default max escort crew"
+	`Lautet die Flottengrößenbegrenzung "crew cap", ist das die Standard-Höchstsumme der Grund-Pflichtcrew (also ohne durch Ausrüstung wie Türme hinzukommende Pflichtcrew) über alle deine Begleitschiffe, die du gleichzeitig haben kannst. Automatisierte Schiffe nutzen einen Crew-Äquivalentwert. Dieser Wert kann durch Story-Ereignisse erhöht werden. Eine Änderung bei einem bestehenden Piloten hat keine Wirkung.`
+
+tip `Default admin cap`
+	`Lautet die Flottengrößenbegrenzung "admin cap", ist das die Standard-Höchstverwaltungskapazität. Schiffe haben einzelne Verwaltungskosten, die auf deine Kapazität angerechnet werden. Dieser Wert kann durch Story-Ereignisse erhöht werden. Eine Änderung bei einem bestehenden Piloten hat keine Wirkung.`
+
+tip "Permadeath"
+	`Ob der Permadeath-Modus aktiv ist und wie er sich verhalten soll.`
+	`- "lock on death": Wenn du stirbst, wird dieser Pilot gesperrt. Du kannst danach keinen seiner Spielstände mehr laden, hast aber die Spielstanddateien zum Teilen und als Erinnerung.`
+	`- "delete on death": Wenn du stirbst, werden die Spielstanddateien dieses Piloten gelöscht.`
+	`- "lock on takeoff": Wenn du von einem Planeten startest, wird dieser Pilot gesperrt. Er wird beim Landen auf einem Planeten wieder entsperrt. Erzwingt, dass die Spielregel "Restricted save loading" an ist.`
+	`- "delete on takeoff": Wenn du von einem Planeten startest, wird die Spielstanddatei dieses Piloten gelöscht und erst beim Landen neu erstellt. Erzwingt, dass die Spielregeln "Single save file" und "Restricted save loading" an sind.`
+
+tip "Single save file"
+	`Ist das wahr, kann dieser Pilot immer nur eine einzige Spielstanddatei haben. Du kannst keine Schnappschüsse erstellen, und das Spiel legt keine Autospeicherungen früherer Tage an. Es wird nur dein letzter Landepunkt gespeichert.`
+
+tip "Restricted save loading"
+	`Ist das wahr, kann dieser Pilot keine Spielstände laden, solange er nicht in der Sicherheit eines Planeten ist.`
+
+tip "Profit sharing"
+	`Legt fest, ob und wie der Wert gekaperter Schiffe unter den Crewmitgliedern deines Flaggschiffs aufgeteilt wird.`
+	`- "off": Du behältst den vollen Wert des gekaperten Schiffs.`
+	`- "dead crew": Den Familien von Crewmitgliedern, die beim Kapern eines Schiffs gestorben sind, müssen Hinterbliebenenleistungen gezahlt werden. Eine Mindestzahlung pro Gefallenem kann unabhängig vom Kaperfolg ebenfalls anfallen.`
+	`- "surviving crew": Überlebende Crewmitglieder müssen einen Bonus bekommen, der sich nach dem Wert des gekaperten Schiffs richtet.`
+	`- "all crew": Sowohl gestorbene als auch überlebende Crew müssen nach den oben genannten Regeln bezahlt werden.`
+
+tip "Captain shares"
+	`Ist die Beteiligung am Kaperprofit aktiv und kaperst du erfolgreich ein Schiff, ist das die Anzahl der Anteile am Wert des gekaperten Schiffs, die du als Kapitän bekommst.`
+
+tip "Dead crew shares"
+	`Ist die Beteiligung am Kaperprofit auf "dead crew" oder "all crew" gestellt, ist das die Anzahl der Anteile am Wert des gekaperten Schiffs, die jede Familie gestorbener Crewmitglieder bekommt.`
+
+tip "Surviving crew shares"
+	`Ist die Beteiligung am Kaperprofit auf "surviving crew" oder "all crew" gestellt, ist das die Anzahl der Anteile am Wert des gekaperten Schiffs, die jedes überlebende Crewmitglied bekommt.`
+
+tip "Minimum per casualty"
+	`Sind Hinterbliebenenleistungen aktiv und verlierst du bei einem Enterversuch Crew, ist das die Mindestzahl an Credits, die an die Familien der gestorbenen Crewmitglieder gezahlt werden muss. Dieser Betrag muss auch gezahlt werden, wenn du kein Schiff erfolgreich gekapert hast.`
+
+tip "Capture value basis"
+	`Legt fest, welcher Prozentsatz des Werts eines gekaperten Schiffs zur Bestimmung der Größe eines Anteils genutzt wird. Ist er nicht gesetzt, wird ein Schiff beim Kapern mit seinem Verkaufspreis bewertet.`
+
+tip "Same government probability"
+	`Die Wahrscheinlichkeit, dass ein Geschoss mit einem Schiff derselben Regierung kollidiert. Je langsamer sich ein Geschoss relativ zu einem Schiff bewegt, desto unwahrscheinlicher verursacht es Eigenbeschuss. Waffen mit dem Attribut "safe" können keinen Eigenbeschuss verursachen.`
+
+tip "Allied government probability"
+	`Die Wahrscheinlichkeit, dass ein Geschoss mit einem freundlichen Schiff derselben Regierung kollidiert. So getroffene Schiffe werden nicht provoziert.`
+
+tip "Fighter probability multiplier"
+	`Bei Geschossen, die von Jägern und Drohnen abgefeuert werden oder sie schneiden, wird die Chance auf Eigenbeschuss mit diesem Wert multipliziert.`
+
+tip "Carrier exception"
+	`Lässt Trägergruppen Eigenbeschuss komplett ignorieren. Träger können ihre Jäger nicht treffen, und ihre Jäger können sich weder gegenseitig noch ihren Träger treffen.`
+
+tip "Damage multiplier"
+	`Dieser Multiplikator wird auf Schaden durch Eigenbeschuss angewendet. Explosionsschaden und Schaden gegen aktiv anvisierte Schiffe sind nicht betroffen.`
+
+tip "Take off protection"
+	`Wenn du von einem Planeten startest, erzeugt das Spiel Flottenerscheinungen für fünf Sekunden im System. Mit dieser Regel steuerst du, welche Flotten erscheinen können, je nachdem, wie feindlich sie dir oder anderen Regierungen gegenüber sind. Bei jeder Option außer "off" werden beim Start auch keine Überfallflotten erzeugt.`
+	`- "off": Alle Flotten können erscheinen.`
+	`- "loose": Flotten, die dem aktuellen System feindlich gesinnt sind, erscheinen nicht. Zum Beispiel erscheinen Piratenflotten beim Start von einem Planeten der Republik nicht schon im System, können aber erscheinen, wenn du von einem Piratenplaneten startest.`
+	`- "strict": Flotten, die dem Spieler feindlich gesinnt sind, erscheinen nicht, selbst wenn du in einem System bist, das einer feindlichen Regierung gehört.`
+
+tip "Protection duration"
+	`Ist "take off protection" an, gibt das zusätzliche Sekunden nach dem Start an, in denen keine feindlichen Flotten erscheinen. Dieser Schutz gilt nur für das System, in dem du gestartet bist, und geht beim Sprung in ein anderes System verloren, falls noch Zeit übrig war.`
+
+
+# Boarding panel:
+tip `boarding: in cargo`
+	`Dieses Teil liegt im Frachtraum des Schiffs.`
+
+tip `boarding: installed`
+	`Dieses Teil ist in das Schiff eingebaut. Das Ausbauen kann das Schiff funktionsunfähig machen.`
+
+
+
+# Player info panel:
+tip `player info: player:`
+	`Dein Name. Auch bekannt als das, wie andere Leute dich nennen.`
+
+tip `player info: net worth:`
+	`Der gesamte Credit-Wert der Credits auf deinem Konto und des Werts all deiner Besitztümer, abzüglich ausstehender Schulden.`
+
+tip `player info: fleet cargo:`
+	`Frachtbelegung und Frachtkapazität deiner gesamten Flotte. Geparkte Schiffe sind ausgenommen.`
+
+tip `player info: time played:`
+	`Die gesamte Zeit, die du mit diesem Spielstand gespielt hast. Beim Laden eines früheren Spielstands geht die nach diesem Kontrollpunkt aufgezeichnete Spielzeit verloren.`
+
+tip `player info: combat rating:`
+	`Deine Kampferfahrungswerte. Wenn du im Kampf sehr gut bist, können sich in der Galaxis bestimmte Türen öffnen, oder du ziehst unerwünschte Aufmerksamkeit auf dich...`
+
+tip `player info: rank:`
+	`Dein aktueller Kampfrang und Titel. Es gibt insgesamt 22 Ränge, und jeder Rang ist schwerer zu erreichen als der vorherige.`
+
+tip `player info: experience:`
+	`Die gesamte Kampferfahrung, die du gesammelt hast. Kampferfahrung bekommst du durch das Außergefechtsetzen von Schiffen. Je wertvoller ein Schiff, desto mehr Erfahrung bekommst du dafür. Schiffe können direkt von dir oder von einem deiner Begleitschiffe außer Gefecht gesetzt werden.`
+
+tip `player info: for next rank:`
+	`Die Menge an Kampferfahrung, die zum Erreichen des nächsten Rangs nötig ist.`
+
+tip `player info: piracy threat:`
+	`Die Wahrscheinlichkeit, bei jedem Betreten eines Systems auf eine Piraten-Überfallflotte zu treffen. Überfallflotten erscheinen, wenn deine Flotte viel Frachtraum, aber nicht genug Feuerkraft zu dessen Verteidigung hat. Je höher dein "cargo"-Wert über deinem "fleet"-Wert liegt, desto höher die Chance, einer Überfallflotte zu begegnen.`
+
+tip `player info: cargo:`
+	`Ein Maß für den Frachtraum deiner gesamten Flotte, wie er in die Piratenbedrohung eingeht.`
+
+tip `player info: fleet:`
+	`Ein Maß für die Feuerkraft deiner gesamten Flotte, wie sie in die Piratenbedrohung eingeht.`
+
+tip `player info: salary:`
+	`Tägliches Einkommen aus Gehältern, die dir zugesprochen wurden.`
+
+tip `player info: tribute:`
+	`Tägliches Einkommen von Planeten, die du erobert hast.`
+
+tip `player info: licenses:`
+	`Die Lizenzen, die du besitzt. Lizenzen berechtigen zum Kauf bestimmter Ausrüstung und Schiffe.`
+
+tip "Music player"
+	`Wenn an, wechselt die Musik nicht mehr bei jedem System oder Planeten. Stattdessen läuft eine Liste aller Stücke nacheinander. Tasten: F6 zurück, F7 Pause/Play, F8 weiter, F9 öffnet das Musik-Fenster mit der Titelliste.`
+
+tip "Music shuffle"
+	`Spielt die Stücke des Musik-Players in zufälliger Reihenfolge.`

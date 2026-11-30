@@ -1,0 +1,222 @@
+# Copyright (c) 2025 by Arachi-Lover
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+
+mission "Drak Revelations: Arachi"
+	entering
+	invisible
+	source
+		system "Flugbu"
+	destination "Earth"
+	to offer
+		has "drak revelations: arachi"
+		has "entered system by: takeoff"
+	on offer
+		clear "drak revelations: arachi"
+		conversation
+			`As the <ship> rises through the last layer of clouds, you're surprised to find yourself out of your ship altogether, underground.`
+			`	Tiny holes allow only a minimal amount of light to penetrate the cramped tunnel complex, and it isn't enough to illuminate the forms of the various creatures hiding there. From what little you can see, they seem to be huddling together, shaking, cowering.`
+			`	A continuous marching is occurring overhead, rumbling the tunnels. A few of the less timid creatures rush past you, wearing heavy plates of armor that completely cover their bodies and numerous legs. They dig up, and jump at the first pale-gold object that comes into sight, tumbling the giant.`
+			`	You never see any of them again, as more of the creatures continue to push and pour out of the hole, heading in all directions. Some take but a moment to speak with those in hiding, before moving upwards.`
+			`	During one rush, all holes end up crowded with the sheer number of them, and everything goes dark. When light returns, you see you've just finished rising from the atmosphere.`
+				decline
+
+
+mission "Drak Revelations: Hai"
+	landing
+	minor
+	invisible
+	source "Darkwaste"
+	to offer
+		"flagship model" == "Anomalocaris"
+	on offer
+		conversation
+			`You step off the <ship> and begin exploring your surroundings. You find a small puddle near the edge of the cliff where you've landed and look at it for a moment.`
+			`	By the time you realize you can no longer look away, small mounds of soil seem to be forming in the puddle, and it seems to grow far deeper. You notice minuscule vessels making their way from one of the "islands" to another.`
+			`	The ships spread far and away, and the archipelago starts bustling with activity. But the waves and the sunlight grow harsher, and soon the intense heat begins to scorch the islands and ships, and boil the seas. The waves grow taller and taller, swallowing ships and isles whole and attempting to reach up to snuff out the sun.`
+			`	When the seas finally calm down and the sun sets, all the islands lie in ruin, if they still exist at all, and very few ships are left to travel between them.`
+			`	You blink, and see the puddle is back to normal.`
+				decline
+
+
+mission "Drak Revelations Setup: Humanity"
+	landing
+	invisible
+	non-blocking
+	source "Jupiter"
+	to offer
+		has "chosen sides"
+		not "main plot completed"
+	on offer
+		set "drak revelations: humanity"
+		fail
+
+
+mission "Drak Revelations: Humanity"
+	landing
+	minor
+	invisible
+	source "Earth"
+	to offer
+		has "drak revelations: humanity"
+	on offer
+		clear "drak revelations: humanity"
+		conversation
+			`The <ship> touches down on <origin> at nightfall, and after overseeing the refueling procedures and finishing the ship integrity checks, you retire to your quarters for some rest.`
+			`	As you doze off, a faint light taps at the borders of your vision, coiling around borders that you can't quite identify. All around you bars reach upwards and connect to support structures, like a cradle. The platform seems to slowly rotate in the darkness.`
+			`	Suddenly, a huge boulder is barreling down towards you, about to smash the cradle, when the light flashes brightly. It vanishes.`
+			`	The cradle spins again. The darkness is overwhelmed by blood-red flames that eat at the cradle's edges, but just as the wood begins to crackle and creak, the light pulses once more around your sight, and the flames themselves begin to burn away.`
+			`	There is only darkness for a long time. And then there is a battle, of formless entities clashing against one another all around the cradle, disregarding it with a dangerous dismissiveness. This time, the light erupts all around you and your eyes are forced shut.`
+			`	You open them again to find yourself lying down in your bed.`
+				decline
+
+
+mission "Drak Revelations: Korath"
+	entering
+	invisible
+	source
+		system "Mesuket"
+	destination "Earth"
+	to offer
+		has "Efreti: Distress Call 7: done"
+	on offer
+		conversation
+			`Just as your ship reaches <origin>, you blink, and are no longer in your cockpit.`
+			`	On a rocky plateau, gravel and sand make up the base for structures being built by bulky, vaguely humanoid figures made of dirt and rust. A strong light shines down from above, illuminating the area.`
+			`	You feel as though time is rapidly progressing. As the months and years go by, the creatures build taller and grander towers, both elevating themselves and gradually blocking away the light. Eventually the entire plateau serves as the footing for a great domed tower.`
+			`	The light creeps in faintly by cracks and gaps, but those are being swiftly patched by the creatures, who seem to hiss at the light in disapproval. They begin heating up and glowing, hotter and hotter, until they cast off their dirty shells, taking forms of shiny, blazing bronze.`
+			`	The creatures stand proud and strong in their new forms, but their bodies continue to heat up, and so the bronze melts, and their towers begin to crumble and distort due to the intense heat, until the entire dome collapses.`
+			`	You open your eyes again, and are back in the cockpit of the <ship>.`
+				decline
+
+
+mission "Drak Revelations: Quarg"
+	entering
+	invisible
+	source
+		system "Terra Incognita"
+	destination "Earth"
+	to offer
+		or
+			has "FW Pug 3: Quarg: done"
+			has "FWC Pug 4B: Quarg: done"
+		has "Ruin: Landing: offered"
+		not "entered system by: takeoff"
+	on offer
+		conversation
+			`The instant your ship finishes its jump, lights begin to flicker off in the cockpit, until everything goes dark.`
+			`	At first all you can see is barren, damp soil, barely illuminated by a dim, remote light from above. A dense fog seeps upward from cracks in the ground, and in the distance you can barely make out the repeated crashing of waves.`
+			`	A gaunt giant of pale-gold cuts through the fog in a fit, smashing at the ground as it wails and attempts to slap and kick away the water from the ground, to no avail. The light flickers and quiets in tandem with its smashing and weeping.`
+			`	When it flashes just bright enough, you can make out the graves. All around you, they seem to extend endlessly toward the horizon in all directions. The giant never touches or dirties the graves, and during its brief periods of respite, seems scarcely able to look at them before becoming enraged once more.`
+			`	The light blinks off, and you see no more. Your ship's lights come alive again, and you find yourself in your cockpit.`
+				decline
+
+
+mission "Drak Revelations: Saryds"
+	landing
+	minor
+	invisible
+	source "Chosen Nexus"
+	to offer
+		has "drak revelations: saryds"
+	on offer
+		clear "drak revelations: saryds"
+		conversation
+			`Landing on <origin>, you get up to exit the cockpit and begin the post-landing checks. When you open the door, you find not the <ship>'s main hallway, but a sunlit glade. Looking back, your cockpit too seems to have been replaced by a forest.`
+			`	Great stags made of steel rest in the center of the glade, rising in curiosity and alarm, as a small group of great, pale-gold giants approach them. The giants extend their arms gently, and one by one the stags shift from dull steel to a shining silver. Night falls.`
+			`	Sunlight returns faintly the next day. Over the edge of the forest, you can see the giants chasing small critters, entrapping them in small cages. The stags are communing in the glade again, seemingly disputing on what to do about the war outside. The sun sets again.`
+			`	Then the scene shifts to the fields just outside the forest, now lit only by the plentiful lightning bolts, brought by a raging thunderstorm that has encompassed the entire scene. Stags and giants alike lie dead on the ground, brutal wounds inflicted upon both sides. A few stags remain, mournfully making their way over the earth strewn with corpses. Downcast, they look to the shattered cages.`
+			`	The scene unravels just as it first manifested, and you're standing right outside of your cockpit door.`
+				decline
+
+
+mission "Drak Revelations: Avgi"
+	landing
+	minor
+	invisible
+	source "Ashkelon"
+	to offer
+		has "drak revelations: avgi"
+	on offer
+		clear "drak revelations: avgi"
+		conversation
+			`After passing through the clouds of <origin>, you land the <ship> beside one of the many monoliths that dot the landscape. You approach it to inspect the curious inscriptions on its surface, and touch the dents in the rock with your hand.`
+			`	The black basalt deepens, becoming a black screen that clouds your sight in all directions. As the rock moves, it becomes softer and malleable. You see nothing for a long time, but can't take your hand out of the pile of something that has engulfed it.`
+			`	Small dots of light in the distance draw closer. No bigger than your fingers, when they reach you they seem to be pixies out of a fantasy, small spheres of light with starlit wings. They move around you, then down, revealing the substance that has stuck to you to be some manner of rotting carcass.`
+			`	As the fairies disperse and multiply, you see the putrid corpse seems to have encompassed all the land, as if you were on a gigantic fallen beast. The light of the pixies flickers as howls and wails become louder and louder. You turn to find the source, and see aberrations like forlorn hounds circling around, biting and snapping at the pixies, and also taking chunks of the meaty soil, in bites that seem to simultaneously feed and deplete them, ridding them of strength and felling them on the spot. But then they shake back up, spikes and tendrils erupting from within and contorting their forms.`
+			`	The pixies can do nought but flee, as the hounds continue to gorge on the unreal flesh, and turn to cannibalizing themselves as well.`
+			`	You feel your hand being pulled in further and further into the flesh, until it engulfs you entirely. Inside the corpse-ground is, surprisingly, an intense light, which shoves you with immense force at your chest, and you feel yourself fall down to the ground. When you look up, you find yourself sitting just in front of the rock monolith.`
+				decline
+
+
+mission "Drak Revelations: Kimek"
+	landing
+	minor
+	invisible
+	source "Ki Patek Ka"
+	to offer
+		has "drak revelations: kimek"
+	on offer
+		clear "drak revelations: kimek"
+		conversation
+			`Opening the hatch of the <ship>, you are met not by the ever-crowded spaceport of <origin>, but a desert, devoid of anyone or anything but dry air and dead trees littering the landscape, as if you had landed on a completely different planet.`
+			`	You can hardly move from beneath your ship, as the scalding sunlight threatens to crack your skin even in the brief moments you leave the safety of the shadows.`
+			`	From the cracks in the ground, tiny insects crawl up meekly, their shells barely warding off the intense heat. They head beneath your ship to stay in the shade, and there you inspect them closely, and notice the shells are nearly void of anything inside, as if the creatures' bodies were eating themselves.`
+			`	Trembling and struggling to even support themselves, they collapse. Another group, emerging from a crack further away, heads to a pair of giants of pale-gold, standing in the distance. They seem to try and communicate with the giants, perhaps asking for help, but they might as well be speaking to statues, for they get no response. Then, that group too collapses.`
+			`	This pattern repeats a myriad of times, with longer intervals between each group, and with fewer of the critters coming up every time.`
+			`	A lone cloud briefly shields the desert soil from the harsh sun, right as one lone crawler emerges. It looks to the cloud, and with newfound strength and impressive speed follows in its shadow. At times it only barely avoids getting caught in the sunlight, but it begins amassing more and more companions from the cracks, as if helping them follow it. In time, as more of them follow the cloud's shadow, the cloud too grows larger, eventually shielding the soil for long enough that a scarce few drops of rain affect the land.`
+			`	A sudden torrent follows, flooding around your ship and blocking your sight. When it passes, you see the sprawling spaceport of <origin> all around you, and step aside to avoid a tourist family rushing by.`
+				decline
+
+
+mission "Drak Revelations: Successors"
+	entering
+	invisible
+	source
+		system "Eta Carinae"
+	destination "Earth"
+	to offer
+		has "Successors: Ghosts 9: declined"
+		not "Successors: Ghosts 10: offered"
+	on offer
+		conversation
+			`Once the <ship> has finished its jump, you look to the beautiful stars that dominate this system. Inexplicably, your eyes start to water at an alarming rate, and soon your sight is fully blocked.`
+			`	You find yourself submerged in a deep abyss, where only faint traces of sunlight can make out the forms of the krakens circling around you. Then the first of them strikes against rocky formations in the trench, producing an array of sparks that briefly light up your surroundings.`
+			`	The krakens appear to be covered in a metal coating, like mercury, and are traversing the area as if in a ball, ignoring you and weaving their paths with those of others, sometimes even interlocking their tentacles as they pass by another of the creatures.`
+			`	Their dance and strikes against the rocks grow in intensity, and the currents around you swell as they swim.`
+			`	After many of their powerful maneuvers, you notice the darkness below begin to copy their movements, producing a whirlpool deep underwater. So caught up are the krakens in their dance that they do not realize the danger. Only when the first few are sucked deeper into the abyss do they try to escape, but their heavy bodies impede their movements out of the maelstrom they have created.`
+			`	More and more are swallowed by the vortex, and only a scarce few at the top, after what looks like an agonizing pain, manage to shave off their mercury coating, revealing bare, coral-like forms. The liquid metal is eaten up by the current, just as everything else, and the few krakens who have escaped its pull can do nought but swim away in shame to escape.`
+			`	You manage to wipe the tears from your eyes, and find yourself back in your cockpit, looking at the stars.`
+				decline
+
+
+mission "Drak Revelations: Sagittarius A*"
+	entering
+	invisible
+	source
+		system "Sagittarius A*"
+	destination "Earth"
+	to offer
+		has "drak revelations: sagittarius a*"
+	on offer
+		clear "drak revelations: sagittarius a*"
+		conversation
+			`The jump drive's effects have barely unveiled your ship when you freeze in panic: not only is the black hole much closer than you expected, it seems to be expanding so that in barely a second, its span covers your entire cockpit. You prepare to jump immediately and flee, but the <ship> is caught in Sagittarius A*'s oppressive gravity pull. In just a few seconds, you are pulled inside the maw at the center of the Milky Way, and everything goes black.`
+			`	Against the dark background, you find yourself at the base of a seemingly endless staircase, formed of dust and ash. However infinite it may seem, somehow you can also perfectly make out the top, where it leads to a simple throne, which other than its shape is indistinguishable from the steps of the stairs.`
+			`	You hear a commotion behind you, and turn to find a thousand forms, made of a bright light that shifts and stirs and reshapes itself for each of the beings, fighting one another. With each light extinguished, you find the staircase grows taller and taller.`
+			`	Soon less than a dozen lights remain, but they are torn and splintered in their rays, and have seemingly grown weary of their war. They start fizzling out on their own, as if shut off by an invisible switch. After almost half have gone out, the other lights, wary and untrusting of one another as they may have been, rush to the center and fuse into one.`
+			`	The being shifts wildly as it comes to, taking a hundred forms and one.`
+			`	A tree. A human. An eye. A dog. A raven. An angel. A kestrel. A wyrm. An insect. A lion. A leaf. A lord. An infant. A vow. An end.`
+			`	One, all, and none at once, the light stumbles past you, and begins the climb up the stairs. It seems barely able to keep itself together, struggling to remain in any one form at all as it takes its slow steps. It seems to keel over many times, only to find its footing at the last moment. After an eternity, it reaches the foot of the throne, and throws itself upon it.`
+			`	The weight of relief and of the past washes over the scene, wiping away the staircase.`
+			`	Just as it began with the black hole expanding, the vision is cut short as the darkness seems to shrink, and the light atop the throne shrinks and dims until Sagittarius A* is back at the size and position you expected it to be.`
+				decline

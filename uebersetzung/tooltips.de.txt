@@ -1,0 +1,807 @@
+0000|(geparkt)
+0001|Das Modell dieses Schiffs.
+0002|Die Kategorie, zu der das Modell dieses Schiffs gehört.
+0003|Eine Lizenz, die zum Kauf dieses Schiffs nötig ist.
+0004|Lizenzen können unter Umständen separat gekauft oder durch das Erfüllen bestimmter Aufgaben verdient werden.
+0005|Eine Aufschlüsselung des Werts dieses Schiffs.
+0006|Der Preis, für den dieses Schiff selbst ohne eingebaute Ausrüstung verkauft würde.
+0007|Der Preis, für den die gesamte Ausrüstung dieses Schiffs verkauft würde.
+0008|Der gesamte Credit-Wert dieses Schiffs.
+0009|Gegenstände verlieren mit der Zeit an Wert. Wenn du heute gebrauchte Gegenstände verkauft hast, kannst du sie zum selben Preis zurückkaufen.
+0010|Die Kosten für das Neuverkabeln dieses Schiffs. Durch das Neuverkabeln werden alle Systeme des Schiffs freigeschaltet.
+0011|Wie viel dieses Schiff von deiner Flottenkapazität belegt. Dein Flaggschiff und geparkte Begleitschiffe zählen nicht zur Kapazität. Im gelandeten Zustand darfst du die Kapazität überschreiten, kannst dann aber nicht starten.
+0012|Gesamte Schildstärke.
+0013|Die meisten Waffen können deine Hülle erst beschädigen, wenn die Schilde aufgebraucht sind. Manche Waffeneffekte, etwa Hitzeschaden, werden schlimmer, sobald die Schilde unten sind.
+0014|Gesamte Schildstärke und Regenerationsrate pro Sekunde.
+0015|Die meisten Waffen können deine Hülle erst beschädigen, wenn die Schilde aufgebraucht sind. Manche Waffeneffekte, etwa Hitzeschaden, werden schlimmer, sobald die Schilde unten sind.
+0016|Gesamte Hüllenstärke.
+0017|Schiffe mit höherer Hüllenstärke können im Verhältnis zu ihrer Gesamtstärke mehr Schaden einstecken, bevor sie außer Gefecht sind: Die kleinsten Schiffe fallen aus, wenn ihre Hüllenstärke unter etwa 45 % sinkt, sehr große Schiffe erst bei etwa 10 %.
+0018|Gesamte Hüllenstärke und Reparaturrate pro Sekunde.
+0019|Schiffe mit höherer Hüllenstärke können im Verhältnis zu ihrer Gesamtstärke mehr Schaden einstecken, bevor sie außer Gefecht sind: Die kleinsten Schiffe fallen aus, wenn ihre Hüllenstärke unter etwa 45 % sinkt, sehr große Schiffe erst bei etwa 10 %.
+0020|Sinkt die Hüllenintegrität dieses Schiffs unter diesen Wert, ist es außer Gefecht. Außer Gefecht gesetzte Schiffe verlieren jede Funktion; andere Schiffe können sie reparieren oder entern, um sie zu plündern oder zu kapern.
+0021|Schiffe mit höherer Hüllenstärke können im Verhältnis zu ihrer Gesamtstärke mehr Schaden einstecken, bevor sie außer Gefecht sind: Die kleinsten Schiffe fallen aus, wenn ihre Hüllenstärke unter etwa 45 % sinkt, sehr große Schiffe erst bei etwa 10 %.
+0022|Masse in Tonnen.
+0023|Je höher die Masse eines Schiffs, desto langsamer dreht und beschleunigt es bei gleichen Triebwerken, und desto höher ist seine maximale Hitze vor der Überhitzung.
+0024|Masse dieses Schiffs ohne Fracht und Jäger.
+0025|Je höher die Masse eines Schiffs, desto langsamer dreht und beschleunigt es bei gleichen Triebwerken, und desto höher ist seine maximale Hitze vor der Überhitzung.
+0026|Tonnen an Fracht (Waren, Missionsfracht und geplünderte Ausrüstung), die dieses Schiff transportieren kann.
+0027|Crewmitglieder, die zum Betrieb dieses Schiffs nötig sind, und die Gesamtzahl der verfügbaren Kojen. Zusätzliche Kojen können für Passagiere oder zusätzliche Crew genutzt werden.
+0028|Der aktuelle Treibstoffvorrat dieses Schiffs. Ein normaler Hyperantriebssprung verbraucht 100 Treibstoff.
+0029|Die Treibstoffmenge, die dieses Schiff fassen kann. Ein normaler Hyperantriebssprung verbraucht 100 Treibstoff. Treibstoff wird kostenlos aufgefüllt, wenn du auf einem bewohnten Planeten landest.
+0030|Wie schnell dieses Schiff beschleunigen und drehen kann.
+0031|Wie schnell dieses Schiff beschleunigen und drehen kann, wenn der Frachtraum voll ist, im Vergleich zu leer.
+0032|Die Höchstgeschwindigkeit dieses Schiffs mit Schubtriebwerken. Der Effekt von Nachbrennern ist nicht eingerechnet, es sei denn, es sind keine normalen Schubtriebwerke eingebaut.
+0033|Wie schnell dieses Schiff Geschwindigkeit aufbaut. Je höher die Masse eines Schiffs (einschließlich Fracht und mitgeführter Jäger), desto langsamer beschleunigt es.
+0034|Bewegung, wenn sowohl die Haupttriebwerke als auch die Nachbrenner aktiv sind.
+0035|Bewegung mit den Rückwärtstriebwerken.
+0036|Drehrate in Grad pro Sekunde. Je höher die Masse eines Schiffs (einschließlich Fracht und mitgeführter Jäger), desto langsamer dreht es.
+0037|Tonnen an Platz, den dieses Schiff für Ausrüstung hat (einschließlich Waffen und Triebwerken).
+0038|Tonnen an Waffen, die dieses Schiff aufnehmen kann. (Zum Einbau einer Waffe muss außerdem genug Gesamt-Ausrüstungsplatz frei sein.)
+0039|Tonnen an Triebwerken, die dieses Schiff aufnehmen kann. (Zum Einbau eines Triebwerks muss außerdem genug Gesamt-Ausrüstungsplatz frei sein.)
+0040|Wie viele Geschütze dieses Schiff aufnehmen kann. Das umfasst die meisten Raketen und Sekundärwaffen, die geradeaus nach vorn feuern.
+0041|Wie viele Türme auf diesem Schiff montiert werden können. Türme feuern in Richtung des aktuell gewählten Ziels, statt wie Geschütze geradeaus nach vorn.
+0042|Die Anzahl der Schiffe aus der Kategorie "Fighter" (Jäger), die dieses Schiff tragen kann.
+0043|Die Anzahl der Schiffe aus der Kategorie "Drone" (Drohne), die dieses Schiff tragen kann.
+0044|Pro Sekunde erzeugte Energie und Hitze, wenn dieses Schiff im Leerlauf ist, also keine Waffen abfeuert, sich nicht bewegt und keine anderen Systeme nutzt.
+0045|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff dreht und Schub gibt. Enthält die Kosten für einen eingebauten Nachbrenner, oder die Kosten für Rückwärtsschub, falls diese höher sind als die für Vorwärtsschub. Das kommt zum "Leerlauf"-Wert hinzu.
+0046|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff Schub gibt. Das kommt zum "Leerlauf"-Wert hinzu.
+0047|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff die Rückwärtstriebwerke nutzt. Das kommt zum "Leerlauf"-Wert hinzu.
+0048|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff seinen Nachbrenner nutzt. Das kommt zum "Leerlauf"-Wert hinzu.
+0049|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff dreht. Das kommt zum "Leerlauf"-Wert hinzu.
+0050|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff alle Waffen abfeuert. Das kommt zum "Leerlauf"-Wert hinzu. Beachte: Waffen können im Moment des Feuerns mehr Energie oder Hitze verbrauchen oder erzeugen als hier angegeben; dies ist der Durchschnittswert über die Zeit.
+0051|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff gleichzeitig Schilde auflädt und die Hülle repariert. Das kommt zum "Leerlauf"-Wert hinzu.
+0052|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff die Hülle repariert. Das kommt zum "Leerlauf"-Wert hinzu.
+0053|Pro Sekunde verbrauchte Energie und erzeugte Hitze, wenn dieses Schiff seine Schilde auflädt. Das kommt zum "Leerlauf"-Wert hinzu.
+0054|Die Summe der oben genannten Energie- und Hitzewerte pro Sekunde. Das ist der schlimmste Fall, wenn alle möglichen Systeme gleichzeitig aktiv sind.
+0055|Energiekapazität erlaubt einem Schiff, vorübergehend mehr Energie zu ziehen, als es erzeugt, und lässt sich durch den Einbau von Batterien erhöhen.
+0056|Hitzekapazität ist die höchste Hitzeerzeugung, bei der dein Schiff auf Dauer nicht überhitzt; sie hängt von der Masse des Schiffs ab. Ist der Wert der "Nettoänderung" bei Hitze größer als dieser Wert, kann sich das Schiff selbst überhitzen. Waffen mit hoher Hitze pro Schuss können dich auch überhitzen, wenn die "Nettoänderung" unter der Hitzekapazität liegt.
+0057|Diesem Schiff fehlt ein Energiespeicher. Das ist daher die größte Energiemenge, die ein System dieses Schiffs in einem einzigen Augenblick ziehen kann, etwa für einen einzelnen Waffenschuss. Systeme, die zum Aktivieren mehr Energie brauchen, sind unbenutzbar.
+0058|Waffen, die fest montiert sind (sie feuern in Blickrichtung deines Schiffs) und keine Munition brauchen.
+0059|Waffen, die in jede Richtung feuern können und dein aktuell gewähltes Ziel verfolgen.
+0060|Waffen, die Munition brauchen (die separat gekauft werden muss).
+0061|Ausrüstung, die als Munition für andere Waffen dient. Um diese Munition zu verfeuern, brauchst du einen passenden Werfer.
+0062|Ausrüstung, die allgemeinen Platz belegt, nicht den für Triebwerke oder Waffen reservierten Platz.
+0063|Ausrüstung, die entweder Energie liefert oder die erzeugte Energie speichert.
+0064|Schubtriebwerke und Steuersysteme, die bestimmen, wie schnell sich dein Schiff bewegt.
+0065|Waffen, die deine Crew benutzt, wenn sie versucht, ein Schiff zu kapern.
+0066|Ausrüstung, die in keine andere Kategorie passt.
+0067|Ausrüstung von unglaublicher Seltenheit. Einmal verloren, lässt sie sich nicht wiederbeschaffen.
+0068|Eine Lizenz, die zum Kauf dieser Ausrüstung nötig ist.
+0069|Lizenzen können unter Umständen separat gekauft oder durch das Erfüllen bestimmter Aufgaben verdient werden.
+0070|Der Verkaufspreis dieses Teils in Credits. Ausrüstung und Schiffe verlieren mit der Zeit an Wert (Wiederverkaufswert), und Beute ist von Anfang an komplett abgewertet.
+0071|Regierungen, die nach illegalen Waren scannen, greifen dich an, wenn sie diesen Gegenstand im Weltraum bei dir entdecken, oder verhaften dich, wenn er bei der Landung gefunden wird.
+0072|Verändert die Beschleunigung des Schiffs um den angegebenen Faktor.
+0073|Kühlleistung pro Sekunde bei voller Stärke. Aktive Kühlung braucht Energie, läuft aber bei niedriger Hitze mit geringerer Kühlrate und geringerem Energiebedarf. Die Kühlleistung ist proportional zur Temperatur deines Schiffs und erreicht den vollen Wert nur, wenn du kurz vor der Überhitzung stehst.
+0074|Pro Sekunde verbrauchte Energie beim Einsatz dieses Nachbrenners.
+0075|Pro Sekunde am Schiff verursachter Schildschaden beim Einsatz dieses Nachbrenners.
+0076|Pro Sekunde am Schiff verursachter Hüllenschaden beim Einsatz dieses Nachbrenners.
+0077|Pro Sekunde verbrauchter Treibstoff beim Einsatz dieses Nachbrenners.
+0078|Pro Sekunde angesammelte Schildentladung beim Einsatz dieses Nachbrenners.
+0079|Pro Sekunde angesammelte Hüllenkorrosion beim Einsatz dieses Nachbrenners.
+0080|Pro Sekunde angesammelte Ionisierung beim Einsatz dieses Nachbrenners.
+0081|Pro Sekunde angesammelte Störung (Scrambling) beim Einsatz dieses Nachbrenners.
+0082|Pro Sekunde angesammelter Treibstoffverlust beim Einsatz dieses Nachbrenners.
+0083|Pro Sekunde angesammelte exotherme Wechselwirkungen beim Einsatz dieses Nachbrenners.
+0084|Pro Sekunde angesammelte Triebwerksinterferenz beim Einsatz dieses Nachbrenners.
+0085|Pro Sekunde angesammelte Schildinterferenz beim Einsatz dieses Nachbrenners.
+0086|Pro Sekunde erzeugte Hitze beim Einsatz dieses Nachbrenners.
+0087|Von diesem Nachbrenner erzeugter Schub.
+0088|Ermöglicht das Scannen von Asteroiden. Die Reichweite dieses Asteroidenscanners ist proportional zur Quadratwurzel dieses Werts.
+0089|Diese Art des Scannens kann dein Schiff nicht durchführen, aber dieses Teil könnte für bestimmte Missionen nützlich sein.
+0090|Ein Schiff mit diesem Attribut braucht keine Crew zum Betrieb, auch wenn es Ausrüstung hat, die normalerweise zusätzliche Crew erfordert. In diesem Zustand kannst du es jedoch nicht als Flaggschiff benutzen.
+0091|Die Anzahl der Personen (Passagiere oder Crew), die dein Schiff aufnehmen kann.
+0092|Schutz vor Brandschaden. Erhöht um den angegebenen Faktor, wie viel Brandschaden ein Schiff aushält, bevor seine Hitze so stark steigt wie bei einem ungeschützten Schiff.
+0093|Pro Sekunde abgewehrter Brandschaden.
+0094|Pro Sekunde verbrauchte Energie bei der Abwehr von Brandschaden.
+0095|Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Brandschaden.
+0096|Pro Sekunde erzeugte Hitze bei der Abwehr von Brandschaden.
+0097|Erhöht die "Stärke" eines Crewmitglieds, wenn es ein anderes Schiff angreift, um es zu kapern. Jedes Crewmitglied kann nur eine Waffe auf einmal führen, benutzt aber die mit der höchsten Kampfkraft.
+0098|Erhöht die "Stärke" eines Crewmitglieds, wenn es sich gegen den Versuch wehrt, dieses Schiff zu kapern. Jedes Crewmitglied kann nur eine Waffe auf einmal führen, benutzt aber die mit der höchsten Kampfkraft.
+0099|Tonnen an Fracht, die dieses Schiff gerade transportiert, von der Höchstmenge.
+0100|Ermöglicht das Scannen der Fracht deines Zielschiffs aus bis zu dieser Entfernung.
+0101|Ermöglicht das Scannen der Fracht deines Zielschiffs. Die Reichweite dieses Frachtscanners ist proportional zur Quadratwurzel dieses Werts.
+0102|Bestimmt, wie lange ein Frachtscan dauert. Ein höherer Wert bedeutet einen schnelleren Scan.
+0103|Die Höchstgeschwindigkeit dieses Frachtscanners ist proportional zur Quadratwurzel dieses Werts. Die tatsächliche Scangeschwindigkeit hängt von mehreren Faktoren ab: Ziele, die weiter entfernt sind oder einen größeren Frachtraum haben, brauchen länger.
+0104|Erhöht die Zeit, die andere Schiffe für einen Frachtscan dieses Schiffs brauchen. Ein Wert von eins wirkt sich auf die Dauer so aus, als käme eine Tonne Frachtraum mehr zum Scannen hinzu.
+0105|Tonnen an Frachtraum für Waren, Missionsfracht und geplünderte Ausrüstung, die dieses Teil hinzufügt.
+0106|Tonnen an Frachtraum, die dieses Teil verbraucht.
+0107|Dieses Teil lässt dein Schiff sich tarnen. Der Wert gibt an, wie lange es dauert, die Tarnung vollständig ein- oder auszuschalten. Getarnte Schiffe können nicht feuern, außer sie haben das Attribut "cloaked firing".
+0108|Dieses Teil lässt dein Schiff sich tarnen. Der Wert gibt an, wie lange es dauert, die Tarnung bei einem Schiff mit 1000 Masse vollständig ein- oder auszuschalten. Je höher die Masse, desto langsamer arbeitet die Tarnung, je niedriger, desto schneller. Getarnte Schiffe können nicht feuern, außer sie haben das Attribut "cloaked firing".
+0109|Pro Sekunde verbrauchte Energie bei aktiver Tarnung.
+0110|Pro Sekunde verbrauchter Treibstoff bei aktiver Tarnung.
+0111|Pro Sekunde erzeugte Hitze bei aktiver Tarnung.
+0112|Pro Sekunde verbrauchte Schilde bei aktiver Tarnung.
+0113|Dieses Schiff kann seine Schilde während der Tarnung nicht regenerieren; stattdessen wächst eine Verzögerung der Schildregeneration, je länger es getarnt ist.
+0114|Pro Sekunde verbrauchte Hülle bei aktiver Tarnung.
+0115|Dieses Schiff kann seine Hülle während der Tarnung nicht regenerieren; stattdessen wächst eine Verzögerung der Hüllenregeneration, je länger es getarnt ist.
+0116|Schutz vor Waffen, die Hüllenschaden verursachen, solange die Tarnung aktiv ist. Erhöht um den angegebenen Faktor, wie viel Hüllenschaden ein Schiff aushält, bevor es so viel Energie verliert wie ein ungeschütztes Schiff.
+0117|Schutz vor Waffen, die Schildschaden verursachen, solange die Tarnung aktiv ist. Erhöht um den angegebenen Faktor, wie viel Schildschaden ein Schiff aushält, bevor es so viel Energie verliert wie ein ungeschütztes Schiff.
+0118|Bei aktiver Tarnung können Waffen dieses Schiff nicht treffen und fliegen einfach hindurch.
+0119|Dieses Gerät versteckt dich so effizient, dass du beim Tarnen schießen darfst und dabei nur diesen Betrag an Tarnung verlierst, bevor du wieder getarnt bist. Ein negativer Wert bedeutet, dass Schießen die Tarnung gar nicht behindert.
+0120|Liegt deine Hülle unter diesem Wert (als Anteil zwischen 0 und 1), kann die Tarnvorrichtung nicht mehr arbeiten.
+0121|Pro Sekunde abgeführte Hitze. Das greift, wenn die eingebaute Wärmeableitung deines Schiffs nicht ausreicht, um eine Überhitzung zu verhindern.
+0122|Pro Sekunde verbrauchte Energie, wenn die aktive Kühlung mit voller Stärke läuft (weil sich die Temperatur deines Schiffs der Überhitzungsschwelle nähert).
+0123|Störung der Kühlfähigkeit deines Schiffs. Die Kühlsysteme sind bei einer Kühlineffizienz von 5 nur noch zu etwa 75 % wirksam und bei 10 nur noch zu 30 %.
+0124|Schutz vor Korrosionsschaden. Erhöht um den angegebenen Faktor, wie viel Korrosionsschaden ein Schiff aushält, bevor es so viel Hülle verliert wie ein ungeschütztes Schiff.
+0125|Pro Sekunde abgewehrter Korrosionsschaden.
+0126|Pro Sekunde verbrauchte Energie bei der Abwehr von Korrosionsschaden.
+0127|Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Korrosionsschaden.
+0128|Pro Sekunde erzeugte Hitze bei der Abwehr von Korrosionsschaden.
+0129|Die Kosten dieses Teils in Credits.
+0130|Gegenstände verlieren mit der Zeit an Wert. Wenn du heute gebrauchte Gegenstände verkauft hast, kannst du sie zum selben Preis zurückkaufen.
+0131|Schutz vor Schildentladungsschaden. Erhöht um den angegebenen Faktor, wie viel Entladungsschaden ein Schiff aushält, bevor es so viel Schildkraft verliert wie ein ungeschütztes Schiff.
+0132|Wie viel Schildentladungsschaden dieses Schiff pro Sekunde abwehren kann.
+0133|Pro Sekunde verbrauchte Energie bei der Abwehr von Entladungsschaden.
+0134|Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Entladungsschaden.
+0135|Pro Sekunde erzeugte Hitze bei der Abwehr von Entladungsschaden.
+0136|Schutz vor Schildzerrüttungsschaden (Disruption). Erhöht um den angegebenen Faktor, wie viel Zerrüttungsschaden ein Schiff aushält, bevor seine Schilde so zerrüttet sind wie die eines ungeschützten Schiffs.
+0137|Pro Sekunde abgewehrter Zerrüttungsschaden (Disruption).
+0138|Pro Sekunde verbrauchte Energie bei der Abwehr von Zerrüttungsschaden (Disruption).
+0139|Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Zerrüttungsschaden (Disruption).
+0140|Pro Sekunde erzeugte Hitze bei der Abwehr von Zerrüttungsschaden (Disruption).
+0141|Begrenzt die Höchstgeschwindigkeit eines Schiffs.
+0142|Verringert den Luftwiderstand (Drag). Erhöht die Höchstgeschwindigkeit eines Schiffs um den angegebenen Faktor.
+0143|Die Energiemenge, die dieses Teil der Energiekapazität deines Schiffs hinzufügt. So kannst du vorübergehend mehr Leistung nutzen, als deine Generatoren erzeugen.
+0144|Pro Sekunde verbrauchte Energie im Flug.
+0145|Pro Sekunde erzeugte Energie. Hat dein Schiff andere Waffen als Strahlwaffen, brauchst du wahrscheinlich auch Batterien zum Speichern von Energie.
+0146|Pro Sekunde erzeugte Energie zum Laden der Batterien angedockter Jäger.
+0147|Pro Sekunde erzeugte Hitze beim Laden der Batterien angedockter Jäger.
+0148|Tonnen an Triebwerksplatz, die dieses Teil belegt.
+0149|Schutz vor Energieschaden. Erhöht um den angegebenen Faktor, wie viel Energieschaden ein Schiff aushält, bevor es so viel Energie verliert wie ein ungeschütztes Schiff.
+0150|Die Wahrscheinlichkeit, dass dieses Teil als Treibgut abfällt, wenn das Schiff, in das es eingebaut ist, zerstört wird.
+0151|Schutz vor der Wucht von Waffentreffern. Erhöht um den angegebenen Faktor, wie viel äußere Kraft ein Schiff aushält, bevor es so weit bewegt wird wie ein ungeschütztes Schiff.
+0152|Die Menge, die dieses Teil zur Treibstoffkapazität eines Schiffs hinzufügt. Ein normaler Hyperantriebssprung verbraucht 100 Treibstoff. Treibstoff wird kostenlos aufgefüllt, wenn du auf einem bewohnten Planeten landest.
+0153|Pro Sekunde verbrauchter Treibstoff im Flug.
+0154|Pro Sekunde erzeugte Energie beim Verbrauch von Treibstoff.
+0155|Pro Sekunde erzeugter Treibstoff.
+0156|Pro Sekunde erzeugter Treibstoff zum Betanken angedockter Jäger.
+0157|Pro Sekunde erzeugte Hitze beim Verbrauch von Treibstoff.
+0158|Schutz vor Treibstoffschaden. Erhöht um den angegebenen Faktor, wie viel Treibstoffschaden ein Schiff aushält, bevor es so viel Treibstoff verliert wie ein ungeschütztes Schiff.
+0159|Diese Waffe belegt einen Geschützschacht. Geschütze feuern immer geradeaus nach vorn, Türme in Richtung deines aktuell gewählten Ziels.
+0160|Wie wirksam dieses Schiff überschüssige Hitze abstrahlt.
+0161|Pro Sekunde erzeugte Hitze. Die Hitzeerzeugung kann durch "Kühl"-Ausrüstung ausgeglichen werden. Überschreitet dein Schiff seine Höchsthitze, muss es sich vorübergehend abschalten, um abzukühlen.
+0162|Pro Sekunde erzeugte Hitze, solange Jäger angedockt sind.
+0163|Schutz vor Hitzeschaden. Erhöht um den angegebenen Faktor, wie viel Hitzeschaden ein Schiff aushält, bevor seine Hitze so stark steigt wie bei einem ungeschützten Schiff.
+0164|Erhöht die Höchsthitze, die dieses Schiff aushält, bevor es überhitzt. Ein Wert von eins wirkt sich auf die Höchsthitze eines Schiffs so aus wie eine Tonne Masse, ohne die Auswirkungen der Masse auf die Bewegung.
+0165|Gesamte Hüllenstärke und Reparaturrate pro Sekunde.
+0166|Erhöht die gesamte Hüllenstärke des Schiffs.
+0167|Pro Sekunde verbrauchte Energie bei der Reparatur der Hülle.
+0168|Pro Sekunde verbrauchte Energie bei der Reparatur der Hülle angedockter Jäger.
+0169|Zusätzliche pro Sekunde verbrauchte Energie bei der Hüllenreparatur nach Ablauf der Reparaturverzögerung.
+0170|Verändert die bei der Hüllenreparatur verbrauchte Energie um den angegebenen Faktor.
+0171|Pro Sekunde verbrauchter Treibstoff bei der Reparatur der Hülle.
+0172|Pro Sekunde verbrauchter Treibstoff bei der Reparatur der Hülle angedockter Jäger.
+0173|Zusätzlicher pro Sekunde verbrauchter Treibstoff bei der Hüllenreparatur nach Ablauf der Reparaturverzögerung.
+0174|Verändert den bei der Hüllenreparatur verbrauchten Treibstoff um den angegebenen Faktor.
+0175|Pro Sekunde erzeugte Hitze bei der Reparatur der Hülle.
+0176|Pro Sekunde erzeugte Hitze bei der Reparatur der Hülle angedockter Jäger.
+0177|Zusätzliche pro Sekunde erzeugte Hitze bei der Hüllenreparatur nach Ablauf der Reparaturverzögerung.
+0178|Verändert die bei der Hüllenreparatur erzeugte Hitze um den angegebenen Faktor.
+0179|Verändert die gesamte Hüllenstärke des Schiffs um den angegebenen Faktor.
+0180|Hüllenstärke, die pro Sekunde repariert werden kann. Reparaturen verbrauchen meist Energie und können auch Hitze erzeugen.
+0181|Hüllenstärke, die pro Sekunde repariert werden kann, nur für angedockte Jäger. Reparaturen verbrauchen meist Energie und können auch Hitze erzeugen.
+0182|Zusätzliche Hüllenstärke, die nach Ablauf der Reparaturverzögerung pro Sekunde repariert werden kann.
+0183|Die Anzahl der Sekunden, bis nach einem Hüllenschaden zusätzliche Hüllenreparaturen beginnen.
+0184|Die Anzahl der Sekunden, bis nach dem Außergefechtsetzen Hüllenreparaturen beginnen.
+0185|Die Anzahl der Sekunden, die ein außer Gefecht gesetztes Schiff braucht, um sich selbst zu reparieren.
+0186|Die Energiekosten, die ein außer Gefecht gesetztes Schiff für seine Selbstreparatur braucht.
+0187|Die Treibstoffkosten, die ein außer Gefecht gesetztes Schiff für seine Selbstreparatur braucht.
+0188|Die Hitze, die bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0189|Der Ionenschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0190|Der Störungsschaden (Scrambling), der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0191|Der Zerrüttungsschaden (Disruption), der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0192|Der Verlangsamungsschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0193|Der Entladungsschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0194|Der Korrosionsschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0195|Der Leckschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0196|Der Brandschaden, der bei der Selbstreparatur eines außer Gefecht gesetzten Schiffs entsteht.
+0197|Die Anzahl der Sekunden, bis sich ein außer Gefecht gesetztes Schiff selbst zerstört.
+0198|Der Selbstzerstörungsablauf eines außer Gefecht gesetzten Schiffs kann um diese Zeitspanne schwanken.
+0199|Die verbleibende Hüllenstärke, bei der das Schiff außer Gefecht gesetzt wird. Dieses Attribut hat Vorrang vor anderen Attributen, die die Ausfallschwelle verändern.
+0200|Verändert den Hüllenstärkewert, bei dem das Schiff außer Gefecht gesetzt wird.
+0201|Verändert den Prozentsatz der verbleibenden Hüllenstärke, bei dem das Schiff außer Gefecht gesetzt wird.
+0202|Schutz vor direktem Hüllenschaden. Erhöht um den angegebenen Faktor, wie viel Hüllenschaden ein Schiff aushält, bevor es so viel Hülle verliert wie ein ungeschütztes Schiff.
+0203|Verändert die pro Sekunde reparierte Hüllenstärke um den angegebenen Faktor.
+0204|Verändert die pro Sekunde reparierte Hüllenstärke um den angegebenen Faktor, solange eine Tarnvorrichtung aktiv ist.
+0205|Anzahl der Credits, die du als Strafe zahlen musst, wenn du dieses Teil mit dir führst.
+0206|Anzahl der Credits, die du pro Tag erhältst, solange du dieses Teil besitzt, auch wenn es nicht aktiv benutzt wird.
+0207|Verringert die effektive Schiffsmasse. Erhöht um den angegebenen Faktor, wie schnell ein Schiff beschleunigt.
+0208|Schutz vor Ionenschaden. Verändert um den angegebenen Faktor, wie viel Ionenschaden ein Schiff aushält, bevor es so viel Energie verliert wie ein ungeschütztes Schiff.
+0209|Schutz vor Waffenstörungsschaden (Scrambling). Erhöht um den angegebenen Faktor, wie viel Störungsschaden ein Schiff aushält, bevor seine Waffen so gestört sind wie die eines ungeschützten Schiffs.
+0210|Pro Sekunde abgewehrter Ionenschaden.
+0211|Pro Sekunde verbrauchte Energie bei der Abwehr von Ionenschaden.
+0212|Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Ionenschaden.
+0213|Pro Sekunde erzeugte Hitze bei der Abwehr von Ionenschaden.
+0214|Geschwindigkeit, mit der dieses Schiff scheinbar landet oder durch ein Wurmloch fliegt.
+0215|Pro Sekunde abgewehrter Störungsschaden (Scrambling).
+0216|Pro Sekunde verbrauchte Energie bei der Abwehr von Störungsschaden (Scrambling).
+0217|Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Störungsschaden (Scrambling).
+0218|Pro Sekunde erzeugte Hitze bei der Abwehr von Störungsschaden (Scrambling).
+0219|Die Höchstgeschwindigkeit, mit der sich das Schiff bewegen darf, damit ein Sprung eingeleitet werden kann.
+0220|Nach dem Einleiten eines Sprungs ist das die Zeit, die das Schiff braucht, um in das Zielsystem einzutreten.
+0221|Treibstoff, der beim Sprung zwischen Systemen mit diesem Hyperantrieb verbraucht wird.
+0222|Treibstoff, der beim Sprung zwischen Systemen mit diesem Sprungantrieb verbraucht wird.
+0223|Die größte Entfernung, die dieser Antrieb überspringen kann.
+0224|Pro 100 Tonnen Masse beim Springen verbrauchter Treibstoff. Wird zum Sprungtreibstoff addiert.
+0225|Verändert, wie stark die Masse deines Schiffs in die Sprungkosten eingeht. Schiffe unter dieser Masse haben billigere Sprünge als der Grund-Sprungtreibstoff, Schiffe darüber teurere.
+0226|Schutz vor Leckschaden. Erhöht um den angegebenen Faktor, wie viel Leckschaden ein Schiff aushält, bevor es so viel Treibstoff verliert wie ein ungeschütztes Schiff.
+0227|Pro Sekunde abgewehrter Leckschaden.
+0228|Pro Sekunde verbrauchte Energie bei der Abwehr von Leckschaden.
+0229|Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Leckschaden.
+0230|Pro Sekunde erzeugte Hitze bei der Abwehr von Leckschaden.
+0231|Pro Tag ausgegebene Credits für die Wartung dieses Teils. Auch wenn ein Schiff geparkt oder ein Teil im Frachtraum ist, musst du die Wartung weiter bezahlen.
+0232|Die Anzahl der Sternensysteme, die diese Karte enthält.
+0233|Masse in Tonnen.
+0234|Je höher die Masse eines Schiffs, desto langsamer dreht und beschleunigt es bei gleichen Triebwerken, und desto höher ist seine maximale Hitze vor der Überhitzung.
+0235|Pro Tag ausgegebene Credits für die Wartung dieses Teils, wenn es aktiv benutzt wird.
+0236|Pro Tag erhaltene Credits, wenn dieses Teil aktiv benutzt wird.
+0237|Ermöglicht das Scannen der Ausrüstung deines Zielschiffs aus bis zu dieser Entfernung.
+0238|Ermöglicht das Scannen der Ausrüstung deines Zielschiffs. Die Reichweite dieses Ausrüstungsscanners ist proportional zur Quadratwurzel dieses Werts.
+0239|Bestimmt, wie lange ein Ausrüstungsscan dauert. Ein höherer Wert bedeutet einen schnelleren Scan.
+0240|Die Höchstgeschwindigkeit dieses Ausrüstungsscanners ist proportional zur Quadratwurzel dieses Werts. Die tatsächliche Scangeschwindigkeit hängt von mehreren Faktoren ab: Ziele, die weiter entfernt sind oder mehr Ausrüstungsplatz haben, brauchen länger.
+0241|Erhöht die Zeit, die andere Schiffe für einen Ausrüstungsscan dieses Schiffs brauchen. Ein Wert von eins wirkt sich auf die Dauer so aus, als käme eine Tonne Ausrüstungsplatz mehr zum Scannen hinzu.
+0242|Tonnen an Allzweckplatz, die dieses Teil bereitstellt.
+0243|Tonnen an Allzweckplatz, die dieses Teil verbraucht. Manche Teile verbrauchen zusätzlich Waffen- oder Triebwerksplatz.
+0244|Pro Sekunde erlittener Hüllenschaden bei Überhitzung. Der Überhitzungsschaden wächst damit, wie weit das Schiff über der Überhitzungsschwelle liegt.
+0245|Erhöht den Prozentsatz über der Überhitzung, ab dem der Überhitzungsschaden beginnt.
+0246|Verringert die Fähigkeit optisch gelenkter Raketen, dein Schiff zu verfolgen, was vor allem bei größeren Schiffen nützlich ist. Je mehr optische Störung eingebaut ist, desto größer ist die Entfernung, aus der Raketen gestört werden können, und desto wahrscheinlicher fliegt eine gestörte Rakete in eine zufällige Richtung davon.
+0247|Beeinflusst die Zielverfolgungsstärke optisch gelenkter Raketen, die dieses Schiff anvisieren. Ein größerer Wert bedeutet, dass das Schiff leichter verfolgt werden kann.
+0248|Prozentsatz des Schadens dieser Waffe, der zur Hülle durchsickert, solange die Schilde des Ziels noch aktiv sind.
+0249|Schutz vor durchdringenden Waffen (Piercing). Erhöht um den angegebenen Faktor die Durchdringung, die nötig ist, damit derselbe Anteil des Waffenschadens die Schilde eines Schiffs umgeht.
+0250|Bei allen eintreffenden Geschossen abgewehrte Durchdringung, die verhindert, dass Schaden durch die Schilde zur Hülle durchsickert.
+0251|Verringert die Fähigkeit radargelenkter Raketen, dein Schiff zu verfolgen. Je mehr Radarstörung eingebaut ist, desto größer ist die Entfernung, aus der Raketen gestört werden können, und desto wahrscheinlicher fliegt eine gestörte Rakete in eine zufällige Richtung davon.
+0252|Füllt Treibstoff auf, indem er den Sternenwind einsammelt. Staustrahl-Sammler (Ramscoops) sind in der Nähe eines Sterns wirksamer. Baust du mehrere ein, ist jeder weitere weniger wirksam: Du brauchst vier Ramscoops, um die doppelte Laderate eines einzelnen zu erreichen.
+0253|Verändert die Anzahl der Crewmitglieder, die dieses Schiff braucht, um diesen Betrag.
+0254|Verändert die Anzahl der Crewmitglieder, die dieses Schiff braucht, um diesen Betrag. Vorgeschriebene Crew kann nicht durch Automatisierung ersetzt werden.
+0255|Von Triebwerken erzeugter Rückwärtsschub. Mit Rückwärtsschub kann ein Schiff abbremsen, ohne sich umdrehen zu müssen.
+0256|Pro Sekunde verbrauchte Energie beim Einsatz der Rückwärtstriebwerke.
+0257|Pro Sekunde erzeugte Hitze beim Einsatz der Rückwärtstriebwerke.
+0258|Pro Sekunde am Schiff verursachter Schildschaden beim Einsatz der Rückwärtstriebwerke.
+0259|Pro Sekunde am Schiff verursachter Hüllenschaden beim Einsatz der Rückwärtstriebwerke.
+0260|Pro Sekunde verbrauchter Treibstoff beim Einsatz der Rückwärtstriebwerke.
+0261|Pro Sekunde angesammelte Schildentladung beim Einsatz der Rückwärtstriebwerke.
+0262|Pro Sekunde angesammelte Hüllenkorrosion beim Einsatz der Rückwärtstriebwerke.
+0263|Pro Sekunde angesammelte Ionisierung beim Einsatz der Rückwärtstriebwerke.
+0264|Pro Sekunde angesammelte Störung (Scrambling) beim Einsatz der Rückwärtstriebwerke.
+0265|Pro Sekunde angesammelter Treibstoffverlust beim Einsatz der Rückwärtstriebwerke.
+0266|Pro Sekunde angesammelte exotherme Wechselwirkungen beim Einsatz der Rückwärtstriebwerke.
+0267|Pro Sekunde angesammelte Triebwerksinterferenz beim Einsatz der Rückwärtstriebwerke.
+0268|Pro Sekunde angesammelte Schildinterferenz beim Einsatz der Rückwärtstriebwerke.
+0269|Fähigkeit, der Entdeckung zu entgehen, wenn ein Schiff illegale Ausrüstung oder Fracht an Bord hat. Eine Abschirmung von 1 blockt 50 % der Scanversuche, 3 blockt 75 % und 9 blockt 90 %.
+0270|Erlaubt dir zu springen, ohne anzuhalten, solange deine Geschwindigkeit innerhalb dieses Bereichs zur Sprungrichtung ausgerichtet ist.
+0271|Die Wahrscheinlichkeit, dass sich dieses Schiff selbst zerstört, wenn du versuchst, es zu entern oder zu kapern.
+0272|Die Wahrscheinlichkeit, dass sich dieses Schiff selbst zerstört, wenn du versuchst, es zu entern.
+0273|Die Wahrscheinlichkeit, dass sich dieses Schiff selbst zerstört, wenn du versuchst, es zu kapern.
+0274|Pro Sekunde verbrauchte Energie beim Aufladen der Schilde.
+0275|Pro Sekunde verbrauchte Energie beim Aufladen der Schilde angedockter Jäger.
+0276|Zusätzliche pro Sekunde verbrauchte Energie beim Aufladen der Schilde nach Ablauf der Schildverzögerung.
+0277|Verändert die beim Aufladen der Schilde verbrauchte Energie um den angegebenen Faktor.
+0278|Pro Sekunde verbrauchter Treibstoff beim Aufladen der Schilde.
+0279|Pro Sekunde verbrauchter Treibstoff beim Aufladen der Schilde angedockter Jäger.
+0280|Zusätzlicher pro Sekunde verbrauchter Treibstoff beim Aufladen der Schilde nach Ablauf der Schildverzögerung.
+0281|Verändert den beim Aufladen der Schilde verbrauchten Treibstoff um den angegebenen Faktor.
+0282|Pro Sekunde erzeugte Hitze beim Aufladen der Schilde.
+0283|Pro Sekunde erzeugte Hitze beim Aufladen der Schilde angedockter Jäger.
+0284|Zusätzliche pro Sekunde erzeugte Hitze beim Aufladen der Schilde nach Ablauf der Schildverzögerung.
+0285|Verändert die beim Aufladen der Schilde erzeugte Hitze um den angegebenen Faktor.
+0286|Pro Sekunde aufgeladene Schildpunkte. Das Aufladen der Schilde verbraucht meist Energie und kann auch Hitze erzeugen.
+0287|Pro Sekunde aufgeladene Schildpunkte, nur für angedockte Jäger. Das Aufladen der Schilde verbraucht meist Energie und kann auch Hitze erzeugen.
+0288|Zusätzliche pro Sekunde aufgeladene Schildpunkte nach Ablauf der Schildverzögerung.
+0289|Verändert die pro Sekunde aufgeladenen Schildpunkte um den angegebenen Faktor.
+0290|Verändert die pro Sekunde aufgeladenen Schildpunkte um den angegebenen Faktor, solange eine Tarnvorrichtung aktiv ist.
+0291|Dieser Prozentsatz des gesamten eintreffenden Schadens umgeht die Schilde und trifft direkt die Hülle, solange die Schilde voll sind.
+0292|Dieser Prozentsatz des gesamten eintreffenden Schadens umgeht die Schilde und trifft direkt die Hülle, wenn die Schilde gegen null gehen.
+0293|Dieser Prozentsatz des gesamten eintreffenden Schadens umgeht die Schilde und trifft direkt die Hülle, solange du getarnt bist.
+0294|Erhöht die gesamte Schildstärke des Schiffs.
+0295|Verändert die gesamte Schildstärke des Schiffs um den angegebenen Faktor.
+0296|Die Anzahl der Sekunden, bis nach einem Schildschaden die zusätzliche Schilderzeugung beginnt.
+0297|Die Anzahl der Sekunden, bis nach dem Aufbrauchen deiner Schilde die zusätzliche Schilderzeugung beginnt.
+0298|Schutz vor Schildschaden. Erhöht um den angegebenen Faktor, wie viel Schildschaden ein Schiff aushält, bevor es so viele Schilde verliert wie ein ungeschütztes Schiff.
+0299|Verhindert, dass ein Schiff beim Ein- oder Ausflug in ein System Hyperantriebs- oder Sprungantriebsgeräusche macht.
+0300|Verhindert, dass ein Schiff Scangeräusche abgibt.
+0301|Schutz vor Verlangsamungsschaden. Erhöht um den angegebenen Faktor, wie viel Verlangsamungsschaden ein Schiff aushält, bevor es so stark verlangsamt ist wie ein ungeschütztes Schiff.
+0302|Pro Sekunde abgewehrter Verlangsamungsschaden.
+0303|Pro Sekunde verbrauchte Energie bei der Abwehr von Verlangsamungsschaden.
+0304|Pro Sekunde verbrauchter Treibstoff bei der Abwehr von Verlangsamungsschaden.
+0305|Pro Sekunde erzeugte Hitze bei der Abwehr von Verlangsamungsschaden.
+0306|Erzeugte Energie in Abhängigkeit davon, wie weit dieses Schiff vom Stern im Zentrum des Systems entfernt ist.
+0307|Erzeugte Hitze in Abhängigkeit davon, wie weit dieses Schiff vom Stern im Zentrum des Systems entfernt ist.
+0308|Strategische Scanner zeigen dir, wenn das Ziel in Reichweite ist, seine Entfernung zu dir, maximale Geschützreichweite, maximale Turmreichweite, aktuelle Geschwindigkeit, maximale Beschleunigung und Drehgeschwindigkeit. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0309|Taktische Scanner zeigen dir, wenn das Ziel in Reichweite ist, seine Crewstärke sowie Treibstoff-, Hitze- und Energiewerte. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0310|Mobilitätsscanner zeigen dir, wenn das Ziel in Reichweite ist, seine aktuelle maximale Beschleunigung. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0311|Crewscanner zeigen dir, wenn das Ziel in Reichweite ist, seine Crewstärke. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0312|Energiescanner zeigen dir, wenn das Ziel in Reichweite ist, seinen Energiestand. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0313|Treibstoffscanner zeigen dir, wenn das Ziel in Reichweite ist, seinen Treibstoffstand. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0314|Manöverscanner zeigen dir, wenn das Ziel in Reichweite ist, seine aktuelle maximale Drehgeschwindigkeit. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0315|Mobilitätsscanner zeigen dir, wenn das Ziel in Reichweite ist, seine aktuelle Geschwindigkeit und maximale Beschleunigung. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0316|Entfernungsmesser zeigen dir die Entfernung vom Mittelpunkt deines Schiffs zum Mittelpunkt deines Ziels. Es gibt keine Reichweitenbegrenzung.
+0317|Wärmescanner zeigen dir, wenn das Ziel in Reichweite ist, seinen Wärmezustand. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0318|Mobilitätsscanner zeigen dir, wenn das Ziel in Reichweite ist, seine aktuelle Geschwindigkeit. Die Reichweite ist proportional zur Quadratwurzel dieses Werts.
+0319|Waffenscanner zeigen dir, wenn das Ziel in Scannerreichweite ist, die maximale Reichweite seiner Waffen. Genauer: die größte Reichweite aller Waffen in einem Geschützanschluss und die größte Reichweite aller Waffen in einem Turmanschluss. Diese Reichweiten schließen den Waffenversatz ein und zeigen daher die maximale Entfernung vom Schiffsmittelpunkt, die seine Schüsse erreichen. Die Scannerreichweite ist proportional zur Quadratwurzel dieses Werts.
+0320|Von Triebwerken erzeugter Schub. Höherer Schub erhöht Beschleunigung und Höchstgeschwindigkeit eines Schiffs. Je mehr Masse ein Schiff hat, desto mehr Schub braucht es für dieselbe Beschleunigung.
+0321|Pro Sekunde verbrauchte Energie beim Einsatz der Schubtriebwerke.
+0322|Pro Sekunde erzeugte Hitze beim Einsatz der Schubtriebwerke.
+0323|Pro Sekunde am Schiff verursachter Schildschaden beim Einsatz der Schubtriebwerke.
+0324|Pro Sekunde am Schiff verursachter Hüllenschaden beim Einsatz der Schubtriebwerke.
+0325|Pro Sekunde verbrauchter Treibstoff beim Einsatz der Schubtriebwerke.
+0326|Pro Sekunde angesammelte Schildentladung beim Einsatz der Schubtriebwerke.
+0327|Pro Sekunde angesammelte Hüllenkorrosion beim Einsatz der Schubtriebwerke.
+0328|Pro Sekunde angesammelte Ionisierung beim Einsatz der Schubtriebwerke.
+0329|Pro Sekunde angesammelte Störung (Scrambling) beim Einsatz der Schubtriebwerke.
+0330|Pro Sekunde angesammelter Treibstoffverlust beim Einsatz der Schubtriebwerke.
+0331|Pro Sekunde angesammelte exotherme Wechselwirkungen beim Einsatz der Schubtriebwerke.
+0332|Pro Sekunde angesammelte Triebwerksinterferenz beim Einsatz der Schubtriebwerke.
+0333|Pro Sekunde angesammelte Schildinterferenz beim Einsatz der Schubtriebwerke.
+0334|Von Triebwerken erzeugte Drehkraft. Je mehr Masse ein Schiff hat, desto mehr Drehkraft braucht es für dieselbe Drehrate.
+0335|Verändert die Drehrate des Schiffs um den angegebenen Faktor.
+0336|Pro Sekunde verbrauchte Energie beim Drehen.
+0337|Pro Sekunde erzeugte Hitze beim Drehen.
+0338|Pro Sekunde am Schiff verursachter Schildschaden beim Drehen.
+0339|Pro Sekunde am Schiff verursachter Hüllenschaden beim Drehen.
+0340|Pro Sekunde verbrauchter Treibstoff beim Drehen.
+0341|Pro Sekunde angesammelte Schildentladung beim Drehen.
+0342|Pro Sekunde angesammelte Hüllenkorrosion beim Drehen.
+0343|Pro Sekunde angesammelte Ionisierung beim Drehen.
+0344|Pro Sekunde angesammelte Störung (Scrambling) beim Drehen.
+0345|Pro Sekunde angesammelter Treibstoffverlust beim Drehen.
+0346|Pro Sekunde angesammelte exotherme Wechselwirkungen beim Drehen.
+0347|Pro Sekunde angesammelte Triebwerksinterferenz beim Drehen.
+0348|Pro Sekunde angesammelte Schildinterferenz beim Drehen.
+0349|Von Triebwerken erzeugter trägheitsloser Schub. Höherer Schub erhöht Beschleunigung und Höchstgeschwindigkeit eines Schiffs. Je mehr Masse ein Schiff hat, desto mehr Schub braucht es für dieselbe Beschleunigung.
+0350|Trägheitsloser Flug wird über den Schubregler hoch- oder heruntergeregelt, um die Geschwindigkeit des Schiffs zu steuern. Das Schiff bewegt sich immer in Blickrichtung mit der am Regler eingestellten Geschwindigkeit.
+0351|Von Triebwerken erzeugtes trägheitsloses Bremsen. Bestimmt, wie schnell du beim trägheitslosen Flug den Schubregler zurücknehmen kannst.
+0352|Pro Sekunde verbrauchte Energie während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0353|Pro Sekunde erzeugte Hitze während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0354|Pro Sekunde am Schiff verursachter Schildschaden während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0355|Pro Sekunde am Schiff verursachter Hüllenschaden während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0356|Pro Sekunde verbrauchter Treibstoff während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0357|Pro Sekunde angesammelte Schildentladung während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0358|Pro Sekunde angesammelte Hüllenkorrosion während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0359|Pro Sekunde angesammelte Ionisierung während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0360|Pro Sekunde angesammelte Störung (Scrambling) während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0361|Pro Sekunde angesammelter Treibstoffverlust während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0362|Pro Sekunde angesammelte exotherme Wechselwirkungen während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0363|Pro Sekunde angesammelte Triebwerksinterferenz während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0364|Pro Sekunde angesammelte Schildinterferenz während des trägheitslosen Flugs, skaliert mit dem an den Triebwerken anliegenden Schub.
+0365|Diese Waffe kann in jede Richtung feuern und verfolgt dein aktuell gewähltes Ziel. Sie belegt eine der Turmhalterungen deines Schiffs.
+0366|Tonnen an Waffenplatz, die dieses Teil belegt.
+0367|Verändert die Wahrscheinlichkeit, dass dieses illegale Teil bei einem Frachtscan auftaucht. Je höher die Helligkeit, desto wahrscheinlicher entdeckt es ein Scan. Eine Scan-Helligkeit von 5 hat dieselbe Entdeckungschance wie ein Teil mit 5 Tonnen.
+0368|Verbirgt eine entsprechende Masse illegaler Fracht vor Frachtscans, sodass du dafür nicht bestraft wirst. Eine Scan-Verschleierung von 10 lässt bis zu 10 Tonnen illegale Fracht bei Frachtscans nicht auftauchen.
+0369|Die Art der Ausrüstung, die diese Waffe beim Feuern verbraucht.
+0370|Einheiten an Munition, die diese Waffe beim Feuern verbraucht.
+0371|Gesamtreichweite dieser Waffe.
+0372|Die Anfangsgeschwindigkeit der von dieser Waffe abgefeuerten Geschosse. Bei manchen Waffen beschleunigen oder bremsen die Geschosse unterwegs von diesem Anfangswert aus.
+0373|Der Multiplikator, der auf den Schaden dieser Waffe angewendet wird, sobald das Geschoss die maximale Abfallreichweite erreicht hat.
+0374|Die Anfangs- und Endreichweite, zwischen denen der Schaden dieser Waffe von 100 % auf den angezeigten Abfallmodifikator sinkt.
+0375|Pro Sekunde verursachter Schildschaden.
+0376|Pro Sekunde verursachter Hüllenschaden.
+0377|Pro Sekunde verursachter Schaden an abbaubaren Objekten (Minables).
+0378|Pro Sekunde vom Ziel verlorener Treibstoff, wenn es von dieser Waffe getroffen wird. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Ein negativer Betrag bedeutet, dass Treibstoff hinzugefügt wird.
+0379|Erhöht die Hitze des Ziels um diesen Betrag pro Sekunde. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0380|Verringert die Energie des Ziels um diesen Betrag pro Sekunde. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0381|Verringert die Energie des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Ionisierung lässt mit der Zeit langsam nach.
+0382|Erhöht die Wahrscheinlichkeit von Waffenausfällen beim Ziel. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Störung (Scrambling) lässt mit der Zeit langsam nach.
+0383|Verringert Drehrate, Beschleunigung und Höchstgeschwindigkeit des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Verlangsamung lässt mit der Zeit nach.
+0384|Lässt Waffenschaden zur Hülle "durchsickern", auch wenn die Schilde oben sind. Die Schildzerrüttung (Disruption) lässt mit der Zeit nach, und weitere Zerrüttung hinzuzufügen wird schwieriger, je mehr Schaden an den Schilden vorbeisickert, statt sie zu zerrütten.
+0385|Von dieser Waffe pro Sekunde über die Zeit verursachter Schildschaden.
+0386|Von dieser Waffe pro Sekunde über die Zeit verursachter Hüllenschaden.
+0387|Von dieser Waffe pro Sekunde über die Zeit verursachter Treibstoffschaden.
+0388|Von dieser Waffe pro Sekunde über die Zeit verursachter Hitzeschaden.
+0389|Pro Sekunde verursachter Schildschaden, als Prozentsatz der gesamten Schildstärke des Ziels.
+0390|Pro Sekunde verursachter Hüllenschaden, als Prozentsatz der gesamten Hüllenstärke des Ziels.
+0391|Pro Sekunde verursachter Schaden an abbaubaren Objekten, als Prozentsatz der gesamten Lebenskraft des Ziels.
+0392|Pro Sekunde verursachter Treibstoffverlust als Prozentsatz der gesamten Treibstoffkapazität des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0393|Erhöht die Hitze des Ziels um diesen Betrag pro Sekunde, als Prozentsatz seiner maximalen Hitzekapazität. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0394|Verringert die Energie des Ziels um diesen Betrag pro Sekunde, als Prozentsatz seiner Energiekapazität. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0395|Pro Sekunde verbrauchte Energie.
+0396|Pro Sekunde erzeugte Hitze.
+0397|Pro Sekunde verbrauchter Treibstoff.
+0398|Pro Sekunde an deinem Schiff verursachter Hüllenschaden.
+0399|Pro Sekunde an deinem Schiff verursachter Schildschaden.
+0400|Verringert den Energiestand für einige Zeit, nachdem diese Waffe abgefeuert wurde.
+0401|Erhöht die Wahrscheinlichkeit von Waffenausfällen für einige Zeit, nachdem diese Waffe abgefeuert wurde.
+0402|Verringert Drehrate, Beschleunigung und Höchstgeschwindigkeit des Schiffs, wenn diese Waffe abgefeuert wird. Die Verlangsamung lässt mit der Zeit nach.
+0403|Zerrüttet die Schilde des Schiffs nach dem Abfeuern dieser Waffe, sodass Schaden feindlicher Waffen zur Hülle "durchsickern" kann, auch wenn die Schilde oben sind. Die Schildzerrüttung lässt mit der Zeit nach, doch wenn du sie dir selbst zufügst, verliert sie nicht an Wirkung, wenn deine Schilde durchlässiger werden.
+0404|Verringert die Schilde für einige Zeit, nachdem diese Waffe abgefeuert wurde.
+0405|Verringert die Hülle für einige Zeit, nachdem diese Waffe abgefeuert wurde.
+0406|Verringert den Treibstoff für einige Zeit, nachdem diese Waffe abgefeuert wurde.
+0407|Erhöht die Hitze für einige Zeit, nachdem diese Waffe abgefeuert wurde.
+0408|Pro Sekunde verbrauchte Energie, als Prozentsatz deiner gesamten Energiekapazität.
+0409|Erhöht deine Hitze um diesen Betrag pro Sekunde, als Prozentsatz deiner maximalen Hitzekapazität.
+0410|Pro Sekunde verbrauchter oder verlorener Treibstoff, als Prozentsatz des gesamten Treibstoffs des Schiffs.
+0411|Pro Sekunde an deinem Schiff verursachter Hüllenschaden, als Prozentsatz deiner gesamten Hüllenstärke.
+0412|Pro Sekunde an deinem Schiff verursachter Schildschaden, als Prozentsatz deiner gesamten Schildstärke.
+0413|Pro Sekunde von dieser Waffe abgefeuerte Geschosse. Waffen, die dauerhaft feuern, brauchen keine Batterien, wenn die Energieerzeugung des Schiffs pro Sekunde höher ist als der Feuerenergiebedarf der Waffe pro Sekunde. Manche Dauerfeuerwaffen feuern nur einen Bruchteil der Zeit; dann muss die Energieerzeugung des Schiffs höher sein als der Feuerenergiebedarf der Waffe geteilt durch die Feuerzeit, damit keine Batterien nötig sind.
+0414|Grad, die dieser Turm pro Sekunde drehen kann.
+0415|Verändert die Turmdrehrate auf diesem Schiff um den angegebenen Faktor.
+0416|Der Winkelbereich des von dieser Waffe gebotenen Schutzes, in Grad.
+0417|Wie dieses Geschoss sein Ziel verfolgt. Geschosse mit "direct" fliegen geradewegs auf ihr Ziel zu, Geschosse mit "leading" halten vor und berechnen den Vorhalt ihrer Flugbahn.
+0418|Die Fähigkeit dieses Geschosses, die Zielerfassung zu halten.
+0419|Die Fähigkeit dieses Geschosses, eine optische Zielerfassung zu halten; sie hängt von der Größe des Ziels ab und wird durch optische Störausrüstung negativ beeinflusst.
+0420|Die Fähigkeit dieses Geschosses, eine Infrarot-Zielerfassung zu halten; sie hängt vom Hitzestand des Zielschiffs und der Entfernung zur Rakete ab. IR-gelenkte Raketen werden genauer, je näher sie ihrem Ziel sind.
+0421|Die Fähigkeit dieses Geschosses, eine Radar-Zielerfassung zu halten; sie wird durch die Radarstörausrüstung des Zielschiffs negativ beeinflusst.
+0422|Pro Schuss verursachter Schildschaden.
+0423|Pro Schuss verursachter Hüllenschaden.
+0424|Pro Schuss verursachter Schaden an abbaubaren Objekten, anstelle von Hüllenschaden.
+0425|Pro Schuss vom Ziel verlorener Treibstoff, wenn es von dieser Waffe getroffen wird. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Ein negativer Betrag bedeutet, dass Treibstoff hinzugefügt wird.
+0426|Erhöht die Hitze des Zielschiffs um diesen Betrag pro Schuss. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0427|Verringert die Energie des Zielschiffs um diesen Betrag pro Schuss. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0428|Erhöht die Ionisierung des Ziels um diesen Betrag pro Schuss. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Ionisierung verringert die Energie des Ziels und lässt mit der Zeit langsam nach.
+0429|Erhöht die Wahrscheinlichkeit von Waffenausfällen beim Ziel. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Störung (Scrambling) lässt mit der Zeit langsam nach.
+0430|Verringert Drehrate, Beschleunigung und Höchstgeschwindigkeit des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind. Die Verlangsamung lässt mit der Zeit nach.
+0431|Lässt Waffenschaden zur Hülle "durchsickern", auch wenn die Schilde oben sind. Die Schildzerrüttung (Disruption) lässt mit der Zeit nach, und weitere Zerrüttung hinzuzufügen wird schwieriger, je mehr Schaden an den Schilden vorbeisickert, statt sie zu zerrütten.
+0432|Von dieser Waffe pro Schuss über die Zeit verursachter Schildschaden.
+0433|Von dieser Waffe pro Schuss über die Zeit verursachter Hüllenschaden.
+0434|Von dieser Waffe pro Schuss über die Zeit verursachter Treibstoffschaden.
+0435|Von dieser Waffe pro Schuss über die Zeit verursachter Hitzeschaden.
+0436|Pro Schuss verursachter Schildschaden, als Prozentsatz der gesamten Schildstärke deines Ziels.
+0437|Pro Schuss verursachter Hüllenschaden, als Prozentsatz der gesamten Hüllenstärke deines Ziels.
+0438|Verursachter Schaden an abbaubaren Objekten als Prozentsatz der gesamten Lebenskraft des Ziels, anstelle von relativem Hüllenschaden.
+0439|Pro Schuss verursachter Treibstoffverlust als Prozentsatz der gesamten Treibstoffkapazität des Ziels. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0440|Erhöht die Hitze des Zielschiffs um diesen Betrag pro Schuss, als Prozentsatz seiner maximalen Hitzekapazität. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0441|Verringert die Energie des Zielschiffs um diesen Betrag pro Schuss, als Prozentsatz seiner Energiekapazität. Nur halb so wirksam, solange die Schilde des Ziels oben sind.
+0442|Pro Schuss verbrauchte Energie. Eine Waffe feuert nicht, wenn in den Batterien des Schiffs nicht mindestens diese Energiemenge gespeichert ist.
+0443|Pro Schuss erzeugte Hitze.
+0444|Pro Schuss verbrauchter Treibstoff.
+0445|Pro Schuss an deinem Schiff verursachter Hüllenschaden.
+0446|Pro Schuss an deinem Schiff verursachter Schildschaden.
+0447|Verringert die Energie des Schiffs. Die Ionisierung lässt mit der Zeit langsam nach.
+0448|Erhöht die Wahrscheinlichkeit von Waffenausfällen für einige Zeit, nachdem diese Waffe abgefeuert wurde.
+0449|Verringert Drehrate, Beschleunigung und Höchstgeschwindigkeit des Schiffs. Die Verlangsamung lässt mit der Zeit nach.
+0450|Lässt Waffenschaden zur Hülle des Schiffs "durchsickern", auch wenn die Schilde oben sind. Die Schildzerrüttung (Disruption) lässt mit der Zeit nach, doch wenn du sie dir selbst zufügst, verliert sie nicht an Wirkung, wenn deine Schilde durchlässiger werden.
+0451|Von dieser Waffe pro Schuss über die Zeit an deinem Schiff verursachter Schildschaden.
+0452|Von dieser Waffe pro Schuss über die Zeit an deinem Schiff verursachter Hüllenschaden.
+0453|Pro Schuss über die Zeit an deinem Schiff verursachter Treibstoffschaden.
+0454|Pro Schuss über die Zeit an deinem Schiff verursachter Hitzeschaden.
+0455|Pro Schuss verbrauchte Energie, als Prozentsatz der gesamten Energiekapazität des Schiffs.
+0456|Pro Schuss erzeugte Hitze, als Prozentsatz der maximalen Hitzekapazität des Schiffs.
+0457|Pro Schuss verbrauchter oder verlorener Treibstoff, als Prozentsatz des gesamten Treibstoffs des Schiffs.
+0458|Pro Schuss an deinem Schiff verursachter Hüllenschaden, als Prozentsatz deiner gesamten Hüllenstärke.
+0459|Pro Schuss an deinem Schiff verursachter Schildschaden, als Prozentsatz deiner gesamten Schildstärke.
+0460|Maximale Ungenauigkeit dieser Waffe in Grad. Ein Wert von eins bedeutet, dass die Waffe höchstens ein Grad am Ziel vorbeizielt.
+0461|Alles innerhalb dieser Entfernung (auch freundliche Schiffe) wird beschädigt, wenn die Waffe etwas trifft.
+0462|Der Widerstand dieses Geschosses gegen Abwehrschüsse von Raketenabwehr.
+0463|Die Stärke der Raketenabwehr-Schüsse. Höhere Werte machen es leichter, stärkere Geschosse zu zerstören.
+0464|Die Geschwindigkeit, mit der diese Waffe Treibgut zu sich heranzieht.
+0465|Ein Maß dafür, wie gut diese Waffe beim Abbau wertvolles Material schont. Waffen mit positiver Präzision liefern höhere Erträge, negative Präzision liefert geringere. Manche abbaubaren Objekte sind zäher als andere und lassen sich daher weniger leicht in ihrem Ertrag verändern.
+0466|Beim Ausrüster kaufen und in die aktuell gewählten Schiffe einbauen.
+0467|Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal zu kaufen. Halte mehrere dieser Tasten gedrückt für größere Mengen.
+0468|Aus Frachtraum, Lager oder den aktuell gewählten Schiffen verkaufen, in dieser Reihenfolge.
+0469|Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal zu verkaufen. Halte mehrere dieser Tasten gedrückt für größere Mengen.
+0470|Aus Frachtraum oder Lager in die aktuell gewählten Schiffe einbauen, in dieser Reihenfolge.
+0471|Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal einzubauen. Halte mehrere dieser Tasten gedrückt für größere Mengen.
+0472|Aus den aktuell gewählten Schiffen ausbauen, in den Frachtraum, wenn dort Platz ist, sonst ins Lager.
+0473|Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal auszubauen. Halte mehrere dieser Tasten gedrückt für größere Mengen.
+0474|Das Teil wenn möglich aus dem Planetenlager in den Frachtraum übertragen. Sonst beim Ausrüster kaufen.
+0475|Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal zu verschieben. Halte mehrere dieser Tasten gedrückt für größere Mengen.
+0476|Das Teil aus Frachtraum, den aktuell gewählten Schiffen oder vom Ausrüster ins Planetenlager verschieben, in dieser Reihenfolge.
+0477|Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Teile auf einmal einzulagern. Halte mehrere dieser Tasten gedrückt für größere Mengen.
+0478|Dieses Schiff kaufen.
+0479|Halte Umschalt, Strg oder Alt gedrückt, um 5, 20 oder 500 Schiffe auf einmal zu kaufen. Halte mehrere dieser Tasten gedrückt für größere Mengen.
+0480|Die gewählten Schiffe samt Ausrüstung verkaufen.
+0481|Die gewählten Schiffe neu verkabeln und ihre Bordcomputer freischalten.
+0482|Die Rümpfe der gewählten Schiffe verkaufen, die Ausrüstung aber im Lager behalten.
+0483|Dieses Schiff braucht Crew zum Betrieb, hat aber keine Kojen.
+0484|Die Ausrüstung dieses Schiffs erzeugt so viel Hitze, dass es im Moment des Starts überhitzen würde. Du musst entweder mehr Kühlung einbauen oder einige der Hitze erzeugenden Teile entfernen.
+0485|Dieses Schiff hat keine Energiequelle für seine Systeme. Du musst eine Art Generator einbauen.
+0486|Dieses Schiff hat nicht genug Treibstoff, um seine Systeme mit Energie zu versorgen. Du musst die Treibstoffkapazität erhöhen.
+0487|Dieses Schiff kann sich nicht bewegen. Du musst Schubtriebwerke einbauen.
+0488|Dieses Schiff kann sich nicht drehen. Du musst Steuersysteme einbauen.
+0489|Du hast keinen Zugriff auf die Computersysteme dieses Schiffs. Bis du das Schiff in einer Werft neu verkabelst, sind seine Fähigkeiten eingeschränkt, und es kann nicht dein Flaggschiff sein.
+0490|Dieses Schiff hat nicht genug Kojen für seine Crew. Es könnte zu zufälligen Zeiten nicht mehr reagieren.
+0491|Dieses Schiff ist im Leerlauf zu kalt, um einige seiner Triebwerke zu nutzen. Seine Bewegung kann behindert sein, wenn es keine andere Möglichkeit hat, Hitze zu erzeugen.
+0492|Das einzige Schubtriebwerk dieses Schiffs ist ein Nachbrenner. Es kann sich eventuell nicht bewegen, wenn dem Nachbrenner der Treibstoff ausgeht.
+0493|Dieses Schiff hat ein Rückwärtstriebwerk, aber kein Vorwärtstriebwerk. Es könnte sehr schwer zu manövrieren sein.
+0494|Dieses Schiff kann keine Energie erzeugen. Es könnte liegen bleiben und sich nicht mehr bewegen können, wenn seine Batterien leer sind.
+0495|Die Energieversorgung dieses Schiffs reicht nicht aus, um die Schubtriebwerke mit voller Leistung zu betreiben. Höchstgeschwindigkeit und Beschleunigung werden geringer sein.
+0496|Die Energieversorgung dieses Schiffs reicht nicht aus, um die Steuerung mit voller Leistung zu betreiben. Die Drehrate wird geringer sein.
+0497|Die Energieversorgung dieses Schiffs reicht nicht aus, um Schubtriebwerke und Steuerung gleichzeitig zu betreiben. Die Bewegung wird eingeschränkt sein.
+0498|Dieses Schiff wird ausschließlich mit Solarenergie betrieben. Es kann schwierig zu manövrieren sein, wenn du zu weit vom Zentrum eines Sternensystems wegfliegst, weil deine Triebwerke dann nur einen Bruchteil der benötigten Leistung haben.
+0499|Dieses Schiff verbraucht Treibstoff, hat aber zu wenig Speicher. Beim Start wäre ihm sofort der Treibstoff ausgegangen.
+0500|Dieses Schiff hat keinen Hyperantrieb. Beim Start könnte es dieses Sternensystem nicht verlassen.
+0501|Dieses Schiff hat zu wenig Treibstoffkapazität für einen Hyperraumsprung. Beim Start könnte es dieses Sternensystem nicht verlassen.
+0502|Es sind nicht genug Hangars frei, um dieses Schiff mitzuführen. Beim Start könnte es dieses Sternensystem nicht verlassen.
+0503|Dieses Schiff hat zu wenig Energiespeicher, um eine eingebaute Waffe abzufeuern. Baue Teile ein, die deinen Energiespeicher erhöhen, oder stelle, falls du keinen Energiespeicher hast, sicher, dass deine "Surge"-Energie größer ist als die Feuerenergie pro Schuss deiner Waffen.
+0504|Dein Flaggschiff nach vorn beschleunigen.
+0505|Dein Flaggschiff nach links drehen.
+0506|Dein Flaggschiff nach rechts drehen.
+0507|Dein Flaggschiff entgegen seiner aktuellen Flugrichtung drehen. Sind Rückwärtstriebwerke eingebaut, rückwärts beschleunigen.
+0508|Mit <shift> hältst du dein Schiff an.
+0509|Den Nachbrenner deines Flaggschiffs zünden, falls einer eingebaut ist.
+0510|Ist die Einstellung "Automatic aiming" aus, wird das automatische Zielen aktiviert, solange diese Taste gehalten wird.
+0511|Auf dem gewählten Planeten landen. Ist kein Planet gewählt, wird automatisch einer zum Landen gewählt, oder es wird versucht, auf dem Planeten zu landen, über dem du bei niedriger Geschwindigkeit direkt bist. Ist schon ein Planet gewählt, springt doppeltes Antippen zum nächsten Planeten.
+0512|Einen Hyperraumsprung gemäß deinem aktuellen Reiseplan einleiten. Hast du keinen Reiseplan, wird ein Sprung in die nächstgelegene Richtung deiner Blickrichtung eingeleitet. Gedrückt gehalten, befiehlt es deinen Begleitschiffen, sich bereit zu machen, und leitet den Sprung erst beim Loslassen ein.
+0513|Mit <shift> springt deine Flotte erst, wenn jedes Schiff der Flotte für jedes System des Reiseplans bereit ist, statt dass du die Taste in jedem System neu halten musst.
+0514|Das Sternenkarten-Fenster öffnen.
+0515|Das Pilotenfenster öffnen.
+0516|Das nächste feindliche Schiff auswählen.
+0517|Mit <shift> wird das nächste Schiff unabhängig von seiner Feindlichkeit gewählt.
+0518|Das nächste Schiff im System auswählen, das kein Begleitschiff ist, und dabei alle Schiffe durchgehen.
+0519|Mit <shift> gehst du die Begleitschiffe durch.
+0520|Das gewählte Schiff oder den gewählten Planeten anfunken. Sind Schiff und Planet gewählt, wird das Schiff angefunkt.
+0521|Mit <shift> wird der Planet angefunkt.
+0522|Das gewählte Schiff entern. Ist kein enterbares Schiff gewählt, wird anhand der Einstellung "Boarding target priority" ein Schiff zum Entern ausgewählt.
+0523|Mit <shift> wird ein Begleitschiff zum Entern ausgewählt.
+0524|Den nächsten Asteroiden anhand der Einstellung "Target asteroid based on" auswählen.
+0525|Das gewählte Schiff scannen, wenn du Ausrüstungs- oder Frachtscanner eingebaut hast.
+0526|Alle Primärwaffen deines Flaggschiffs abfeuern. Die Einstellung "automatic firing" feuert nur die Waffen ab, die in Reichweite deines Ziels sind.
+0527|Die Einstellung "Turret tracking" zwischen "focused" und "opportunistic" umschalten. Mehr Details im Tooltip der Einstellung "Turret tracking" im Reiter Settings.
+0528|Zur nächsten Sekundärwaffe deines Flaggschiffs wechseln. Nach dem Durchgehen aller Sekundärwaffen einzeln werden alle Sekundärwaffen zugleich gewählt, danach keine Waffe.
+0529|Sekundärwaffen können auch durch Klick auf ihre Symbole im HUD gewählt werden. Mit Strg+Klick wählst du mehrere Waffen.
+0530|Die gewählten Sekundärwaffen deines Flaggschiffs abfeuern.
+0531|Die Tarnvorrichtungen deiner Flotte, falls eingebaut, ein- oder ausschalten.
+0532|Türme zielen zum Mauszeiger, solange diese Taste gehalten wird. Ist die Einstellung "Aim turrets with mouse" aktiv, ist es umgekehrt.
+0533|Dein Flaggschiff dreht sich zur Maus, solange diese Taste gehalten wird. Damit die Mausdrehung immer aktiv ist, aktiviere die Einstellung "Control ship with mouse". Ist diese Einstellung aktiv, schaltet das Halten dieser Taste die Mausdrehung aus.
+0534|Das Hauptmenü öffnen.
+0535|Umschalten, ob das Spiel im Vollbildmodus läuft.
+0536|Einen 3-fachen Schnellvorlauf umschalten. Der Schnellvorlauf kann durch die Einstellung "Interrupt fast-forward" automatisch beendet werden. Ist die Taste auf Feststelltaste gelegt, bestimmt der Zustand der Feststelltaste den Schnellvorlauf.
+0537|Die Zeit im Spiel anhalten. Du kannst weiterhin Schiffe wählen, Befehle geben und Menüs bedienen.
+0538|Die Hilfedialoge anzeigen, die zu deinem aktuellen Fenster und deiner Situation passen. Nutzt dieselben Hilfedialoge wie die Einstellung "Reactivate first-time help" und zwingt sie zum Erscheinen, auch wenn sie schon einmal erschienen sind.
+0539|Das Logfenster öffnen, das Statusmeldungen und Funksprüche anderer Schiffe enthält, die seit dem Laden des aktuellen Piloten empfangen wurden.
+0540|Die Einstellung "Show CPU / GPU load" umschalten.
+0541|Mitgeführte Schiffe (z. B. Jäger, Drohnen) deiner Flotte ausschleusen oder zurückrufen. Erfordert Trägerschiffe mit Platz für die mitgeführten Schiffe.
+0542|Mitgeführte Schiffe können automatisch zum Träger zurückkehren, wenn sie beschädigt sind, und nach der Reparatur wieder ausrücken, je nach Einstellung "Damaged fighters retreat".
+0543|Mit gehaltener <shift>-Taste oder bei deaktivierter genannter Einstellung bleiben Jäger ausgeschleust, bis sie manuell zurückgerufen werden.
+0544|Befiehl deiner ganzen Flotte, das Feuer auf das gewählte Ziel zu konzentrieren. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese. Dieser Befehl kann auch per Rechtsklick auf ein feindliches Schiff gegeben werden.
+0545|Befiehl deiner Flotte, das Feuer einzustellen, außer sie bekommt danach ein bestimmtes Ziel zugewiesen. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese.
+0546|Befiehl deiner Flotte, sich um dein Flaggschiff zu sammeln. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese. Du kannst Begleitschiffen auch befehlen, sich um ein anderes Schiff zu sammeln, indem du mit Rechtsklick auf ein freundliches Schiff klickst.
+0547|Mit <shift> änderst du das Formationsmuster deiner Flotte.
+0548|Befiehl deiner Flotte, ihre aktuelle Position zu halten. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese. Dieser Befehl kann auch per Rechtsklick auf leeren Raum gegeben werden.
+0549|Die Einstellung "Escorts expend ammo" umschalten.
+0550|Befiehl deiner Flotte, nahes Treibgut (z. B. abgeworfene Fracht) einzusammeln. Die Einstellung "Flotsam collection" muss deinen Begleitschiffen erlauben, Treibgut aufzusammeln.
+0551|Befiehl deiner Flotte, ein Ziel zu scannen. Erfordert, dass deine Begleitschiffe Fracht- oder Ausrüstungsscanner eingebaut haben. Sind nur einige Begleitschiffe gewählt, geht der Befehl nur an diese.
+0552|Den Hauptzoomfaktor erhöhen (die Größe von Oberfläche und Spielgeschehen). Springt auf 100 zurück, wenn der Zoom die Grenzen deines Bildschirms überschreitet.
+0553|Den Zoomfaktor der Spielansicht im Flug erhöhen. Kann auch mit den Tasten + und - und dem Mausrad geändert werden.
+0554|Legt die horizontale Textausrichtung von Absätzen in der gesamten Oberfläche fest.
+0555|- "left": linksbündig.
+0556|- "right": rechtsbündig.
+0557|- "center": zentriert.
+0558|- "justified": Blocksatz, mit zusätzlichem Abstand zwischen den Wörtern, damit der Text an beiden Rändern abschließt.
+0559|Legt die Schriftgröße für Text in verschiedenen Teilen der Oberfläche fest. Beachte, dass das nur Text betrifft, der in Bereichen angezeigt wird, die sich vergrößern oder scrollen lassen, um eine größere Schrift aufzunehmen. Willst du die Größe des gesamten Texts erhöhen, erhöhe den Hauptzoomfaktor.
+0560|Umschalten, ob das Spiel im Fenster- oder Vollbildmodus läuft. Kann auch mit der Steuerung "Toggle fullscreen" umgeschaltet werden.
+0561|VSync zwischen aus, an und adaptiv umschalten (falls dein Computer es unterstützt).
+0562|Bestimmt, wo die Bildschirmmitte beim Beschleunigen relativ zum Flaggschiff liegt.
+0563|- "off": Die Kamera ist auf das Flaggschiff fixiert.
+0564|- "on": Die Kamera folgt hinterher.
+0565|- "reversed": Die Kamera eilt voraus.
+0566|Zeigt CPU-Last, GPU-Last und Verbrauch an virtuellem Speicher oben am Bildschirm an. CPU- und GPU-Last werden als die Zeit angegeben, die das Berechnen bzw. Zeichnen jedes Bildes dauert. Die Prozentwerte geben an, wie lange das Berechnen oder Zeichnen jedes Bildes im Verhältnis zur Zielrate dauert, und die beträgt 60 Bilder/Sekunde für die GPU und 60 Ticks/Sekunde (oder 180 Ticks/Sekunde mit Schnellvorlauf) für die CPU. Eine Last von über 100 % bedeutet, dass das Spiel langsamer als die Zielrate läuft.
+0567|Umschalten, ob Bewegungsunschärfe für alle bewegten Objekte gerendert wird.
+0568|Die Größe sehr großer (Bilder mit mindestens 1 Million Pixeln) oder aller Grafiken auf die halben Abmessungen verkleinern. Oberflächen-Sprites sind ausgenommen. (Nicht empfohlen für hochauflösende Bildschirme, kann aber zum Freigeben von Speicher genutzt werden. Erfordert einen Spielneustart.)
+0569|Das Laden bestimmter Bilder aufschieben, sodass sie erst bei Bedarf geladen werden, statt beim ersten Öffnen des Spiels. Das ergibt eine kürzere Startzeit und geringeren VRAM-Verbrauch, aber du kannst erleben, dass Sprites beim Laden plötzlich erscheinen. Empfohlen für Systeme mit wenig VRAM. (Erfordert einen Spielneustart.)
+0570|Den Hintergrunddunst im Flug zeichnen.
+0571|Das Hintergrund-Sternenfeld im Flug zeichnen.
+0572|Das Hintergrund-Sternenfeld mit fester Zoomstufe zeichnen, statt sich mit der Zoomstufe der Ansicht zu ändern.
+0573|Parallaxe für Objekte im Hintergrund hinzufügen, also für Dunst und Sternenfeld.
+0574|- "fancy": drei Parallaxe-Ebenen.
+0575|- "fast": eine Parallaxe-Ebene.
+0576|- "off": keine Parallaxe.
+0577|Die Hintergrundsterne und den Dunst im Hauptmenü animieren.
+0578|Beim Hyperraumsprung zwischen Systemen einen weißen Blitz erzeugen.
+0579|Beim Springen zwischen Systemen zusätzliche Bewegungsunschärfe im Hintergrund hinzufügen. Die Optionen "medium" und "heavy" bestimmen, wie intensiv der Effekt ist.
+0580|Steuert die Darstellung der Schiffssymbole deiner Flotte in Werft und Ausrüster.
+0581|- "fancy": wendet einen Sobel-Filter auf alle Schiffe an. Das kann bei großen Flotten und/oder auf leistungsschwachen Computern zu hoher GPU-Last führen.
+0582|- "fast": nutzt nur das Sprite des Schiffs.
+0583|Steuert die Darstellung der Symbole deines Flaggschiffs und des Zielschiffs im HUD.
+0584|- "fancy": wendet einen Sobel-Filter auf die Sprites an. Das kann bei manchen Schiffen auf sehr alten oder leistungsschwachen Computern zu hoher GPU-Last führen.
+0585|- "fast": nutzt nur das Sprite des Schiffs.
+0586|Steuert die Darstellung getarnter Begleitschiffe.
+0587|- "fancy": lässt das Schiff durchsichtig werden und zeichnet einen roten Umriss.
+0588|- "fast": färbt das Schiff einfach rot.
+0589|Wählt das Interpolationsverfahren beim Abtasten von Texturen. (Erfordert einen Spielneustart.)
+0590|- "linear": ergibt ein weicheres, unschärferes Bild.
+0591|- "nearest": ergibt ein schärferes, blockigeres Bild.
+0592|Zeigt im Flug Statusanzeigen über allen Schiffen an. Die Statusanzeigen zeigen Schilde und Hülle eines Schiffs.
+0593|- "off": Anzeigen erscheinen nie.
+0594|- "always on": Anzeigen erscheinen immer.
+0595|- "damaged": Anzeigen erscheinen nur bei Schiffen, die Schaden genommen haben.
+0596|- "on hit": Anzeigen erscheinen kurz bei Schiffen, die gerade Schaden genommen haben.
+0597|- "--": Diese Einstellung ist in den Untereinstellungen unten nach Schiffskategorie aufgeschlüsselt.
+0598|Zeigt im Flug eine Statusanzeige über deinem Flaggschiff an.
+0599|Zeigt im Flug Statusanzeigen über deinen Begleitschiffen an.
+0600|Zeigt im Flug Statusanzeigen über feindlichen Schiffen an.
+0601|Zeigt im Flug Statusanzeigen über freundlichen und neutralen Schiffen an.
+0602|Zeigt eine Anzeige über feindlichen Raketen an. Die Anzeige verrät die Gefahr der Raketen: Je stärker eine Rakete im Verhältnis zu den Trefferpunkten deines Flaggschiffs ist, desto intensiver wird sie dargestellt.
+0603|Zeigt Anzeigen an den Türmen deines Flaggschiffs mit toten Winkeln an. Mit "blindspots only" werden die Anzeigen nur gezeigt, wenn tote Winkel das Feuer der Türme blockieren.
+0604|Ist auf deinem Flaggschiff ein Asteroidenscanner eingebaut, wird eine Anzeige für nahe Asteroiden eingeblendet.
+0605|Legt fest, ob Schiffe im Flug hervorgehoben werden.
+0606|- "flagship": Dein Flaggschiff wird grün hervorgehoben.
+0607|- "owned ships": Dein Flaggschiff und alle deine Begleitschiffe werden hervorgehoben.
+0608|- "all": Alle Schiffe werden in ihrer Radarfarbe hervorgehoben.
+0609|Dreht das Symbol deines Flaggschiffs im HUD passend zur tatsächlichen Drehung deines Flaggschiffs.
+0610|Zeigt eine Anzeige an nahen landbaren Planeten und Stationen an.
+0611|Steuert die Anzeige einer Minikarte der nahen Systeme.
+0612|- "off": Die Minikarte wird nie gezeigt.
+0613|- "when jumping": Die Minikarte erscheint nur beim Einleiten eines Hyperraumsprungs.
+0614|- "always on": Die Minikarte ist im Flug immer da.
+0615|Aktiviert die Möglichkeit, über die Radar-Minikarte des Systems Befehle an deine Begleitschiffe zu schicken.
+0616|Steuert einen Hinweis, wenn feindliche Schiffe dein aktuelles System betreten.
+0617|- "off": Es gibt keinen Hinweis.
+0618|- "audio": Es ertönt eine Sirene.
+0619|- "visual": Ein Warnsymbol erscheint am Radar des Systems.
+0620|- "both": Es gibt sowohl den Ton- als auch den Bildhinweis.
+0621|Zeigt zusätzliche Statusmeldungen über Begleitschiffe deiner Flotte an, zum Beispiel wenn sie zu wenig Crew haben oder Treibgut einsammeln.
+0622|Nur mit der Maus steuern. Linksklick auf leeren Raum: dorthin fliegen. Doppelklick auf einen Planeten oder ein Schiff: annähern. Rechtsklick auf leeren Raum: anhalten. Rechtsklick auf ein Schiff: annähern. Rechtsklick auf einen Planeten: landen. Mittelklick: ein Ziel erfassen (auf leerem Raum: Ziele aufheben). Seitentasten: Fluggeschwindigkeit senken oder erhöhen. Gewählte Begleitschiffe bekommen ihre Befehle weiterhin wie bisher. Die Tastatur funktioniert weiter und bricht Mausflugbefehle ab.
+0623|Ist das aktiv, dreht sich dein Flaggschiff immer zur Maus. Um die Mausdrehung per Tastendruck zu aktivieren, siehe die Steuerung "Mouse turning (hold)".
+0624|Ist das aktiv, zielen deine Türme auf die Mausposition. Siehe die Tastenbelegung "Turret aim override (hold)", um per gehaltener Taste umzuschalten.
+0625|Dreht dein Schiff automatisch zu deinem Ziel, um feste Waffen auszurichten.
+0626|Hast du mehrere feste Waffen mit unterschiedlichen Geschossgeschwindigkeiten, wird mit den Waffen mit dem höchsten Schaden pro Sekunde gezielt.
+0627|Hast du aktive und geladene nicht zielsuchende Waffen, die Munition verbrauchen, werden diese zum Zielen genutzt, damit deine begrenzte Munition etwas bringt, auch wenn deine Primärwaffen einen höheren Schaden pro Sekunde haben.
+0628|Feuert deine Primärwaffen automatisch ab, wenn dein Gegner in Reichweite der Waffe ist.
+0629|Die Strategie, die die Türme deiner Flotte beim Anvisieren von Feinden nutzen.
+0630|- "focused": Alle Türme greifen dasselbe Ziel an.
+0631|- "opportunistic": Türme visieren die Schiffe an, auf die sie am nächsten ausgerichtet sind, sodass mehrere Feinde gleichzeitig bekämpft werden können.
+0632|Die Strategie, die die Steuerung "Select nearest asteroid" zum Auswählen von Asteroiden nutzt.
+0633|- "proximity": wählt den nächsten Asteroiden.
+0634|- "expected value": wählt den Asteroiden mit dem höchsten Erwartungswert aller Beute bei seiner Zerstörung.
+0635|- "quality": wählt den Asteroiden mit dem wertvollsten Erz.
+0636|Die Strategie, die die Steuerung "Board selected ship" zum Auswählen von Schiffen nutzt, wenn du keines anvisiert hast.
+0637|- "proximity": wählt das nächste Schiff.
+0638|- "value": wählt das wertvollste Schiff; der Wert wird geschätzt, wenn du die Ausrüstung des Schiffs nicht gescannt hast.
+0639|- "mixed": berücksichtigt den Wert geteilt durch die Entfernung zum Schiff.
+0640|Die Strategie, nach der deine Begleitschiffe entscheiden, wann sie ihre Sekundärwaffen abfeuern. Kann mit der Steuerung "Fleet: Toggle ammo usage" umgeschaltet werden.
+0641|- "never": Deine Begleitschiffe benutzen nie ihre Sekundärwaffen.
+0642|- "frugal": Deine Begleitschiffe feuern ihre Sekundärwaffen nur, wenn ihre Trefferpunkte niedrig sind oder die Feinde im System stärker sind als deine Flotte und die Freundlichen.
+0643|- "always": Deine Begleitschiffe benutzen beim Feuern immer ihre Sekundärwaffen.
+0644|Kann die Munition einer Sekundärwaffe im Flug nachwachsen, etwa Treibstoff durch einen Ramscoop, kannst du deinen Begleitschiffen sagen, diese Waffe großzügiger einzusetzen als Waffen mit begrenzter Munition.
+0645|- "default": Deine Begleitschiffe behandeln Sekundärwaffen mit nachwachsender Munition wie alle anderen Sekundärwaffen.
+0646|- "obey never": Deine Begleitschiffe nutzen nachwachsende Munition, wenn "Escorts expend ammo" auf frugal oder always steht, aber nicht, wenn es auf never steht.
+0647|- "freely": Deine Begleitschiffe benutzen beim Feuern immer ihre Sekundärwaffen mit nachwachsender Munition, auch wenn "Escorts expend ammo" auf never steht.
+0648|Legt fest, welche deiner Schiffe Treibgut (im Weltraum schwebende Fracht) aufsammeln können. Treibgut wird automatisch aufgesammelt, wenn deine Schiffe es berühren.
+0649|- "off": Deine Schiffe sammeln nie Treibgut auf.
+0650|- "flagship only": Nur dein Flaggschiff sammelt Treibgut auf.
+0651|- "escorts only": Nur deine Begleitschiffe sammeln Treibgut auf.
+0652|- "on": Deine ganze Flotte sammelt Treibgut auf.
+0653|Die Strategie zum Reparieren mitgeführter Schiffe (z. B. Jäger, Drohnen) deiner Flotte, solange sie an ihrem Träger angedockt sind.
+0654|- "series": repariert das Schiff mit den meisten Trefferpunkten, bis es voll repariert ist, und macht dann mit dem nächsten weiter.
+0655|- "parallel": repariert ständig das Schiff mit den wenigsten Trefferpunkten, sodass alle Schiffe gemeinsam an Trefferpunkten gewinnen.
+0656|Ausgeschleuste Jäger und Drohnen rufen sich automatisch zum Träger zurück, wenn ihre Gesundheit unter 50 % fällt, und rücken nach der Heilung über 75 % automatisch wieder aus, sofern kein manueller Rückrufbefehl gegeben wurde.
+0657|Können deine Jäger im angedockten Zustand nicht über diese Schwelle repariert werden, verlassen sie den Träger nicht, wenn du einen weiteren Ausschleusbefehl ohne gehaltene <shift>-Taste gibst.
+0658|Die Gesundheit eines Schiffs wird berechnet als Schilde plus die Hülle bis zu dem Punkt, an dem das Schiff außer Gefecht gesetzt wird.
+0659|Jäger übertragen beim Andocken ihre Fracht an ihr Trägerschiff.
+0660|Heuert beim Landen zusätzliche Crew neu an, wenn du im Flug zusätzliche (nicht vorgeschriebene) Crew verloren hast.
+0661|Gibt ein Schiff, das an die erste Position der Schiffsliste gezogen wird, automatisch frei und macht es zu deinem Flaggschiff.
+0662|Bei der Verteilung von Fracht und Passagieren auf deine Schiffe beim Start das Flaggschiff vor den Begleitschiffen bevorzugen. (Hat dein Flaggschiff nicht genug Platz, können einige Missionsfracht oder Passagiere trotzdem auf deine anderen Schiffe verlegt werden.)
+0663|Bei Eilmissionen wird die Entfernung zum Ziel von der Frist abgezogen, um zu bestimmen, wie schnell die Kartenmarkierung blinken soll.
+0664|Legt einen dunklen Schleier über Regionen der Galaxis, die du noch nicht erkundet hast. Der Schleier hebt sich, wenn du Systeme erkundest.
+0665|Hast du Begleitschiffe, werden Systeme mit Begleitschiffen darin auf der Sternenkarte markiert.
+0666|Hast du Ausrüstung auf einem Planeten eingelagert, werden Systeme mit eingelagerter Ausrüstung auf der Sternenkarte markiert.
+0667|Unterstreicht bei allen Schaltflächen immer die Kurztaste. Wenn du in einem Fenster die Alt-Taste hältst, werden die Kurztasten auch unterstrichen, wenn diese Einstellung aus ist. Bei Schaltflächen mit einem doppelt unterstrichenen Zeichen ist die Kurztaste Umschalt plus das doppelt unterstrichene Zeichen.
+0668|Die Hilfedialoge für das erste Mal wieder aktivieren.
+0669|Schaltet den Schnellvorlauf aus, sobald du landest oder im Flug ein Gespräch, ein Dialog oder ein anderes Fenster erscheint.
+0670|Legt im Handelsfenster fest, ob die Schaltfläche "Sell Outfits" das Verkaufen von Ausrüstung auch dann erlaubt, wenn es keinen Ausrüster gibt, bei dem man sie zurückkaufen könnte.
+0671|Legt im Handelsfenster fest, ob der Verkauf aller Ausrüstung im Frachtraum bestätigt werden muss.
+0672|Legt im Handelsfenster fest, ob der Verkauf von abbaubarem Material, Spezialgütern und anderem Treibgut, das du aufgesammelt hast, bestätigt werden muss.
+0673|Ob der Schnellvorlauf mit dem Zustand der Feststelltaste (CapsLock) des Systems synchron sein soll. Die Standardeinstellung hält sie synchron, wenn die Schnellvorlauftaste die Feststelltaste ist.
+0674|Wendet beim Landen und Starten einen filmischen Zoom hinein und heraus an.
+0675|Die Geschwindigkeit des Scrollens in Fenstern, die scrollen können.
+0676|Wie lange du über einem Element verweilen musst, damit sein Tooltip erscheint.
+0677|Das Format, in dem Datumsangaben im Spiel angezeigt werden.
+0678|Schaltet um, ob in der Häfen-Kartenansicht um mögliche Gewinne und Verluste Klammern gezeigt werden.
+0679|Steuert einen Hinweis, wenn du ein System betrittst, in dem ein Planet liegt, auf dem du für eine Mission landen musst.
+0680|- "off": Es wird kein Hinweis gegeben.
+0681|- "message": Zeigt eine Meldung mit den Planeten, auf denen du landen musst.
+0682|- "both": Zeigt die Meldung und spielt einen Benachrichtigungston.
+0683|Nimmt Nachrichtenprotokolle in die Pilotendateien auf, damit sie beim Schließen des Spiels oder Neuladen des Spielstands nicht verloren gehen. Das vergrößert die Spielstanddateien und kann die Ladezeiten erhöhen. Der gespeicherte Protokollverlauf kann im Nachrichtenprotokoll-Fenster gelöscht werden.
+0684|Ob dein Monitor sich dimmen und abschalten oder zum Bildschirmschoner wechseln darf, während das Spiel geöffnet ist.
+0685|Steuert, wie Munition aufgefüllt wird, wenn du den Ausrüster betrittst.
+0686|- "always": Munition wird automatisch aufgefüllt, wenn du die Credits dafür hast.
+0687|- "when free": Munition wird nur automatisch aufgefüllt, wenn sie dich nichts kostet, etwa wenn du Ersatzmunition im Frachtraum oder Lager hast.
+0688|- "ask": Du wirst beim Betreten des Ausrüsters gefragt, ob fehlende Munition aufgefüllt werden soll.
+0689|- "never": Du musst deine Munition immer von Hand auffüllen.
+0690|Wähle das Design der Titelleiste, oder lass "system default" stehen, um die Systemeinstellungen zu nutzen. (Verfügbar ab Windows 10; unter Windows 10 muss die Größe des Spielfensters geändert oder das Spiel neu gestartet werden, damit die Änderung wirkt.)
+0691|Steuert das Aussehen der Fensterecken. (Verfügbar unter Windows 11.)
+0692|Ob ein Bestätigungsdialog angezeigt wird, wenn du versuchst, von einem Planeten Tribut zu verlangen.
+0693|- "off": Du wirst nie um Bestätigung gebeten.
+0694|- "friendly only": Du wirst nur bei Planeten um Bestätigung gebeten, denen gegenüber du freundlich gesinnt bist.
+0695|- "always": Du wirst immer um Bestätigung gebeten.
+0696|Legt fest, ob altersbedingte Wertminderung aktiv ist. Auch wenn die Altersabschreibung ausgeschaltet ist, können gekaperte und geplünderte Güter separate Abschreibungswerte bekommen.
+0697|Der niedrigste Wert, auf den ein Teil oder Schiff im Verhältnis zu seinem vollen Preis sinken kann. Alle gekauften Gegenstände starten bei 100 % Wert und sinken dann gemäß den anderen Abschreibungsregeln auf diesen Wert.
+0698|Der Wert, den gekaperte Teile und Schiffe haben. Ein Teil gilt als gekapert, wenn es in ein Schiff eingebaut ist, das gekapert wird. Eingebaute Teile, die vor dem Kapern aus dem Schiff genommen wurden, gelten stattdessen als geplündert.
+0699|Liegt dieser Wert über dem "Minimum value", sinken gekaperte Teile weiter auf den Mindestwert. Dieser Wert darf unter dem Mindestwert liegen; dann sind die Gegenstände auf diesen Wert festgelegt.
+0700|Beachte: Wenn du diesen Wert in einem bestehenden Spielstand änderst, beginnen früher gekaperte Gegenstände nicht zu altern, wenn der Wert über den "Minimum value" gesetzt wird.
+0701|Der Wert, den geplünderte Teile haben. Ein Teil gilt als geplündert, wenn es in ein Schiff eingebaut war und bei einem Enterversuch aus diesem Schiff entfernt wird.
+0702|Liegt dieser Wert über dem "Minimum value", sinken geplünderte Teile weiter auf den Mindestwert. Dieser Wert darf unter dem Mindestwert liegen; dann sind die Teile auf diesen Wert festgelegt.
+0703|Beachte: Wenn du diesen Wert in einem bestehenden Spielstand änderst, beginnen früher geplünderte Gegenstände nicht zu altern, wenn der Wert über den "Minimum value" gesetzt wird.
+0704|Der Wert, den Teile haben, die aus einem Schiff abgeworfen wurden oder die ein Schiff bei seiner Explosion fallen lässt. Ist er nicht gesetzt, behalten die Teile den Wert, den sie vor dem Abwurf hatten.
+0705|Liegt dieser Wert über dem "Minimum value", sinken abgeworfene Teile weiter auf den Mindestwert. Dieser Wert darf unter dem Mindestwert liegen; dann sind die Teile auf diesen Wert festgelegt.
+0706|Beachte: Wenn du diesen Wert in einem bestehenden Spielstand änderst, beginnen früher abgeworfene Gegenstände nicht zu altern, wenn der Wert über den "Minimum value" gesetzt wird.
+0707|Ist das falsch (false), gelten Teile, die aus dem Frachtraum eines Schiffs genommen wurden oder im Moment des Kaperns noch darin liegen, nicht als geplündert und werden mit dem "Minimum value" bewertet.
+0708|Ist das wahr (true), nutzen solche Teile stattdessen den "Plundered value".
+0709|Die Anzahl der Tage, die vergehen müssen, bevor ein neu gekauftes Teil oder Schiff an Wert zu verlieren beginnt. So hast du kurz Zeit, einen Gegenstand auszuprobieren und ihn zum vollen Wert zurückzuverkaufen, wenn er dir nicht gefällt.
+0710|Die Anzahl der Tage, die nach Ende der Schonfrist vergehen müssen, bis ein Teil oder Schiff vollständig abgeschrieben ist.
+0711|Der Prozentsatz des abschreibbaren Werts eines Gegenstands, den er von Tag zu Tag behält. Betrifft nur den exponentiellen Teil der Abschreibungsberechnung. Bei 100 % verliert ein Gegenstand trotzdem linear an Wert.
+0712|Die durchschnittliche Anzahl an Bildern, die das Spiel wartet, bevor es versucht, ein Personenschiff erscheinen zu lassen. Das Spiel würfelt in jedem Bild eine Zufallszahl zwischen 0 und diesem Wert minus eins. (Eine Sekunde hat 60 Bilder.) Fällt der Wert auf 0, wird ein Erscheinungsversuch für ein Personenschiff gemacht. Höhere Werte bedeuten also seltener erscheinende Personenschiffe.
+0713|Wird ein Erscheinungsversuch für ein Personenschiff gemacht, ist das das "Gewicht" der Chance, dass der Versuch fehlschlägt. Jedes Personenschiff hat ein "Gewicht", das seine Erscheinungschance bestimmt. Die Chance, dass ein einzelnes Personenschiff erscheint, ist sein Gewicht geteilt durch die Summe der Gewichte aller Personenschiffe und dieses Werts. Die Chance, dass ein Erscheinungsversuch fehlschlägt, ist also diese Zahl geteilt durch dieselbe Summe.
+0714|Zufällig erscheinende NPCs mit der Persönlichkeit "mining" bauen im aktuellen System so viele Bilder lang ab, bevor sie sich etwas anderem zuwenden. Der Zweck dieser Grenze: Der Spieler soll NPC-Schiffe sehen können, die ihm zeigen, wie man abbaut, ohne dass das System von abbaubaren Asteroiden leergeräumt wird. Die Grenze gilt nicht für Abbauschiffe, die von einer Mission erzeugt werden.
+0715|Schiffe mit der Persönlichkeit "frugal" benutzen Waffen, die Munition oder Treibstoff verbrauchen, nur, solange ihre Gesundheit (Schilde + Hülle - Hüllenstand bei Ausfall) bei oder unter diesem Prozentsatz liegt oder wenn die Feinde im System deutlich stärker sind als sie.
+0716|Legt fest, ob die Computer eines Schiffs beim Kapern "gesperrt" werden, wodurch einige ihrer Fähigkeiten ausfallen. Die Sperren eines Schiffs können durch Neuverkabeln in einer Werft entfernt werden.
+0717|Beschränkungen gesperrter Schiffe sind unter anderem: Sie können nicht dein Flaggschiff sein, keine Waffen abfeuern, keine Schildgeneratoren oder Hüllenreparatur nutzen, keine Jäger- oder Drohnenhangars nutzen und ihren Frachtraum oder ihre Kojen nicht für Missionen oder Handel verwenden.
+0718|Wie viel das Neuverkabeln eines Schiffs kostet, im Verhältnis zum Chassispreis des Schiffs ohne Abschreibung.
+0719|Wie viel die Hülle eines Schiffs beim Verkauf einbringt, wenn seine Computersysteme gesperrt sind. Das wird mit der Abschreibung multipliziert.
+0720|Legt fest, ob der "universelle Ramscoop" bei allen Schiffen aktiv ist. Dieser Ramscoop liefert jedem Schiff eine sehr kleine Menge Treibstoff, egal ob ein echter Ramscoop eingebaut ist. Seine Stärke fällt viel stärker ab als bei normalen Ramscoops, sodass du so nah wie möglich an einem Stern sein musst, um echten Treibstoffgewinn zu haben. Ist er aktiv, musst du deinen Spielstand nicht neu laden, wenn dir der Treibstoff ausgeht und im System keine NPCs erscheinen, von denen du Treibstoff bekommen kannst.
+0721|Die Mindest-Ankunftsentfernung für alle Systeme. Gilt für Hyperantrieb und Sprungantrieb. Hat das System eine definierte Ankunftsentfernung, die größer als dieser Wert ist, wird diese verwendet. Hat diese Spielregel den Wert "(unset)", wird immer der vom System definierte Wert genutzt.
+0722|Die Mindest-Abflugentfernung für alle Systeme. Ein Schiff kann ein System nur verlassen, wenn es weiter vom Systemzentrum entfernt ist als die Abflugentfernung. Hat ein System eine definierte Abflugentfernung, die größer als dieser Wert ist, wird diese verwendet.
+0723|Ist das wahr, erzeugen Systeme ohne definierte Ankunftsentfernung eine, die der bewohnbaren Entfernung des Systems entspricht.
+0724|Beachte: Das unveränderte Spiel definiert keine Ankunftsentfernungen. Bei einem System ohne definierte Ankunftsentfernung erscheinen Schiffe in der Nähe eines bewohnten Planeten oder, falls es keinen gibt, nahe dem Systemzentrum.
+0725|Ist die Spielregel "Habitable arrival distance" wahr, nutzen Systeme mit einer bewohnbaren Entfernung unter diesem Wert stattdessen diesen Wert als Ankunftsentfernung. Ist die Spielregel "Minimum arrival distance" gesetzt und höher als dieser Wert, wird stattdessen diese verwendet.
+0726|Ist die Spielregel "Habitable arrival distance" wahr, nutzen Systeme mit einer bewohnbaren Entfernung über diesem Wert stattdessen diesen Wert als Ankunftsentfernung.
+0727|Ein globaler Multiplikator für die Erscheinungsrate zufälliger Flotten innerhalb von Systemen.
+0728|Legt fest, ob Spielregeln geändert werden können, nachdem ein Pilot erstellt wurde. Ist das wahr, erscheint für diesen Piloten die Spielregel-Schaltfläche nicht mehr im Hauptmenü. Stellst du das bei einem bestehenden Piloten auf wahr, kommst du nach dem Verlassen nicht mehr zu diesem Menü zurück.
+0729|Legt fest, welche mitgeführten Schiffe (Jäger und Drohnen) nach dem Außergefechtsetzen nur noch von Geschossen getroffen werden, wenn sie direkt anvisiert werden. Jäger und Drohnen sind zerbrechliche Schiffe, die für den Spieler schwer und/oder mühsam zu ersetzen sein können; diese Spielregel erhöht ihre Überlebensfähigkeit, ohne ihre Kampfkraft zu steigern. Außer Gefecht gesetzte mitgeführte Schiffe können weiterhin von Explosionen getroffen werden, ob von Waffen oder von explodierenden Schiffen.
+0730|- "none": Keine mitgeführten Schiffe sind betroffen.
+0731|- "player": Nur Schiffe im Besitz des Spielers sind betroffen.
+0732|- "all": Alle mitgeführten Schiffe sind betroffen.
+0733|Legt fest, ob die Munition der meisten Sekundärwaffen, die du eingebaut hast oder im Frachtraum hast, bei jedem Ausrüster gekauft werden kann, auch wenn dieser Ausrüster Munition dieser Art normalerweise nicht verkauft. Die Beschreibung jeder Sekundärwaffe zeigt an, ob sie überall nachgekauft werden kann, wenn diese Regel gilt.
+0734|Legt die Wahrscheinlichkeit fest, dass bei jedem Sprung in ein System ein Überfallflotten-Erscheinungsversuch stattfindet.
+0735|Überfallflotten sind feindliche Flotten, die in manchen Systemen erscheinen können, wenn die Frachtattraktivität deiner Flotte viel höher ist als ihre Abschreckung. (Das heißt: wenn du viel Frachtraum hast und nicht viel Feuerkraft, ihn zu verteidigen.) Ist diese Regel nicht 0 %, kannst du die Überfallchance deiner Flotte im Pilotenfenster ansehen.
+0736|Multipliziert den Überfall-Anziehungswert aller Schiffe deiner Flotte. 200 % bedeutet, dass du nur halb so viel Frachtraum für dieselbe Überfallchance brauchst, 50 % bedeutet, dass du doppelt so viel brauchst.
+0737|Multipliziert den Überfall-Abschreckungswert aller Schiffe deiner Flotte. 200 % bedeutet, dass du nur halb so viel Feuerkraft für dieselbe Überfallchance brauchst, 50 % bedeutet, dass du doppelt so viel brauchst.
+0738|Bei jedem Sprung in ein System, wenn deine Flotte für Überfallflotten attraktiv ist und der Überfallwurf erfolgreich war, ist das die Höchstzahl an Flotten, die möglicherweise erscheinen können.
+0739|Legt fest, ob der Spieler nur eine begrenzte Anzahl an Begleitschiffen gleichzeitig aktiv haben kann. Ist das aktiv, werden dein Flaggschiff, geparkte Schiffe und mitgeführte Schiffe (Jäger und Drohnen) aus deiner Flottenkapazität ausgenommen. Du kannst dann keine Schiffe kapern, die dich über deine Kapazität bringen würden, und nicht von einem Planeten starten, wenn deine Kapazität erreicht ist.
+0740|- "none": Du kannst so viele Begleitschiffe haben, wie du willst.
+0741|- "ship cap": Du kannst nur bis zu einer bestimmten Anzahl an Begleitschiffen befehligen.
+0742|- "crew cap": Der Grund-Crewbedarf deiner aktiven Begleitschiffe darf eine bestimmte Grenze nicht überschreiten.
+0743|- "admin cap": Die Grenze ist an "Verwaltungskosten" gekoppelt, die jedes Schiff hat; größere Schiffe haben höhere Kosten.
+0744|Lautet die Flottengrößenbegrenzung "ship cap", ist das die Standard-Höchstzahl an Begleitschiffen, die du gleichzeitig aktiv haben kannst. Dieser Wert kann durch Story-Ereignisse erhöht werden. Eine Änderung bei einem bestehenden Piloten hat keine Wirkung.
+0745|Lautet die Flottengrößenbegrenzung "crew cap", ist das die Standard-Höchstsumme der Grund-Pflichtcrew (also ohne durch Ausrüstung wie Türme hinzukommende Pflichtcrew) über alle deine Begleitschiffe, die du gleichzeitig haben kannst. Automatisierte Schiffe nutzen einen Crew-Äquivalentwert. Dieser Wert kann durch Story-Ereignisse erhöht werden. Eine Änderung bei einem bestehenden Piloten hat keine Wirkung.
+0746|Default admin cap
+0747|Lautet die Flottengrößenbegrenzung "admin cap", ist das die Standard-Höchstverwaltungskapazität. Schiffe haben einzelne Verwaltungskosten, die auf deine Kapazität angerechnet werden. Dieser Wert kann durch Story-Ereignisse erhöht werden. Eine Änderung bei einem bestehenden Piloten hat keine Wirkung.
+0748|Ob der Permadeath-Modus aktiv ist und wie er sich verhalten soll.
+0749|- "lock on death": Wenn du stirbst, wird dieser Pilot gesperrt. Du kannst danach keinen seiner Spielstände mehr laden, hast aber die Spielstanddateien zum Teilen und als Erinnerung.
+0750|- "delete on death": Wenn du stirbst, werden die Spielstanddateien dieses Piloten gelöscht.
+0751|- "lock on takeoff": Wenn du von einem Planeten startest, wird dieser Pilot gesperrt. Er wird beim Landen auf einem Planeten wieder entsperrt. Erzwingt, dass die Spielregel "Restricted save loading" an ist.
+0752|- "delete on takeoff": Wenn du von einem Planeten startest, wird die Spielstanddatei dieses Piloten gelöscht und erst beim Landen neu erstellt. Erzwingt, dass die Spielregeln "Single save file" und "Restricted save loading" an sind.
+0753|Ist das wahr, kann dieser Pilot immer nur eine einzige Spielstanddatei haben. Du kannst keine Schnappschüsse erstellen, und das Spiel legt keine Autospeicherungen früherer Tage an. Es wird nur dein letzter Landepunkt gespeichert.
+0754|Ist das wahr, kann dieser Pilot keine Spielstände laden, solange er nicht in der Sicherheit eines Planeten ist.
+0755|Legt fest, ob und wie der Wert gekaperter Schiffe unter den Crewmitgliedern deines Flaggschiffs aufgeteilt wird.
+0756|- "off": Du behältst den vollen Wert des gekaperten Schiffs.
+0757|- "dead crew": Den Familien von Crewmitgliedern, die beim Kapern eines Schiffs gestorben sind, müssen Hinterbliebenenleistungen gezahlt werden. Eine Mindestzahlung pro Gefallenem kann unabhängig vom Kaperfolg ebenfalls anfallen.
+0758|- "surviving crew": Überlebende Crewmitglieder müssen einen Bonus bekommen, der sich nach dem Wert des gekaperten Schiffs richtet.
+0759|- "all crew": Sowohl gestorbene als auch überlebende Crew müssen nach den oben genannten Regeln bezahlt werden.
+0760|Ist die Beteiligung am Kaperprofit aktiv und kaperst du erfolgreich ein Schiff, ist das die Anzahl der Anteile am Wert des gekaperten Schiffs, die du als Kapitän bekommst.
+0761|Ist die Beteiligung am Kaperprofit auf "dead crew" oder "all crew" gestellt, ist das die Anzahl der Anteile am Wert des gekaperten Schiffs, die jede Familie gestorbener Crewmitglieder bekommt.
+0762|Ist die Beteiligung am Kaperprofit auf "surviving crew" oder "all crew" gestellt, ist das die Anzahl der Anteile am Wert des gekaperten Schiffs, die jedes überlebende Crewmitglied bekommt.
+0763|Sind Hinterbliebenenleistungen aktiv und verlierst du bei einem Enterversuch Crew, ist das die Mindestzahl an Credits, die an die Familien der gestorbenen Crewmitglieder gezahlt werden muss. Dieser Betrag muss auch gezahlt werden, wenn du kein Schiff erfolgreich gekapert hast.
+0764|Legt fest, welcher Prozentsatz des Werts eines gekaperten Schiffs zur Bestimmung der Größe eines Anteils genutzt wird. Ist er nicht gesetzt, wird ein Schiff beim Kapern mit seinem Verkaufspreis bewertet.
+0765|Die Wahrscheinlichkeit, dass ein Geschoss mit einem Schiff derselben Regierung kollidiert. Je langsamer sich ein Geschoss relativ zu einem Schiff bewegt, desto unwahrscheinlicher verursacht es Eigenbeschuss. Waffen mit dem Attribut "safe" können keinen Eigenbeschuss verursachen.
+0766|Die Wahrscheinlichkeit, dass ein Geschoss mit einem freundlichen Schiff derselben Regierung kollidiert. So getroffene Schiffe werden nicht provoziert.
+0767|Bei Geschossen, die von Jägern und Drohnen abgefeuert werden oder sie schneiden, wird die Chance auf Eigenbeschuss mit diesem Wert multipliziert.
+0768|Lässt Trägergruppen Eigenbeschuss komplett ignorieren. Träger können ihre Jäger nicht treffen, und ihre Jäger können sich weder gegenseitig noch ihren Träger treffen.
+0769|Dieser Multiplikator wird auf Schaden durch Eigenbeschuss angewendet. Explosionsschaden und Schaden gegen aktiv anvisierte Schiffe sind nicht betroffen.
+0770|Wenn du von einem Planeten startest, erzeugt das Spiel Flottenerscheinungen für fünf Sekunden im System. Mit dieser Regel steuerst du, welche Flotten erscheinen können, je nachdem, wie feindlich sie dir oder anderen Regierungen gegenüber sind. Bei jeder Option außer "off" werden beim Start auch keine Überfallflotten erzeugt.
+0771|- "off": Alle Flotten können erscheinen.
+0772|- "loose": Flotten, die dem aktuellen System feindlich gesinnt sind, erscheinen nicht. Zum Beispiel erscheinen Piratenflotten beim Start von einem Planeten der Republik nicht schon im System, können aber erscheinen, wenn du von einem Piratenplaneten startest.
+0773|- "strict": Flotten, die dem Spieler feindlich gesinnt sind, erscheinen nicht, selbst wenn du in einem System bist, das einer feindlichen Regierung gehört.
+0774|Ist "take off protection" an, gibt das zusätzliche Sekunden nach dem Start an, in denen keine feindlichen Flotten erscheinen. Dieser Schutz gilt nur für das System, in dem du gestartet bist, und geht beim Sprung in ein anderes System verloren, falls noch Zeit übrig war.
+0775|boarding: in cargo
+0776|Dieses Teil liegt im Frachtraum des Schiffs.
+0777|boarding: installed
+0778|Dieses Teil ist in das Schiff eingebaut. Das Ausbauen kann das Schiff funktionsunfähig machen.
+0779|player info: player:
+0780|Dein Name. Auch bekannt als das, wie andere Leute dich nennen.
+0781|player info: net worth:
+0782|Der gesamte Credit-Wert der Credits auf deinem Konto und des Werts all deiner Besitztümer, abzüglich ausstehender Schulden.
+0783|player info: fleet cargo:
+0784|Frachtbelegung und Frachtkapazität deiner gesamten Flotte. Geparkte Schiffe sind ausgenommen.
+0785|player info: time played:
+0786|Die gesamte Zeit, die du mit diesem Spielstand gespielt hast. Beim Laden eines früheren Spielstands geht die nach diesem Kontrollpunkt aufgezeichnete Spielzeit verloren.
+0787|player info: combat rating:
+0788|Deine Kampferfahrungswerte. Wenn du im Kampf sehr gut bist, können sich in der Galaxis bestimmte Türen öffnen, oder du ziehst unerwünschte Aufmerksamkeit auf dich...
+0789|player info: rank:
+0790|Dein aktueller Kampfrang und Titel. Es gibt insgesamt 22 Ränge, und jeder Rang ist schwerer zu erreichen als der vorherige.
+0791|player info: experience:
+0792|Die gesamte Kampferfahrung, die du gesammelt hast. Kampferfahrung bekommst du durch das Außergefechtsetzen von Schiffen. Je wertvoller ein Schiff, desto mehr Erfahrung bekommst du dafür. Schiffe können direkt von dir oder von einem deiner Begleitschiffe außer Gefecht gesetzt werden.
+0793|player info: for next rank:
+0794|Die Menge an Kampferfahrung, die zum Erreichen des nächsten Rangs nötig ist.
+0795|player info: piracy threat:
+0796|Die Wahrscheinlichkeit, bei jedem Betreten eines Systems auf eine Piraten-Überfallflotte zu treffen. Überfallflotten erscheinen, wenn deine Flotte viel Frachtraum, aber nicht genug Feuerkraft zu dessen Verteidigung hat. Je höher dein "cargo"-Wert über deinem "fleet"-Wert liegt, desto höher die Chance, einer Überfallflotte zu begegnen.
+0797|player info: cargo:
+0798|Ein Maß für den Frachtraum deiner gesamten Flotte, wie er in die Piratenbedrohung eingeht.
+0799|player info: fleet:
+0800|Ein Maß für die Feuerkraft deiner gesamten Flotte, wie sie in die Piratenbedrohung eingeht.
+0801|player info: salary:
+0802|Tägliches Einkommen aus Gehältern, die dir zugesprochen wurden.
+0803|player info: tribute:
+0804|Tägliches Einkommen von Planeten, die du erobert hast.
+0805|player info: licenses:
+0806|Die Lizenzen, die du besitzt. Lizenzen berechtigen zum Kauf bestimmter Ausrüstung und Schiffe.

@@ -1,0 +1,81 @@
+# FERRUM: Fraktionen als Endless-Sky-Regierungen. Haltungen ("attitude toward") = Platzhalter-Vorschlag, Nutzer prueft.
+# Quelle: FERRUM LIESMICH_fraktionen_ruf.md. Jede Regierung hier ist von Hand geschrieben.
+
+color "governments: KARDOX AUTHORITY" 0.30 0.85 0.63
+color "governments: FRONTIER TRADERS" 1.00 0.69 0.25
+color "governments: PIRATE CLANS" 1.00 0.35 0.29
+color "governments: SECURITY DIRECTORATE" 0.35 0.55 1.00
+color "governments: INDEPENDENT MINERS" 0.75 0.60 0.40
+color "governments: RESEARCH COLLECTIVE" 0.70 0.45 0.95
+color "governments: SALVAGE GUILD" 0.30 0.75 0.85
+
+government "KARDOX AUTHORITY"
+	swizzle 0
+	color "governments: KARDOX AUTHORITY"
+	"player reputation" 1
+	"attitude toward"
+		"SECURITY DIRECTORATE" .3
+		"FRONTIER TRADERS" .1
+		"RESEARCH COLLECTIVE" .05
+		"PIRATE CLANS" -.3
+
+government "FRONTIER TRADERS"
+	swizzle 0
+	color "governments: FRONTIER TRADERS"
+	"player reputation" 0
+	"attitude toward"
+		"KARDOX AUTHORITY" .1
+		"SECURITY DIRECTORATE" .1
+		"INDEPENDENT MINERS" .1
+		"SALVAGE GUILD" .05
+		"PIRATE CLANS" -.1
+
+government "PIRATE CLANS"
+	swizzle 6
+	color "governments: PIRATE CLANS"
+	"player reputation" -10
+	"attitude toward"
+		"KARDOX AUTHORITY" -.01
+		"SECURITY DIRECTORATE" -.01
+		"FRONTIER TRADERS" -.1
+		"INDEPENDENT MINERS" -.05
+		"RESEARCH COLLECTIVE" -.05
+		"SALVAGE GUILD" -.01
+
+government "SECURITY DIRECTORATE"
+	swizzle 0
+	color "governments: SECURITY DIRECTORATE"
+	"player reputation" 0
+	"attitude toward"
+		"KARDOX AUTHORITY" .3
+		"FRONTIER TRADERS" .1
+		"RESEARCH COLLECTIVE" .1
+		"SALVAGE GUILD" -.05
+		"PIRATE CLANS" -.3
+
+government "INDEPENDENT MINERS"
+	swizzle 0
+	color "governments: INDEPENDENT MINERS"
+	"player reputation" 0
+	"attitude toward"
+		"FRONTIER TRADERS" .1
+		"SALVAGE GUILD" .05
+		"PIRATE CLANS" -.1
+
+government "RESEARCH COLLECTIVE"
+	swizzle 0
+	color "governments: RESEARCH COLLECTIVE"
+	"player reputation" 0
+	"attitude toward"
+		"KARDOX AUTHORITY" .05
+		"SECURITY DIRECTORATE" .1
+		"PIRATE CLANS" -.2
+
+government "SALVAGE GUILD"
+	swizzle 0
+	color "governments: SALVAGE GUILD"
+	"player reputation" 0
+	"attitude toward"
+		"FRONTIER TRADERS" .05
+		"INDEPENDENT MINERS" .05
+		"PIRATE CLANS" -.05

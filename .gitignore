@@ -1,0 +1,17 @@
+/build/
+/out/
+/.es-cache/
+/images/
+/sounds/
+.vs/
+.idea/
+/.es-local.json
+/.es-backup/
+/.es-toolchain/
+/vcpkg/
+/install/
+/.es-launcher.log
+/.es-letzter-lauf.log
+__pycache__/
+/dist/
+/.es-release/

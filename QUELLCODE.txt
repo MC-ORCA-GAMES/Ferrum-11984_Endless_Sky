@@ -1,0 +1,12 @@
+FERRUM: Endless Sky - Quellcode
+================================
+
+Dieses Spiel ist eine veraenderte Version von Endless Sky (https://endless-sky.github.io/).
+Der Programmcode steht unter der GNU General Public License Version 3 oder neuer (siehe license.txt),
+Grafiken und Klaenge unter CC-BY-SA bzw. Public Domain (siehe copyright und credits.txt).
+
+Den vollstaendigen Quellcode DIESER Version (Programm, Spieldaten, Werkzeuge) gibt es hier:
+
+    >>> HIER DIE ADRESSE DER QUELLCODE-ZIP EINTRAGEN (z. B. Download-Link auf deiner Seite) <<<
+
+Basis: Endless Sky 0.11.5 (Upstream-Commit acbbdefec9b992144b38639b2b93d090556392aa).

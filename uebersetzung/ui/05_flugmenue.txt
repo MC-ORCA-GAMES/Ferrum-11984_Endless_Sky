@@ -1,0 +1,10 @@
+# Rechtsklick-Menue im Flug (MainPanel.cpp, OpenContextMenu). Format: Englisch => Deutsch
+# Menuebreite 150 px, Schrift ca. 6,8 px je Zeichen: hoechstens ca. 19 Zeichen.
+Approach => Anfliegen
+Orbit (near) => Umkreisen (nah)
+Orbit (far) => Umkreisen (fern)
+Keep at range => Abstand halten
+Attack => Angreifen
+Land => Landen
+Target => Als Ziel wählen
+Mine => Abbauen

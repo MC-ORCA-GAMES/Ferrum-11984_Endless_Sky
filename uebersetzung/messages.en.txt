@@ -1,0 +1,3 @@
+0000|Press <View star map> to bring up your map. Select a destination, then close the map and press <Initiate hyperspace jump> to jump. Press <Land on planet / station> to land.
+0001|For the main menu, press <Show main menu>. The control key bindings can be viewed and changed in the preferences.
+0002|To see a help message again, press <Show help>. To see all help messages again, go to the main menu, select Preferences, go to Settings, then locate and select "Reactivate first-time help."

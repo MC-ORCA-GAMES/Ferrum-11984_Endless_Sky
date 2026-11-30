@@ -1,0 +1,3 @@
+0000|Drücke <View star map>, um deine Karte zu öffnen. Wähle ein Ziel, schließe dann die Karte und drücke <Initiate hyperspace jump>, um zu springen. Drücke <Land on planet / station>, um zu landen.
+0001|Das Hauptmenü öffnest du mit <Show main menu>. Die Tastenbelegung kannst du in den Einstellungen (Preferences) ansehen und ändern.
+0002|Um eine Hilfemeldung noch einmal zu sehen, drücke <Show help>. Um alle Hilfemeldungen wieder zu sehen, gehe im Hauptmenü zu Preferences, dann zu Settings und wähle "Reactivate first-time help".

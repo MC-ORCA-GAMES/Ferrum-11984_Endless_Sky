@@ -1,0 +1,28 @@
+# FERRUM: Endless Sky - Startpunkt TRIVAR (erste Fassung, Platzhaltertexte).
+# Neues Spiel -> Start "FERRUM: Endless Sky" waehlen. Die Original-Starts bleiben vorerst sichtbar.
+
+start "ferrum"
+	name "FERRUM: Endless Sky"
+	description `Du beginnst in TRIVAR, dem Knotenpunkt am Rand der KARDOX-MARK. Von hier gehen acht Tore in alle Richtungen.`
+	description `Erste Fassung des Ablegers: Karte und Start sind da, Missionen und Schiffe folgen.`
+	thumbnail "scene/new boston"
+	date 16 11 3013
+	system "TRIVAR"
+	planet "TRIVAR III-1"
+	conversation "ferrum intro"
+	account
+		credits 500000
+		score 400
+	set "license: Pilot's"
+	set "species: human"
+	set "start: ferrum"
+
+conversation "ferrum intro"
+	scene "scene/lobby"
+	`Die Docks von TRIVAR III-1 riechen nach Metall, Kühlmittel und heißem Kaffee. Über dir flackert die Anzeigetafel: acht Tore, acht Wege.`
+	`	Der Hafenmeister schiebt dir ein Datenpad hin. "Name für die Lizenz?"`
+	name
+	action
+		give ship "Sparrow" "Erster Funke"
+	`	Er nickt. "Dein Schiff liegt in Bucht vier. Viel Glück da draußen."`
+		decline

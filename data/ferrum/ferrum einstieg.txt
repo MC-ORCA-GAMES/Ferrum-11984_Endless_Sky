@@ -1,0 +1,132 @@
+# FERRUM: Endless Sky - Einstiegskette (Missionen Schritt 2), von Hand geschrieben, deutsch.
+# Platzhalter-Story: Kessa Brandt (Agentin der Werft TRIVAR III-1) und die Nebenfiguren sind Entwuerfe,
+# Namen/Ton bitte vom Nutzer pruefen. Weg: TRIVAR III-1 -> DABU I -> GEBO-1 I -> TRIVAR III-1, dann DIVE (Raeuber).
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+mission "FERRUM Einstieg [1 Versiegelte Kiste]"
+	name "Kiste nach <planet>"
+	description "Kessa Brandt von der Werft auf <origin> bittet dich, eine versiegelte Kiste nach <destination> zu bringen: ein Sprung durch das Tor nach DABU. Bezahlung: <payment>."
+	landing
+	cargo "Versiegelte Kiste" 1
+	source "TRIVAR III-1"
+	destination "DABU I"
+	to offer
+		has "start: ferrum"
+	on offer
+		conversation
+			`Du hast kaum die Rampe verlassen, da wartet sie schon am Fuß der Treppe: eine hagere Frau in einer Werftjacke, ein Datenpad unter dem Arm. Sie sieht zuerst dein Schiff an, dann erst dich.`
+			`	"<first> <last>? Kessa Brandt. Ich gebe den Neuen hier ihren ersten Auftrag. Das ist Tradition, und ich mag keine Traditionen, die Geld kosten, wenn man sie bricht."`
+			`	Sie nickt zu deinem Sparrow hinüber. "Klein, zäh, kaum Stauraum. Genau richtig, um dir die Finger zu verbrennen, ohne dass es richtig wehtut."`
+			choice
+				`	"Was soll ich liefern?"`
+				`	"Ich suche mir meine Arbeit selbst."`
+					goto alleine
+			`	Kessa tippt auf das Datenpad, und zwei Arbeiter rollen eine Kiste heran: grau, kantig, mit einem Siegel, das mehr nach Behörde aussieht als nach Absender. "Nach <planet>, nur einen Sprung von hier. Der Empfänger wartet im Raumhafen. Was drin ist, weiß ich nicht, und du wirst es auch nicht wissen."`
+			`	"Noch eins. Du fliegst nicht einfach ins nächste System. Du fliegst zum Tor, und das Tor trägt dich weiter. Karte auf, DABU anwählen, der Route folgen. Ein Rechtsklick auf das Tor geht auch."`
+			choice
+				`	"Ich bin unterwegs."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+			label alleine
+			`	"Dann viel Glück", sagt sie, ohne aufzusehen. "Die Kiste bleibt hier. Falls du es dir anders überlegst: Ich bin leicht zu finden."`
+				defer
+	on accept
+		log "Kessa Brandt, Agentin der Werft von TRIVAR III-1, hat dir deinen ersten Auftrag gegeben: eine versiegelte Kiste nach DABU I."
+		log "Minor People" "Kessa Brandt" `Agentin an der Werft von TRIVAR III-1. Verteilt die ersten Aufträge an neue Piloten und fragt nie, was in den Kisten ist.`
+	on complete
+		payment 12000
+		conversation
+			`DABU I ist ein stiller Raumhafen: wenige Schiffe, viel Staub auf den Rampen. Ein Mann im abgewetzten Overall nimmt dir die Kiste ab, bricht das Siegel nicht, wiegt sie nur kurz in den Händen und nickt.`
+			`	"Pünktlich", sagt er. "Kessa schickt ihre Neuen gern hierher. Man lernt hier, dass ein Tor nur ein Weg ist und kein Ziel."`
+			`	Er überweist dir <payment> und verschwindet mit der Kiste in der Halle.`
+			`	Mehr Arbeit findest du im Raumhafen oder auf der Auftragstafel ("Jobs"): Fracht, Passagiere, Eilaufträge. Für den Anfang reicht das.`
+
+
+mission "FERRUM Einstieg [2 Erzproben]"
+	name "Erzproben nach <planet>"
+	description "Der Frachtmeister von <origin> hat Erzproben für die Miner auf <destination> im AMBOSS-GÜRTEL, einen Sprung weiter. Bezahlung: <payment>."
+	blocked `Der Frachtmeister von <origin> winkt ab: Die Erzproben brauchen mindestens fünf Tonnen freien Laderaum. Komm wieder, wenn du Platz hast.`
+	cargo "Erzproben" 5
+	source "DABU I"
+	destination "GEBO-1 I"
+	to offer
+		has "FERRUM Einstieg [1 Versiegelte Kiste]: done"
+	on offer
+		conversation
+			`Im Raumhafen von <origin> riecht es nach kaltem Kaffee und Schmieröl. Ein Frachtmeister winkt dich heran, eine Hand auf einem Stapel Frachtbriefe.`
+			`	"Du bist der Neue von Kessa, oder? Sie hat angerufen." Er schiebt dir einen Beleg hin. "Ich habe Erzproben für die Miner auf <planet>, drüben im AMBOSS-GÜRTEL. Zwei Sprünge von TRIVAR, einer von hier. <payment> für die Fahrt."`
+			choice
+				`	"Ich nehme den Auftrag."`
+					accept
+				`	"Ich schaue erst, ob mein Schiff die Ladung fasst."`
+					defer
+	on accept
+		log "Erzproben aus DABU I sollen zu den Minern auf GEBO-1 I im AMBOSS-GÜRTEL."
+	on complete
+		payment 18000
+		conversation
+			`GEBO-1 I ist ein Arbeitsplanet. Rund um den Hafen glimmen die Schmelzen, und von den Rampen aus siehst du die Asteroidenfelder wie Schrott vor der Sonne treiben. Eine Vorarbeiterin lässt die Kiste mit den Proben von einem Servoroboter abtragen.`
+			`	"Erzproben aus DABU, zwei Wochen zu spät", sagt sie. "Aber sie sind da. Danke." Sie überweist dir <payment>.`
+			`	Dann zeigt sie auf die Felder draußen. "Wenn du irgendwann ein Schiff mit Bergbaulaser hast: Hier gibt es Eisen, Kupfer und Aluminium für jeden, der sich bückt. Nicht reich, aber ehrlich."`
+
+
+mission "FERRUM Einstieg [3 Rueckfahrt]"
+	name "Zwei Miner nach <planet>"
+	description "Zwei Miner müssen zurück nach <destination>, zwei Sprünge weit durch die Tore von DABU. Bezahlung: <payment>."
+	blocked `Die beiden Miner am Rand der Rampe schauen auf dein Schiff und schütteln den Kopf: Für zwei Passagiere fehlen dir die Kojen. Komm wieder, wenn du Platz hast.`
+	passengers 2
+	source "GEBO-1 I"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Einstieg [2 Erzproben]: done"
+	on offer
+		conversation
+			`Zwei Miner sitzen auf ihren Seesäcken am Rand der Rampe und starren auf die Abflugtafel. Ihre Hände sind rissig, die Augen rot vom Staub der Schmelzen.`
+			`	"Ein Sparrow?", fragt der Ältere. "Klein, aber dicht. Wir müssen nach <planet>, Familie, ein Begräbnis." Er sagt es ohne Bitterkeit, nur müde. "Zwei Sprünge, ein Tor nach dem anderen. Wir zahlen, was wir haben: <payment>."`
+			choice
+				`	"Steigt ein."`
+					accept
+				`	"Tut mir leid, ich habe keinen Platz."`
+					defer
+	on accept
+		log "Zwei Miner von GEBO-1 I sollen zurück nach TRIVAR III-1."
+	on complete
+		payment 24000
+		conversation
+			`Die beiden Miner danken dir knapp, jeder mit einem Handschlag, der länger dauert als nötig. Dann verschwinden sie in der Menge der Docks. Kessa Brandt lehnt am Geländer der Rampe, als hätte sie dort die ganze Zeit gestanden.`
+			`	"Kiste, Erzproben, Passagiere", sagt sie. "Drei Aufträge, kein Kratzer am Schiff. Du bist bisher nicht der schlechteste Neue."`
+			`	Sie zieht die Karte auf ihrem Datenpad auf. "Sieh dir an, wie die Welt aussieht. Um TRIVAR liegt die KARDOX-MARK, bewacht, ruhig, langweilig. Je weiter du dich entfernst, desto weniger Patrouillen und desto mehr Räuber. Auf der Karte gibt es die Gefahr-Ansicht, ein rotes Warnzeichen neben dem Systemnamen. Schau sie dir an, bevor du irgendwohin springst."`
+			`	Du bekommst <payment>. "Und wenn du bereit bist für etwas, das zurückschießt: Komm in den Raumhafen."`
+
+
+mission "FERRUM Einstieg [4 Raeuberjagd]"
+	name "Räuber bei DIVE"
+	description "Ein kleiner Räuber überfällt Frachter im System DIVE, drei Sprünge von TRIVAR (TRIVAR, DABU, GEBO-1, DIVE). Schalte ihn aus und melde dich bei Kessa Brandt auf <destination>. Bezahlung: <payment>."
+	source "TRIVAR III-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Einstieg [3 Rueckfahrt]: done"
+	npc kill
+		government "PIRATE CLANS"
+		personality staying marked target tracked
+		system "DIVE"
+		fleet "FERRUM Piraten Raeuber"
+	on offer
+		conversation
+			`Kessa Brandt wartet im Raumhafen, vor sich ein Becher, den sie nicht anrührt. Als sie dich sieht, schiebt sie dir ein Datenpad über den Tisch.`
+			`	"Die Miner aus dem AMBOSS-GÜRTEL melden Überfälle bei DIVE. Ein einzelner Räuber, klein, aber er hat schon drei Frachter ausgenommen. Die KARDOX AUTHORITY schickt keine Patrouille, so weit draußen." Sie zuckt mit den Schultern. "Also schicke ich dich."`
+			`	"DIVE liegt hinter GEBO-1. Dort ist die Sicherheit schon niedrig: Du wirst nicht allein sein, aber auch nicht beschützt. Wenn dein Schiff mehr als ein paar Kratzer nimmt, dreh um. Das Kopfgeld ist <payment>, aber niemand zahlt für ein Wrack, das du selbst bist."`
+			choice
+				`	"Ich übernehme das."`
+					accept
+				`	"Dafür brauche ich erst ein besseres Schiff."`
+					defer
+	on accept
+		log "Kessa Brandt hat dich gegen einen Räuber bei DIVE geschickt, drei Sprünge von TRIVAR entfernt."
+	on complete
+		payment 40000
+		conversation
+			`Kessa Brandt sieht dich lange an, dann zieht sie das Datenpad zu sich und tippt, ohne etwas zu sagen. Auf deinem Konto erscheinen <payment>.`
+			`	"Der Räuber ist weg, die Frachter fliegen wieder", sagt sie. "Das ist der Anfang. Mehr kann ich dir nicht geben, ohne dass es nach Gefälligkeit riecht. Aber die Tore sind offen, und die Auftragstafel wächst, je weiter du kommst."`
+			`	Sie dreht sich um. Im Gehen sagt sie, ohne sich umzusehen: "Pass auf dich auf, <first>."`

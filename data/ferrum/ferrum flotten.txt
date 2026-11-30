@@ -1,0 +1,153 @@
+# FERRUM: Flotten der Fraktionen (Platzhalter-Vorschlag: Schiffe und Namenslisten vom Original, bis es eigene gibt).
+# Welche Flotte in welchem System auftaucht, steht in "ferrum systeme.txt" (generiert aus tools/ferrum_import.py, Tabelle FLEETS).
+# Schiffe stammen aus dem Original (Republic Logistics, Small Southern Merchants/Pirates, Large Southern Pirates).
+
+fleet "FERRUM Kardox Patrouille"
+	government "KARDOX AUTHORITY"
+	names "civilian"
+	personality
+		heroic
+	variant 6
+		"Gunboat"
+	variant 3
+		"Gunboat" 2
+	variant 2
+		"Frigate"
+	variant 1
+		"Cruiser"
+
+fleet "FERRUM Direktorat Patrouille"
+	government "SECURITY DIRECTORATE"
+	names "civilian"
+	personality
+		heroic vindictive
+	variant 5
+		"Gunboat" 2
+	variant 3
+		"Frigate"
+	variant 2
+		"Frigate"
+		"Gunboat"
+	variant 1
+		"Cruiser"
+
+fleet "FERRUM Haendler"
+	government "FRONTIER TRADERS"
+	names "civilian"
+	cargo 3
+	personality
+		timid frugal appeasing
+	variant 5
+		"Shuttle"
+	variant 4
+		"Star Barge"
+	variant 3
+		"Clipper"
+	variant 3
+		"Argosy"
+	variant 1
+		"Clipper (Heavy)"
+
+fleet "FERRUM Miner"
+	government "INDEPENDENT MINERS"
+	names "civilian"
+	cargo 2
+	personality
+		timid frugal mining
+	variant 5
+		"Star Barge"
+	variant 3
+		"Bounder"
+	variant 2
+		"Star Barge (Armed)"
+	variant 1
+		"Argosy"
+
+fleet "FERRUM Forscher"
+	government "RESEARCH COLLECTIVE"
+	names "civilian"
+	cargo 2
+	personality
+		timid appeasing
+	variant 5
+		"Shuttle"
+	variant 3
+		"Finch"
+	variant 2
+		"Heavy Shuttle"
+
+fleet "FERRUM Bergung"
+	government "SALVAGE GUILD"
+	names "civilian"
+	cargo 2
+	personality
+		frugal opportunistic
+	variant 4
+		"Argosy"
+	variant 3
+		"Mule"
+	variant 2
+		"Argosy (Blaster)"
+	variant 1
+		"Modified Argosy"
+
+fleet "FERRUM Piraten"
+	government "PIRATE CLANS"
+	names "pirate"
+	cargo 1
+	personality
+		disables plunders harvests getaway
+	variant 6
+		"Sparrow"
+	variant 4
+		"Hawk"
+	variant 5
+		"Fury"
+	variant 2
+		"Fury (Heavy)"
+	variant 3
+		"Argosy (Blaster)"
+	variant 1
+		"Sparrow (Gatling)" 2
+
+# Schwache Raeuber: in den Zonen mit niedriger Sicherheit (Abstand 2-4 vom Start), kleine Schiffe.
+fleet "FERRUM Piraten Raeuber"
+	government "PIRATE CLANS"
+	names "pirate"
+	cargo 1
+	personality
+		plunders harvests getaway
+	variant 6
+		"Sparrow"
+	variant 3
+		"Sparrow (Gatling)"
+	variant 2
+		"Sparrow"
+		"Sparrow (Gatling)"
+	variant 2
+		"Hawk"
+	variant 1
+		"Argosy (Blaster)"
+
+# Schwere Piratenverbaende: nur in den gefaehrlichsten Systemen (Abstand 5), mehrere grosse Schiffe.
+fleet "FERRUM Piraten Schwer"
+	government "PIRATE CLANS"
+	names "pirate"
+	cargo 2
+	personality
+		disables plunders harvests vindictive
+	variant 3
+		"Osprey (Laser)"
+		"Fury (Heavy)"
+	variant 3
+		"Fury (Heavy)"
+		"Fury (Laser)"
+		"Sparrow (Gatling)"
+	variant 2
+		"Modified Argosy (Heavy)"
+		"Fury (Laser)"
+	variant 1
+		"Osprey (Laser)"
+		"Fury (Heavy)"
+		"Fury (Laser)"
+		"Sparrow (Gatling)" 2

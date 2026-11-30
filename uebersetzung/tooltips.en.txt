@@ -1,0 +1,807 @@
+0000|(parked)
+0001|The model of this ship.
+0002|The category that this ship's model is within.
+0003|A license required to purchase this ship.
+0004|Licenses may be able to be purchased separately, or can be earned by completing certain tasks.
+0005|A breakdown of the value of this ship.
+0006|The price this ship itself would sell for without any outfits installed.
+0007|The price that all this ship's outfits would sell for.
+0008|The total credit value of this ship.
+0009|Items depreciate in value with time. If you have sold any used items today, you can buy them back for the same price you sold them for.
+0010|The cost of rewiring this ship. Rewiring a ship will unlock all of its systems.
+0011|How much this ship costs toward your fleet capacity. Your flagship and parked escorts do not count toward the capacity. You may exceed your capacity while landed, but will not be able to depart if you go over your capacity.
+0012|Total shield strength.
+0013|Most weapons cannot damage your hull until your shields are depleted. Some weapon effects, such as heat damage, become more severe once shields are down.
+0014|Total shield strength and regeneration rate per second.
+0015|Most weapons cannot damage your hull until your shields are depleted. Some weapon effects, such as heat damage, become more severe once shields are down.
+0016|Total hull strength.
+0017|Ships with a higher hull strength are able to take more damage as a proportion of their total strength before being disabled; the smallest of ships are disabled when their hull strength drops below about 45%, while very large ships are disabled at close to 10%.
+0018|Total hull strength and repair rate per second.
+0019|Ships with a higher hull strength are able to take more damage as a proportion of their total strength before being disabled; the smallest of ships are disabled when their hull strength drops below about 45%, while very large ships are disabled at close to 10%.
+0020|If this ship's hull integrity drops below this level, it will become disabled. Disabled ships lose all functionality and are able to be assisted by other ships to repair them, or boarded to plunder from or capture them.
+0021|Ships with a higher hull strength are able to take more damage as a proportion of their total strength before being disabled; the smallest of ships are disabled when their hull strength drops below about 45%, while very large ships are disabled at close to 10%.
+0022|Mass, in tons.
+0023|The higher a ship's mass, the slower it turns and accelerates given the same engines, and the higher its maximum heat before overheating.
+0024|Mass of this ship when not carrying any cargo or fighters.
+0025|The higher a ship's mass, the slower it turns and accelerates given the same engines, and the higher its maximum heat before overheating.
+0026|Tons of cargo (commodities, mission cargo, and plundered outfits) this ship can carry.
+0027|Crew members required to operate this ship, and the total number bunks available. Extra bunks can be used for passengers or extra crew.
+0028|This ship's current fuel amount. An ordinary hyperdrive jump consumes 100 fuel.
+0029|The amount of fuel this ship can hold. An ordinary hyperdrive jump consumes 100 fuel. Fuel is replenished for free when you land on an inhabited planet.
+0030|How quickly this ship can accelerate and turn.
+0031|How quickly this ship can accelerate and turn when its cargo hold is full versus when it is empty.
+0032|The maximum speed of this ship when using thrusters. Excludes the effect of afterburners, unless there are no normal thrusters installed.
+0033|How quickly this ship gains speed. The higher a ship's mass (including the mass of any cargo or fighters it is carrying), the slower it accelerates.
+0034|Movement while both your primary thrusters and afterburners are active.
+0035|Movement while using reverse thrusters.
+0036|Turn rate, in degrees per second. The higher a ship's mass (including the mass of any cargo or fighters it is carrying), the slower it turns.
+0037|Tons of space this ship has for outfits (including weapons and engines).
+0038|Tons of weapons this ship can hold. (To install a weapon, you must also have enough total outfit space available.)
+0039|Tons of engines this ship can hold. (To install an engine, you must also have enough total outfit space available.)
+0040|How many guns this ship can hold. This includes most missiles and secondary weapons that fire straight forward.
+0041|How many turrets can be mounted on this ship. Turrets fire in the direction of the currently selected target, instead of firing straight forward like guns.
+0042|The number of ships from the "Fighter" category that this ship can carry.
+0043|The number of ships from the "Drone" category that this ship can carry.
+0044|Energy and heat generated per second when this ship is idle, i.e. not firing weapons, moving, or using any other systems.
+0045|Energy consumed and heat generated per second when this ship is turning and thrusting. Includes the cost of using an afterburner if one is installed, or uses the cost of using reverse thrust if that is greater than the cost of forward thrust. This is in addition to the "idle" amount.
+0046|Energy consumed and heat generated per second when this ship is thrusting. This is in addition to the "idle" amount.
+0047|Energy consumed and heat generated per second when this ship is using reverse thrusters. This is in addition to the "idle" amount.
+0048|Energy consumed and heat generated per second when this ship is using its afterburner. This is in addition to the "idle" amount.
+0049|Energy consumed and heat generated per second when this ship is turning. This is in addition to the "idle" amount.
+0050|Energy consumed and heat generated per second when this ship is firing all its weapons. This is in addition to the "idle" amount. Note that weapons may consume or generate more energy or heat than this at the moment they fire, and this is the average value over time.
+0051|Energy consumed and heat generated per second when this ship is recharging shields and repairing its hull at the same time. This is in addition to the "idle" amount.
+0052|Energy consumed and heat generated per second when this ship is repairing its hull. This is in addition to the "idle" amount.
+0053|Energy consumed and heat generated per second when this ship is recharging its shields. This is in addition to the "idle" amount.
+0054|The sum of the energy consumed and heat generated per second from the above energy and heat values. Represents the worst case scenario when all possible systems are active at once.
+0055|Energy capacity allows a ship to temporarily draw more energy than it produces, and can be increased by installing batteries.
+0056|Heat capacity is the highest your heat generation can be without eventually causing your ship to overheat, and is influenced by the mass of the ship. If the "net change" value for heat is greater than this value, then the ship can overheat itself. Weapons with high firing heat per shot can cause you to become overheated even if "net change" is below heat capacity.
+0057|This ship lacks energy storage. Therefore, this is the greatest amount of energy that can be drawn by any of this ship's systems in a single instant, such as the energy required for a single shot of a weapon. Systems that require more than this amount of energy to activate will be unusable.
+0058|Weapons that are fixed in place (firing in the direction your ship is pointed) and that require no ammunition.
+0059|Weapons that can fire in any direction and will track your currently selected target.
+0060|Weapons that require ammunition (which must be purchased separately).
+0061|Outfits that serve as ammunition for other weapons. To fire this ammunition, you need a launcher of the appropriate type.
+0062|Outfits that occupy general space, not the space set aside for engines or weapons.
+0063|Outfits that either supply energy, or store the energy that is generated.
+0064|Thrusters and steering systems, which affect how quickly your ship moves.
+0065|Weapons that your crew uses when trying to capture a ship.
+0066|Outfits that don't fit into any other category.
+0067|Outfits of incredible rarity. Once lost, they cannot be reobtained.
+0068|A license required to purchase this outfit.
+0069|Licenses may be able to be purchased separately, or can be earned by completing certain tasks.
+0070|What this outfit will sell for, in credits. Outfits and ships will depreciate (lose resale value) over time, and plunder always starts out fully depreciated.
+0071|Governments that scan for illegal goods will attack you upon discovering this item in your possession in space, or arrest you if found when landed.
+0072|Modifies the ship's acceleration by the given factor.
+0073|Cooling provided per second when running at full strength. Active cooling requires energy, but if your heat level is low it runs at a lower cooling rate and lower energy draw. The amount of cooling is proportional to the temperature of your ship, reaching the full level only if you are about to overheat.
+0074|Energy consumed per second when firing this afterburner.
+0075|Shield damage dealt to the ship per second when firing this afterburner.
+0076|Hull damage dealt to the ship per second when firing this afterburner.
+0077|Fuel consumed per second when firing this afterburner.
+0078|Accumulated shield discharging per second when firing this afterburner.
+0079|Accumulated hull corrosion per second when firing this afterburner.
+0080|Accumulated ionization per second when firing this afterburner.
+0081|Accumulated scrambling per second when firing this afterburner.
+0082|Accumulated leaking fuel per second when firing this afterburner.
+0083|Accumulated exothermic interactions per second when firing this afterburner.
+0084|Accumulated engine interference per second when firing this afterburner.
+0085|Accumulated shield interference per second when firing this afterburner.
+0086|Heat created per second when firing this afterburner.
+0087|Thrust produced by this afterburner.
+0088|Allows scanning of asteroids. The range of this asteroid scanner is proportional to the square root of this value.
+0089|This type of scanning cannot be performed by your ship, but this outfit might be useful for certain missions.
+0090|A ship with this attribute does not need any crew to operate, even if it has outfits that normally require additional crew. However, you cannot use it as your flagship in this state.
+0091|The number of people (passengers or crew) your ship can hold.
+0092|Protection provided against burn damage. Increases by the given factor how much burn damage a ship can withstand before its heat rises as much as an unprotected ship.
+0093|Burn damage resisted per second.
+0094|Energy consumed per second when resisting burn damage.
+0095|Fuel consumed per second when resisting burn damage.
+0096|Heat generated per second when resisting burn damage.
+0097|Increases the "strength" of one crew member when attacking another ship to capture it. Each crew member can only wield one weapon at a time, but they will use whichever weapons provide the highest power.
+0098|Increases the "strength" of one crew member when defending against an attempt to capture this ship. Each crew member can only wield one weapon at a time, but they will use whichever weapons provide the highest power.
+0099|Tons of cargo this ship is carrying right now, out of its maximum.
+0100|Allows scanning of your target ship's cargo from up to this distance away.
+0101|Allows scanning of your target ship's cargo. The range of this cargo scanner is proportional to the square root of this value.
+0102|Determines how long it takes to perform a cargo scan. A higher value will correspond to a quicker scan.
+0103|The maximum speed of this cargo scanner is proportional to the square root of this value. The observed scan speed will be impacted by multiple factors. Targets which are farther away or have a larger cargo hold will take longer to scan.
+0104|Increases the time required for other ships to perform a cargo scan of this ship. A value of one has the same influence on the time taken as adding one more ton of cargo space to scan.
+0105|Tons of cargo space for commodities, mission cargo, and plundered outfits that this outfit adds.
+0106|Tons of cargo space this outfit uses up.
+0107|This outfit allows your ship to cloak. The value represents how long it takes to fully activate or deactivate cloaking. Ships cannot fire while cloaked, except if they have the related "cloaked firing" attribute.
+0108|This outfit allows your ship to cloak. The value represents how long it takes to fully activate or deactivate cloaking for a ship with 1000 mass. The higher a ship's mass, the slower the cloak works, the lower its mass, the faster the cloak works. Ships cannot fire while cloaked, except if they have the related "cloaked firing" attribute.
+0109|Energy consumed per second when cloaked.
+0110|Fuel consumed per second when cloaked.
+0111|Heat generated per second when cloaked.
+0112|Shields consumed per second while cloaked.
+0113|This ship is unable to regenerate shields whilst cloaked, instead its shield regeneration will suffer a delay that will grow the longer it is cloaked
+0114|Hull consumed per second while cloaked.
+0115|This ship is unable to regenerate hull whilst cloaked, instead its hull regeneration will suffer a delay that will grow the longer it is cloaked.
+0116|Protection provided against weapons that do hull damage when the cloak is active. Increases by the given factor how much hull damage a ship can withstand before it loses as much energy as an unprotected ship.
+0117|Protection provided against weapons that do shield damage when the cloak is active. Increases by the given factor how much shield damage a ship can withstand before it loses as much energy as an unprotected ship.
+0118|When cloaked, weapons cannot affect this ship, and pass right through.
+0119|This device is so efficient at hiding you that you may shoot when cloaking, losing this amount of cloaking in the process, before being cloaked again. A negative value means shooting does not even hinder your cloak.
+0120|If you have hull lower than this value (seen as a % between 0 and 1) the cloaking device can no longer operate.
+0121|Heat dissipated per second. This is for when your ship's built-in heat dissipation is not sufficient to keep it from overheating.
+0122|Energy consumed per second when active cooling is running at full strength (because your ship's temperature is approaching the overheating threshold).
+0123|Interference with your ship's cooling abilities. Its cooling systems will only be about 75% effective at a cooling inefficiency of 5, and 30% at an inefficiency of 10.
+0124|Protection provided against corrosion damage. Increases by the given factor how much corrosion damage a ship can withstand before it loses as much hull as an unprotected ship.
+0125|Corrosion damage resisted per second.
+0126|Energy consumed per second when resisting corrosion damage.
+0127|Fuel consumed per second when resisting corrosion damage.
+0128|Heat generated per second when resisting corrosion damage.
+0129|The cost of this outfit, in credits.
+0130|Items depreciate in value with time. If you have sold any used items today, you can buy them back for the same price you sold them for.
+0131|Protection provided against shield discharge damage. Increases by the given factor how much discharge damage a ship can withstand before it loses as much shielding as an unprotected ship.
+0132|How much shield discharge damage this ship can resist per second.
+0133|Energy consumed per second when resisting discharge damage.
+0134|Fuel consumed per second when resisting discharge damage.
+0135|Heat generated per second when resisting discharge damage.
+0136|Protection provided against shield disruption damage. Increases by the given factor how much disruption damage a ship can withstand before its shields are as disrupted as those of an unprotected ship.
+0137|Shield disruption damage resisted per second.
+0138|Energy consumed per second when resisting disruption damage.
+0139|Fuel consumed per second when resisting disruption damage.
+0140|Heat generated per second when resisting disruption damage.
+0141|Limits the maximum speed of a ship.
+0142|Reduces drag. Increases the top speed of a ship by the given factor.
+0143|The amount of energy this outfit adds to your ship's energy capacity. This allows you to temporarily use more power than your generators produce.
+0144|Energy consumed per second while in flight.
+0145|Energy generated per second. If your ship has weapons other than beam weapons, you will probably also need batteries to store energy in.
+0146|Energy generated per second for charging the batteries of docked fighters.
+0147|Heat generated per second while charging the batteries of docked fighters.
+0148|Tons of engine space this outfit takes up.
+0149|Protection provided against energy damage. Increases by the given factor how much energy damage a ship can withstand before it loses as much energy as an unprotected ship.
+0150|The chance that this outfit will drop as flotsam when the ship it is installed on is destroyed.
+0151|Protection provided against hit force from weapons. Increases by the given factor how much external force a ship can withstand before it is moved as much as an unprotected ship.
+0152|The amount this outfit adds to a ship's fuel capacity. An ordinary hyperdrive jump consumes 100 fuel. Fuel is replenished for free when you land on an inhabited planet.
+0153|Fuel consumed per second when in flight.
+0154|Energy produced per second when consuming fuel.
+0155|Fuel generated per second.
+0156|Fuel generated per second for refueling docked fighters.
+0157|Heat produced per second when consuming fuel.
+0158|Protection provided against fuel damage. Increases by the given factor how much fuel damage a ship can withstand before it loses as much fuel as an unprotected ship.
+0159|This weapon uses up a gun port. Guns always fire straight forward; turrets fire in the direction of your currently selected target.
+0160|How effectively this ship radiates excess heat.
+0161|Heat generated per second. Heat generation can be offset by "cooling" outfits. If your ship exceeds its maximum heat, it must temporarily shut down to cool itself off.
+0162|Heat generated per second while any fighters are docked.
+0163|Protection provided against heat damage. Increases by the given factor how much heat damage a ship can withstand before its heat rises as much as an unprotected ship.
+0164|Increases the maximum heat this ship is able to withstand before becoming overheated. A value of one has the same influence on a ship's maximum heat as one ton of mass, without the effects that mass has on movement.
+0165|Total hull strength and repair rate per second.
+0166|Adds to the total hull strength of the ship.
+0167|Energy consumed per second when repairing the hull.
+0168|Energy consumed per second when repairing the hull of docked fighters.
+0169|Additional energy consumed per second when repairing the hull after the repair delay period.
+0170|Modifies the energy consumed when repairing the hull by the given factor.
+0171|Fuel consumed per second when repairing the hull.
+0172|Fuel consumed per second when repairing the hull of docked fighters.
+0173|Additional fuel consumed per second when repairing the hull after the repair delay period.
+0174|Modifies the fuel consumed when repairing the hull by the given factor.
+0175|Heat produced per second when repairing the hull.
+0176|Heat produced per second when repairing the hull of docked fighters.
+0177|Additional heat produced per second when repairing the hull after the repair delay period.
+0178|Modifies the heat produced when repairing the hull by the given factor.
+0179|Modifies the ship's total hull strength by the given factor.
+0180|Amount of hull strength that can be repaired per second. Repairs usually consume energy and may generate heat as well.
+0181|Amount of hull strength that can be repaired per second, applied only to docked fighters. Repairs usually consume energy and may generate heat as well.
+0182|Additional hull strength that can be repaired per second after the repair delay period.
+0183|The number of seconds it takes for additional hull repairs to begin after taking hull damage.
+0184|The number of seconds it takes for hull repairs to begin after being disabled.
+0185|The number of seconds it takes for a disabled ship to repair itself.
+0186|The energy cost required for a disabled ship to repair itself.
+0187|The fuel cost required for a disabled ship to repair itself.
+0188|The heat applied when a disabled ship repairs itself.
+0189|The ion damage applied when a disabled ship repairs itself.
+0190|The scrambling damage applied when a disabled ship repairs itself.
+0191|The disruption damage applied when a disabled ship repairs itself.
+0192|The slowing damage applied when a disabled ship repairs itself.
+0193|The discharge damage applied when a disabled ship repairs itself.
+0194|The corrosion damage applied when a disabled ship repairs itself.
+0195|The leak damage applied when a disabled ship repairs itself.
+0196|The burning damage applied when a disabled ship repairs itself.
+0197|The number of seconds it takes for a disabled ship to self destruct.
+0198|The self destruct sequence of a disabled ship can vary by this much time.
+0199|The remaining hull strength at which the ship becomes disabled. This attribute takes priority over other attributes that change the disabled threshold.
+0200|Modifies the hull strength value at which the ship will become disabled.
+0201|Modifies the percentage of the remaining hull strength at which the ship will become disabled.
+0202|Protection provided against direct hull damage. Increases by the given factor how much hull damage a ship can withstand before it loses as much hull as an unprotected ship.
+0203|Modifies the amount of hull strength repaired per second by the given factor.
+0204|Modifies the amount of hull strength repaired per second by the given factor while a cloaking device is active.
+0205|Amount of credits you can be fined for carrying this outfit.
+0206|Amount of credits received per day when you own this outfit, even if it is not in active use.
+0207|Reduces effective ship mass. Increases how quickly a ship accelerates by the given factor.
+0208|Protection provided against ion damage. Modifies by the given factor how much ion damage a ship can withstand before it loses as much energy as an unprotected ship.
+0209|Protection provided against weapon scrambling damage. Increases by the given factor how much scramble damage a ship can withstand before its weapons are as scrambled as those of an unprotected ship.
+0210|Ion damage resisted per second.
+0211|Energy consumed per second when resisting ion damage.
+0212|Fuel consumed per second when resisting ion damage.
+0213|Heat generated per second when resisting ion damage.
+0214|Speed at which this ship appears to land or travel through a wormhole.
+0215|Scrambling damage resisted per second.
+0216|Energy consumed per second when resisting scrambling damage.
+0217|Fuel consumed per second when resisting scrambling damage.
+0218|Heat generated per second when resisting scrambling damage.
+0219|The maximum velocity the ship can be moving at in order for a jump to be initiated.
+0220|After a jump has been initiated, this is the amount of time it takes for the ship to enter the destination system.
+0221|Fuel consumed when jumping between systems using this hyperdrive.
+0222|Fuel consumed when jumping between systems using this jump drive.
+0223|The maximum distance this drive can jump.
+0224|Fuel consumed per 100 tons of mass when jumping. Additive with jump fuel.
+0225|Modifies the impact your ship's mass has on the jump mass cost. Ships below this mass will have a cheaper jump cost than the base jump fuel cost, while ships above this mass will have more expensive jumps.
+0226|Protection provided against leak damage. Increases by the given factor how much leak damage a ship can withstand before it loses as much fuel as an unprotected ship.
+0227|Leak damage resisted per second.
+0228|Energy consumed per second when resisting leak damage.
+0229|Fuel consumed per second when resisting leak damage.
+0230|Heat generated per second when resisting leak damage.
+0231|Credits spent per day to maintain this outfit. Even if a ship is parked or an outfit is in cargo, you still need to pay for its maintenance.
+0232|The number of star systems included in this map.
+0233|Mass, in tons.
+0234|The higher a ship's mass, the slower it turns and accelerates given the same engines, and the higher its maximum heat before overheating.
+0235|Credits spent per day to maintain this outfit when it is in active use.
+0236|Credits received per day when this outfit is in active use.
+0237|Allows scanning of your target ship's outfits from up to this distance away.
+0238|Allows scanning of your target ship's outfits. The range of this outfit scanner is proportional to the square root of this value.
+0239|Determines how long it takes to perform an outfit scan. A higher value will correspond to a quicker scan.
+0240|The maximum speed of this outfit scanner is proportional to the square root of this value. The observed scan speed will be impacted by multiple factors. Targets which are farther away or have a larger outfit capacity will take longer to scan.
+0241|Increases the time required for other ships to perform an outfit scan of this ship. A value of one has the same influence on the time taken as adding one more ton of outfit space to scan.
+0242|Tons of general-purpose space this outfit provides.
+0243|Tons of general-purpose space this outfit uses up. Some outfits also use up weapon space or engine space.
+0244|Hull damage taken per second when overheated. Overheat damage scales with how far past the overheat threshold the ship is.
+0245|Increases the percentage past overheated at which point overheat damage begins.
+0246|Reduces the ability of optical-guided missiles to track your ship, which is mostly useful for larger ships. The more optical jamming is installed, the greater the distance at which missiles can be jammed, and the greater the chance that a jammed missile will fly off in a random direction.
+0247|Influences the tracking strength of optical-guided missiles targeting this ship. A larger value means the ship is easier to track.
+0248|Percentage of this weapon's damage that leaks through to the hull while the target's shields are still active.
+0249|Protection provided against piercing weapons. Increases by the given factor the amount of piercing required to make the same portion of weapon damage bypass a ship's shields.
+0250|Piercing damage resisted on all incoming projectiles, preventing damage from leaking through the shields to the hull.
+0251|Reduces the ability of radar-guided missiles to track your ship. The more radar jamming is installed, the greater the distance at which missiles can be jammed, and the greater the chance that a jammed missile will fly off in a random direction.
+0252|Replenishes fuel by harvesting the stellar wind. Ramscoops are more effective when closer to a star. If you add more than one ramscoop, each additional one is less effective: you need four ramscoops to achieve double the recharge rate that one ramscoop provides.
+0253|Changes the number of crew members this ship requires by this amount.
+0254|Changes the number of crew members this ship requires by this amount. Mandatory crew cannot be replaced by automation.
+0255|Reverse thrust generated by engines. Reverse thrust allows a ship to slow down without needing to turn around.
+0256|Energy consumed per second when firing reverse thrusters.
+0257|Heat produced per second when firing reverse thrusters.
+0258|Shield damage dealt to the ship per second when firing reverse thrusters.
+0259|Hull damage dealt to the ship per second when firing reverse thrusters.
+0260|Fuel consumed per second when firing reverse thrusters.
+0261|Accumulated shield discharging per second when firing reverse thrusters.
+0262|Accumulated hull corrosion per second when firing reverse thrusters.
+0263|Accumulated ionization per second when firing reverse thrusters.
+0264|Accumulated scrambling per second when firing reverse thrusters.
+0265|Accumulated leaking fuel per second when firing reverse thrusters.
+0266|Accumulated exothermic interactions per second when firing reverse thrusters.
+0267|Accumulated engine interference per second when firing reverse thrusters.
+0268|Accumulated shield interference per second when firing reverse thrusters.
+0269|Ability to evade detection when a ship is carrying illegal outfits or cargo. Interference of 1 blocks 50% of scan attempts; 3 blocks 75%, and 9 blocks 90%.
+0270|Allows you to jump without coming to a stop, as long as your velocity is within this range of being lined up with the direction you are jumping in.
+0271|The chance of this ship self-destructing when you try to board or capture it.
+0272|The chance of this ship self-destructing when you try to board it.
+0273|The chance of this ship self-destructing when you try to capture it.
+0274|Energy consumed per second when recharging shields.
+0275|Energy consumed per second when recharging shields of docked fighters.
+0276|Additional energy consumed per second when recharging shields after the shield delay period.
+0277|Modifies the energy consumed when recharging shields by the given factor.
+0278|Fuel consumed per second when recharging shields.
+0279|Fuel consumed per second when recharging shields of docked fighters.
+0280|Additional fuel consumed per second when recharging shields after the shield delay period.
+0281|Modifies the fuel consumed when recharging shields by the given factor.
+0282|Heat produced per second when recharging shields.
+0283|Heat produced per second when recharging shields of docked fighters.
+0284|Additional heat produced per second when recharging shields after the shield delay period.
+0285|Modifies the heat produced when recharging shields by the given factor.
+0286|Shield points recharged per second. Recharging shields usually consumes energy, and may also produce heat.
+0287|Shield points recharged per second, applied only to docked fighters. Recharging shields usually consumes energy, and may also produce heat.
+0288|Additional shield points recharged per second after the shield delay period.
+0289|Modifies the amount of shield points recharged per second by the given factor.
+0290|Modifies the amount of shield points recharged per second by the given factor while a cloaking device is active.
+0291|This percentage of all incoming damage bypasses shields and applies directly to the hull when at full shields.
+0292|This percentage of all incoming damage will bypass shields and apply directly to the hull as shields approach zero.
+0293|This percentage of all incoming damage will bypass shields and apply directly to the hull while you are cloaked.
+0294|Adds to the total shield strength of the ship.
+0295|Modifies the ship's total shield strength by the given factor.
+0296|The number of seconds it takes for additional shield generation to begin after taking shield damage.
+0297|The number of seconds it takes for additional shield generation to begin after your shields have been depleted.
+0298|Protection provided against shield damage. Increases by the given factor how much shield damage a ship can withstand before it loses as much shields as an unprotected ship.
+0299|Prevents a ship from making hyperdrive or jump drive sounds when entering or leaving a system.
+0300|Prevents a ship from emitting scan sounds.
+0301|Protection provided against slowing damage. Increases by the given factor how much slowing damage a ship can withstand before it as slowed as an unprotected ship.
+0302|Slowing damage resisted per second.
+0303|Energy consumed per second when resisting slowing damage.
+0304|Fuel consumed per second when resisting slowing damage.
+0305|Heat generated per second when resisting slowing damage.
+0306|Energy produced depending on how far this ship is from the star at the center of the system.
+0307|Heat produced depending on how far this ship is from the star at the center of the system.
+0308|Strategic scanners allow you to view your current target's distance from you, maximum gun range, maximum turret range, current speed, maximum acceleration, and turning speed when it is within range. The range is proportional to the square root of this value.
+0309|Tactical scanners allow you to view your current target's crew complement, fuel, heat, and energy levels when it is within range. The range is proportional to the square root of this value.
+0310|Mobility scanners allow you to view your current target's current maximum acceleration when it is within range. The range is proportional to the square root of this value.
+0311|Crew scanners allow you to view your current target's crew complement when it is within range. The range is proportional to the square root of this value.
+0312|Energy scanners allow you to view your current target's energy levels when it is within range. The range is proportional to the square root of this value.
+0313|Fuel scanners allow you to view your current target's fuel levels when it is within range. The range is proportional to the square root of this value.
+0314|Maneuver scanners allow you to view your current target's current maximum turn speed when it is within range. The range is proportional to the square root of this value.
+0315|Mobility scanners allow you to view your current target's current speed and maximum acceleration when it is within range. The range is proportional to the square root of this value.
+0316|Range finders allow you to view the distance from the center of your ship to the center of your current target. There is no range limit.
+0317|Thermal scanners allow you to view your current target's thermal level when it is within range. The range is proportional to the square root of this value.
+0318|Mobility scanners allow you to view your current target's current speed when it is within range. The range is proportional to the square root of this value.
+0319|Weapon scanners allow you to view your current target's weapons' maximum range when it is within scanner range. Specifically, it shows the longest range of all weapons in a gun hardpoint; and the longest range of all weapons in a turret hardpoint. These ranges include the weapon offset and thus show the maximum range from the center of the ship its shots can reach. The scanner range is proportional to the square root of this value.
+0320|Thrust produced by engines. Higher thrust increases a ship's acceleration and top speed. The more mass a ship has, the more thrust is needed to achieve the same acceleration.
+0321|Energy consumed per second when firing thrusters.
+0322|Heat generated per second when firing thrusters.
+0323|Shield damage dealt to the ship per second when firing thrusters.
+0324|Hull damage dealt to the ship per second when firing thrusters.
+0325|Fuel consumed per second when firing thrusters.
+0326|Accumulated shield discharging per second when firing thrusters.
+0327|Accumulated hull corrosion per second when firing thrusters.
+0328|Accumulated ionization per second when firing thrusters.
+0329|Accumulated scrambling per second when firing thrusters.
+0330|Accumulated leaking fuel per second when firing thrusters.
+0331|Accumulated exothermic interactions per second when firing thrusters.
+0332|Accumulated engine interference per second when firing thrusters.
+0333|Accumulated shield interference per second when firing thrusters.
+0334|Turning force produced by engines. The more mass a ship has, the more turning force is needed to achieve the same turn rate.
+0335|Modifies the ship's rate of turn by the given factor.
+0336|Energy consumed per second when turning.
+0337|Heat generated per second when turning.
+0338|Shield damage dealt to the ship per second when turning.
+0339|Hull damage dealt to the ship per second when turning.
+0340|Fuel consumed per second when turning.
+0341|Accumulated shield discharging per second when turning.
+0342|Accumulated hull corrosion per second when turning.
+0343|Accumulated ionization per second when turning.
+0344|Accumulated scrambling per second when turning.
+0345|Accumulated leaking fuel per second when turning.
+0346|Accumulated exothermic interactions per second when turning.
+0347|Accumulated engine interference per second when turning.
+0348|Accumulated shield interference per second when turning.
+0349|Inertialess thrust produced by engines. Higher thrust increases a ship's acceleration and top speed. The more mass a ship has, the more thrust is needed to achieve the same acceleration.
+0350|Inertialess flight is throttled up or down to control the speed that the ship moves at. The ship will always move in the direction that it is facing at the speed set by the throttle.
+0351|Inertialess braking produced by engines. Controls the speed that you can decrease the throttle on inertialess flight.
+0352|Energy consumed per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0353|Heat generated per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0354|Shield damage dealt to the ship per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0355|Hull damage dealt to the ship per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0356|Fuel consumed per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0357|Accumulated shield discharging per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0358|Accumulated hull corrosion per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0359|Accumulated ionization per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0360|Accumulated scrambling per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0361|Accumulated leaking fuel per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0362|Accumulated exothermic interactions per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0363|Accumulated engine interference per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0364|Accumulated shield interference per second during inertialess flight, scaled with the amount of throttle applied to the engines.
+0365|This weapon can fire in any direction, tracking your currently selected target. It uses up one of your ship's turret mounts.
+0366|Tons of weapon space this outfit takes up.
+0367|Modifies the likelihood of this illegal outfit appearing on a cargo scan. The higher the brightness, the more likely a scan will pick it up. A scan brightness of 5 has as much a chance of being scanned as an outfit that is 5 tons.
+0368|Hides an equivalent mass of illegal cargo from cargo scans, preventing you from being fined for having it. A scan concealment of 10 would make up to 10 tons of illegal cargo not appear on cargo scans.
+0369|The type of outfits this weapon consumes when fired.
+0370|Units of ammo this weapon consumes when fired.
+0371|Total range of this weapon.
+0372|The initial velocity of projectiles fired by this weapon. Some weapons have projectiles that accelerate or decelerate from this initial value as they travel.
+0373|The multiplier applied to the damage of this weapon once its projectile has reached the maximum dropoff range.
+0374|The starting and ending range between which the damage of this weapon ramps from 100% to the displayed dropoff modifier.
+0375|Shield damage dealt per second.
+0376|Hull damage dealt per second.
+0377|Minable damage dealt per second.
+0378|Fuel lost by the target per second when hit by this weapon. Only half as effective when the target's shields are up. A negative amount means fuel is added.
+0379|Increases the target's heat by this amount per second. Only half as effective when the target's shields are up.
+0380|Reduces the target's energy by this amount per second. Only half as effective when the target's shields are up.
+0381|Reduces the target's energy. Only half as effective when the target's shields are up. Ionization slowly wears off over time.
+0382|Increases the target's chance of weapon failure. Only half as effective when the target's shields are up. Scrambling slowly wears off over time.
+0383|Reduces the target's turn rate, acceleration, and top speed. Only half as effective when the target's shields are up. Slowing wears off over time.
+0384|Allows weapon damage to "leak through" to the hull even if shields are up. Shield disruption wears off over time, and adding additional shield disruption becomes more difficult as damage leaks past shields instead of disrupting them.
+0385|Shield damage dealt over time by this weapon per second.
+0386|Hull damage dealt over time by this weapon per second.
+0387|Fuel damage dealt over time by this weapon per second.
+0388|Heat damage dealt over time by this weapon per second.
+0389|Shield damage dealt per second, as a percentage of the target's total shield strength.
+0390|Hull damage dealt per second, as a percentage of the target's total hull strength.
+0391|Minable damage dealt per second, as a percentage of the target's total health.
+0392|Fuel loss caused per second as a percentage of the target's total fuel capacity. Only half as effective when the target's shields are up.
+0393|Increases the target's heat as a percentage of its maximum heat capacity by this amount per second. Only half as effective when the target's shields are up.
+0394|Reduces the target's energy as a percentage of its energy capacity by this amount per second. Only half as effective when the target's shields are up.
+0395|Energy consumed per second.
+0396|Heat generated per second.
+0397|Fuel consumed per second.
+0398|Hull damage dealt to your ship per second.
+0399|Shield damage dealt to your ship per second.
+0400|Reduces energy levels for some time after this weapon is fired.
+0401|Increases the chance of weapon failure for some time after this weapon is fired.
+0402|Reduces the turn rate, acceleration, and top speed of the ship when this weapon is fired. Slowing wears off over time.
+0403|Disrupts the ship's shields after firing this weapon, allowing damage from hostile weapons to "leak through" to the hull even if shields are up. Shield disruption wears off over time, but imparting disruption on yourself does not lose effectiveness as your shields become more leaky.
+0404|Reduces shields for some time after this weapon is fired.
+0405|Reduces hull for some time after this weapon is fired.
+0406|Reduces fuel for some time after this weapon is fired.
+0407|Increases heat for some time after this weapon is fired.
+0408|Energy consumed per second, as a percentage of your total energy capacity.
+0409|Increases your heat as a percentage of your maximum heat capacity by this amount per second.
+0410|Fuel used or lost per second as a percentage of the ship's total fuel.
+0411|Hull damage dealt to your ship per second, as a percentage of your total hull strength.
+0412|Shield damage dealt to your ship per second, as a percentage of your total shield strength.
+0413|Projectiles fired per second by this weapon. Weapons that fire continuously do not require batteries if the ship's energy generation per second is higher than the weapon's firing energy per second. Some continuous fire weapons only fire a fraction of the time, in which case the ship's energy production must be higher than the weapon's firing energy divided by the firing time to not require batteries.
+0414|Degrees this turret can turn per second.
+0415|Modifies the turret turn rate on this ship by the given factor.
+0416|The angular range of protection provided by this weapon, in degrees.
+0417|How this projectile tracks its target. Projectiles with "direct" will fly straight at their target, while projectiles with "leading" will lead their trajectory.
+0418|This projectile's ability to maintain its target lock.
+0419|This projectile's ability to maintain an optical target lock, which depends on the size of the target; negatively affected by any potential optical jamming equipment.
+0420|This projectile's ability to maintain an infrared target lock, which depends on the target ship's heat level and distance from the missile; IR-guided missiles become more accurate the closer they are to their targets.
+0421|This projectile's ability to maintain a radar target lock; negatively affected by the target ship's radar jamming equipment.
+0422|Shield damage dealt per shot.
+0423|Hull damage dealt per shot.
+0424|Damage dealt to minable objects per shot, in lieu of hull damage.
+0425|Fuel lost by the target per shot when hit by this weapon. Only half as effective when the target's shields are up. A negative amount means fuel is added.
+0426|Increases the target ship's heat by this amount per shot. Only half as effective when the target's shields are up.
+0427|Reduces the target ship's energy by this amount per shot. Only half as effective when the target's shields are up.
+0428|Increases the target's ionization by this amount per shot. Only half as effective when the target's shields are up. Ionization reduces the target's energy, and slowly wears off over time.
+0429|Increases the target's chance of weapon failure. Only half as effective when the target's shields are up. Scrambling slowly wears off over time.
+0430|Reduces the target's turn rate, acceleration, and top speed. Only half as effective when the target's shields are up. Slowing wears off over time.
+0431|Allows weapon damage to "leak through" to the hull even if shields are up. Shield disruption wears off over time, and adding additional shield disruption becomes more difficult as damage leaks past shields instead of disrupting them.
+0432|Shield damage dealt over time by this weapon per shot.
+0433|Hull damage dealt over time by this weapon per shot.
+0434|Fuel damage dealt over time by this weapon per shot.
+0435|Heat damage dealt over time by this weapon per shot.
+0436|Shield damage dealt per shot, as a percentage of your target's total shield strength.
+0437|Hull damage dealt per shot, as a percentage of your target's total hull strength.
+0438|Minable damage dealt as a percentage of the target's total health, in lieu of relative hull damage being used.
+0439|Fuel loss caused per shot as a percentage of the target's total fuel capacity. Only half as effective when the target's shields are up.
+0440|Increases the target ship's heat as a percentage of its maximum heat capacity by this amount per shot. Only half as effective when the target's shields are up.
+0441|Reduces the target ship's energy as a percentage of its energy capacity by this amount per shot. Only half as effective when the target's shields are up.
+0442|Energy consumed per shot. A weapon will not fire if the ship's batteries do not have at least this amount of energy stored.
+0443|Heat generated per shot.
+0444|Fuel consumed per shot.
+0445|Hull damage dealt to your ship per shot.
+0446|Shield damage dealt to your ship per shot.
+0447|Reduces the ship's energy. Ionization slowly wears off over time.
+0448|Increases the chance of weapon failure for some time after this weapon is fired.
+0449|Reduces the ship's turn rate, acceleration, and top speed. Slowing wears off over time.
+0450|Allows weapon damage to "leak through" to the ship's hull even if shields are up. Shield disruption wears off over time, but imparting disruption on yourself does not lose effectiveness as your shields become more leaky.
+0451|Shield damage dealt to your ship over time by this weapon per shot.
+0452|Hull damage dealt to your ship over time by this weapon per shot.
+0453|Fuel damage dealt to your ship over time per shot.
+0454|Heat damage dealt to your ship over time per shot.
+0455|Energy consumed per shot, as a percentage of the ship's total energy capacity.
+0456|Heat generated per shot, as a percentage of the ship's maximum heat capacity.
+0457|Fuel used or lost per shot, as a percentage of the ship's total fuel.
+0458|Hull damage dealt to your ship per shot, as a percentage of your total hull strength.
+0459|Shield damage dealt to your ship per shot, as a percentage of your total shield strength.
+0460|Maximum inaccuracy of this weapon, in degrees. A value of one means the weapon's aim will be at most one degree off-target.
+0461|Everything within this distance (including friendly ships) will be damaged when the weapon hits something.
+0462|This projectile's resistance to anti-missile shots.
+0463|The power of the anti-missile shots. Higher values make it easier to destroy stronger projectiles.
+0464|The velocity that this weapon pulls flotsam toward itself.
+0465|A measure of how well this weapon prevents damage to valuable materials while mining. Weapons with a positive precision result in higher yields, while a negative precision results in lower yields. Some minable objects are tougher than others, and are therefore less susceptible to having their yields altered.
+0466|Buy from the outfitter and install onto the currently selected ship(s).
+0467|Hold Shift, Control, or Alt to buy 5, 20, or 500 outfits at once. Hold a combination of these keys for larger amounts.
+0468|Sell from cargo, storage, or the currently selected ship(s), in that order.
+0469|Hold Shift, Control, or Alt to sell 5, 20, or 500 outfits at once. Hold a combination of these keys for larger amounts.
+0470|Install on the currently selected ship(s) from cargo or storage, in that order.
+0471|Hold Shift, Control, or Alt to install 5, 20, or 500 outfits at once. Hold a combination of these keys for larger amounts.
+0472|Uninstall from the currently selected ship(s) to cargo if there is space or to storage if there isn't.
+0473|Hold Shift, Control, or Alt to uninstall 5, 20, or 500 outfits at once. Hold a combination of these keys for larger amounts.
+0474|Transfer the outfit from planetary storage to cargo if possible. Otherwise, buy it from the outfitter.
+0475|Hold Shift, Control, or Alt to move 5, 20, or 500 outfits at once. Hold a combination of these keys for larger amounts.
+0476|Move the outfit from cargo, the currently selected ship(s), or the outfitter into planetary storage, in that order.
+0477|Hold Shift, Control, or Alt to store 5, 20, or 500 outfits at once. Hold a combination of these keys for larger amounts.
+0478|Buy this ship.
+0479|Hold Shift, Control, or Alt to buy 5, 20, or 500 ships at once. Hold a combination of these keys for larger amounts.
+0480|Sell the selected ships and their outfits.
+0481|Rewire the selected ships, unlocking their onboard computers.
+0482|Sell the hulls of the selected ships, but retain the outfits in storage.
+0483|This ship needs crew to operate, but has no bunks.
+0484|This ship's outfits are producing so much heat that it will overheat the moment it takes off. You must either add more cooling or remove some of the outfits that are producing heat.
+0485|This ship does not have any source of energy to power its systems. You must install some sort of generator.
+0486|This ship does not have enough fuel to provide energy to power its systems. You must increase the fuel capacity.
+0487|This ship is unable to move. You must install thrusters.
+0488|This ship is unable to turn. You must install steering systems.
+0489|You do not have access to this ship's computer systems. Until you rewire the ship at a shipyard, its capabilities will be limited and it cannot be your flagship.
+0490|This ship does not have enough bunks for its crew. It could become unresponsive at random times.
+0491|This ship is too cold to use some of its engines while idle. Its movement may be hindered if it does not have another way of generating heat.
+0492|This ship's only thruster is an afterburner. It may be unable to move if the afterburner runs out of fuel.
+0493|This ship has a reverse thruster but no forward thruster. It could be very difficult to maneuver.
+0494|This ship has no means of generating energy. It could end up stranded and unable to move if its batteries are depleted.
+0495|This ship's energy supply is not sufficient to run the thrusters at full power. Its top speed and acceleration will be diminished.
+0496|This ship's energy supply is not sufficient to run the steering at full power. Its turn rate will be diminished.
+0497|This ship's energy supply is not sufficient to run both thrusters and steering at the same time. Its movement will be diminished.
+0498|This ship is powered entirely by solar energy. It could be difficult to maneuver if you fly too far from the center of a star system, because your engines will only have a fraction of the power they require.
+0499|This ship consumes fuel, but has insufficient storage. If it took off, it would immediately run out of fuel.
+0500|This ship has no hyperdrive. If it took off, it would be unable to leave this star system.
+0501|This ship has insufficient fuel capacity to make a hyperspace jump. If it took off, it would be unable to leave this star system.
+0502|There are insufficient bays available to carry this ship. If it took off, it would be unable to leave this star system.
+0503|This ship has insufficient energy storage to fire an installed weapon. Install outfits that increase your energy storage, or if you have no energy storage, ensure that your "surge" energy is greater than the firing energy per shot of your weapons.
+0504|Accelerate your flagship forward.
+0505|Turn your flagship left.
+0506|Turn your flagship right.
+0507|Turn your flagship opposite its current direction of flight. If reverse thrusters are installed, accelerate backwards.
+0508|With <shift>, stop your ship.
+0509|Fire your flagship's afterburner, if one is installed.
+0510|If the "Automatic aiming" setting is off, activate automatic aiming when this key is held.
+0511|Land on the selected planet. If no planet is selected, automatically selects a planet to land on, or attempts to land on the planet you are directly on top of if traveling at low speeds. If a planet is already selected, double tapping will cycle to the next planet.
+0512|Initiate a hyperspace jump to follow your current travel plan. If you have no travel plan, initiates a jump nearest to your current facing angle. When held, commands your escorts to get ready to jump and only initiates the jump when released.
+0513|With <shift>, your fleet will not jump until every ship in the fleet is ready for every system in the travel plan instead of needing to hold the key at each system.
+0514|Open the star map panel.
+0515|Open the player info panel.
+0516|Select the nearest hostile ship.
+0517|With <shift>, select the nearest ship regardless of hostility.
+0518|Select the next non-escort ship in the system, cycling through all ships.
+0519|With <shift>, cycle through escorts.
+0520|Hail the selected ship or planet. If both a ship and planet are selected, hails the ship.
+0521|With <shift>, hails the planet.
+0522|Board the selected ship. If no boardable ship is selected, selects a ship to board based on the "Boarding target priority" setting.
+0523|With <shift>, selects an escort to board.
+0524|Select the nearest asteroid based on the "Target asteroid based on" setting.
+0525|Scan the selected ship, if you have outfit or cargo scanners installed.
+0526|Fire all of your flagship's primary weapons. The "automatic firing" setting will fire only those weapons that are within your target's range.
+0527|Toggle the "Turret tracking" setting between "focused" and "opportunistic". See the "Turret tracking" setting tooltip on the Settings tab for more details.
+0528|Cycle to your flagship's next secondary weapon. After cycling through all secondary weapons individually, selects every secondary weapon at once, then selects no weapons.
+0529|Secondary weapons can also be selected by clicking on their icons in the HUD. Use Ctrl+Click to select multiple weapons.
+0530|Fire your flagship's selected secondary weapon(s).
+0531|Activate or deactivate your fleet's cloaking devices, if any are installed.
+0532|Turrets aim towards your cursor when this key is held. If the "Aim turrets with mouse" setting is enabled, it will do the opposite.
+0533|Cause your flagship to turn toward your mouse if this key is held. To have mouse turning always active, activate the "Control ship with mouse" setting. If that setting is active, holding this key deactivates mouse turning.
+0534|Open the main menu.
+0535|Toggle whether the game is in fullscreen mode.
+0536|Toggle a 3x speed fast-forward. Fast-forward may be automatically deactivated by the "Interrupt fast-forward" setting. If the key is set to caps-lock then the caps-lock state will be used to determine the fast-forward state.
+0537|Stop time in the game. You can still select ships, give commands, and interact with menus.
+0538|Display the help dialogs that are relevant to your current UI panel and situation. Uses the same help dialogs from the "Reactivate first-time help" setting, forcing them to appear even if they have already appeared before.
+0539|Open the log panel containing status messages and hails from other ships received since the current pilot was loaded.
+0540|Toggle the "Show CPU / GPU load" setting.
+0541|Deploy or recall carried ships (e.g. fighters, drones) in your fleet. Requires carriers with space to hold the carried ships.
+0542|Carried ships may automatically return to the carrier when damaged and redeploy when healed based off of the "Damaged fighters retreat" setting.
+0543|When used while holding <shift> or with the aforementioned setting disabled, fighters will remain deployed until manually recalled.
+0544|Command your entire fleet to focus fire on the selected target. If only some escorts are selected, only sends the command to those escorts. This command can also be sent by right clicking on a hostile ship.
+0545|Command your fleet to stop firing except if they are given a specific target to shoot at afterwards. If only some escorts are selected, only sends the command to those escorts.
+0546|Command your fleet to gather around your flagship. If only some escorts are selected, only sends the command to those escorts. You can also command escorts to gather around another ship by right clicking on a friendly ship.
+0547|With <shift>, change the formation pattern in your fleet.
+0548|Command your fleet to hold its current position. If only some escorts are selected, only sends the command to those escorts. This command can also be sent by right clicking on empty space.
+0549|Toggle the "Escorts expend ammo" setting.
+0550|Command your fleet to harvest nearby flotsam (e.g. dropped cargo). The "Flotsam collection" setting must allow your escorts to pick up flotsam in order to harvest it.
+0551|Command your fleet to scan a target. Requires your escorts to have cargo or outfit scanners installed. If only some escorts are selected, only sends the command to those escorts.
+0552|Increase the main zoom factor (the size of the UI and gameplay). Wraps back to 100 if the zoom exceeds your screen's limits.
+0553|Increase the zoom factor of the gameplay view when in flight. Can also be changed by the + and - keys and the scroll wheel.
+0554|Sets the horizontal text alignment of paragraphs across the UI.
+0555|- "left": align to the left.
+0556|- "right": align to the right.
+0557|- "center": center the text.
+0558|- "justified": add extra space between words to align with both margins.
+0559|Sets the font size to be used by text in various parts of the UI. Note that this only impacts text that is displayed in areas that can expand or scroll to fit a larger font size. If you want to increase the size of all text, you should increase the main zoom factor.
+0560|Toggle whether the game is in windowed or fullscreen mode. Can also be toggled by the "Toggle fullscreen" control.
+0561|Toggle vsync between off, on, and adaptive (should your computer support it).
+0562|Determines where the screen center is positioned relative to the flagship while accelerating.
+0563|- "off": camera is fixed on flagship.
+0564|- "on": camera trails behind.
+0565|- "reversed": camera speeds ahead.
+0566|Display the CPU load, GPU load, and virtual memory usage at the top of the screen. CPU and GPU loads are presented as the time that it takes to calculate or draw each frame, respectively. The percentages represent how long it takes to calculate or draw each frame relative to the target frame rate, which is 60 frames/second for the GPU and 60 ticks/second (or 180 ticks/second with fast-forward enabled) for the CPU. >100% load means the game will run slower than the target frame rate.
+0567|Toggle whether motion blur is rendered for all moving objects.
+0568|Reduce the size of very large (images with >= 1 million pixels) or all graphics to half their dimensions. UI sprites are excluded. (Not recommended for high-resolution displays, but may be used to free up memory. Requires game restart.)
+0569|Defer the loading of certain images so that they are loaded when they are needed instead of loading them when the game is first opened. This will result in a quicker launch time and lower VRAM usage, but you may experience pop-in as sprites are being loaded. Recommended for systems with low VRAM. (Requires game restart.)
+0570|Draw the background haze when in flight.
+0571|Draw the background starfield when in flight.
+0572|Draw the background starfield with a fixed zoom level instead of changing with the view zoom level.
+0573|Add parallax to objects in the background, which includes the haze and starfield.
+0574|- "fancy": three layers of parallax.
+0575|- "fast": one layer of parallax.
+0576|- "off": no parallax.
+0577|Animate the background stars and haze in the main menu.
+0578|Create a white flash when hyperspacing between systems.
+0579|Add additional motion blur to the background when jumping between systems. The medium and heavy options control how intense the effect is.
+0580|Controls the display of your fleet ship icons when in the shipyard or outfitter.
+0581|- "fancy": applies a sobel filter to all ships. This can result in high GPU load for large fleets and/or on low performance computers.
+0582|- "fast": just uses the ship's sprite.
+0583|Controls the display of your flagship and target ship icons in the HUD.
+0584|- "fancy": applies a sobel filter to the sprites. This can result in high GPU load for some ships on very old or low performance computers.
+0585|- "fast": just uses the ship's sprite.
+0586|Controls the display of cloaked escorts.
+0587|- "fancy": causes the ship to become transparent and applies a red outline.
+0588|- "fast": simply shifts the ship to being red.
+0589|Choose the interpolation method used when sampling textures. (Requires game restart.)
+0590|- "linear": produces a smoother, fuzzier image.
+0591|- "nearest": produces a sharper, blockier image
+0592|Display status overlays over top of all ships when in flight. Status overlays display a ship's shields and hull.
+0593|- "off": overlays never appear.
+0594|- "always on": overlays always appear.
+0595|- "damaged": overlays only appear on ships that have taken damage.
+0596|- "on hit": overlays appear for a short time on ships that have just taken damage.
+0597|- "--": this setting is broken down by ship category in the sub-settings below.
+0598|Display a status overlay over top of your flagship when in flight.
+0599|Display status overlays over top of your escorts when in flight.
+0600|Display status overlays over top of hostile ships when in flight.
+0601|Display status overlays over top of friendly and neutral ships when in flight.
+0602|Display an overlay on hostile missiles. The overlay indicates the danger of the missiles, with more powerful missiles relative to your flagship's HP being indicated more intensely.
+0603|Display overlays on your flagship's turrets with blindspots. Setting this to "blindspots only" shows the overlays only when the blindspots are blocking the turrets' fire.
+0604|If an asteroid scanner is installed on your flagship, display an overlay for nearby asteroids.
+0605|Control whether ships should be highlighted while in flight.
+0606|- "flagship": a green highlight is applied to your flagship.
+0607|- "owned ships": your flagship and all the escorts you own will be highlighted.
+0608|- "all": all ships will have a highlight matching their color on the radar.
+0609|Rotate the icon for your flagship in the HUD to match your flagship's actual rotation.
+0610|Display an overlay on nearby landable planets and stations.
+0611|Control the display of a mini-map of nearby systems.
+0612|- "off": the mini-map is never shown.
+0613|- "when jumping": the mini-map only appears when initiating a hyperspace jump.
+0614|- "always on": the mini-map is always present when in flight.
+0615|Activate the ability to send commands to your escorts using the in-system radar mini-map.
+0616|Control an indicator that occurs when hostile ships enter your current system.
+0617|- "off": no indicator occurs.
+0618|- "audio": plays a siren.
+0619|- "visual": displays an alert icon by the in-system radar.
+0620|- "both": both audio and visual indicators occur.
+0621|Display extra status messages about escorts in your fleet, such as when they are under-crewed or collect flotsam.
+0622|Steer with the mouse only. Left click on empty space: fly there. Double click on a planet or ship: approach it. Right click on empty space: stop. Right click on a ship: approach it. Right click on a planet: land. Middle click: lock a target (on empty space: clear targets). Side buttons: lower or raise the flight speed. Selected escorts still receive their orders as before. The keyboard keeps working and cancels mouse flight orders.
+0623|If active, your flagship will always turn toward your mouse. For activating mouse turning on a key press, see the "Mouse turning (hold)" control.
+0624|If active, your turrets will target your mouse position. See the "Turret aim override (hold)" keybind to toggle based on a held key.
+0625|Automatically turn your ship towards your target to aim fixed weapons.
+0626|If you have multiple fixed weapons with differing projectile velocities, aiming will be done using the weapons with the highest damage per second.
+0627|If you have any active and loaded non-homing weapons that use ammo, they will be used for aiming in order to make your limited ammunition count, even if your primary weapons have a higher damage per second.
+0628|Automatically fire your primary weapons if your enemy is within the weapon's range.
+0629|The strategy that your fleet's turrets use when targeting hostiles.
+0630|- "focused": all turrets will attack the same target.
+0631|- "opportunistic": turrets will target ships that they are nearest to aiming at, allowing multiple hostiles to be engaged at once.
+0632|The strategy that the "Select nearest asteroid" control uses for selecting asteroids.
+0633|- "proximity": selects the nearest asteroid.
+0634|- "expected value": selects the asteroid with the highest expected value of all drops when destroyed.
+0635|- "quality": selects the asteroid with the highest value ore.
+0636|The strategy that the "Board selected ship" control uses for selecting ships when you have none targeted.
+0637|- "proximity": selects the nearest ship.
+0638|- "value": selects the highest value ship, with the value being estimated if you haven't scanned the outfits of the ship.
+0639|- "mixed": accounts for the value divided by the distance to the ship.
+0640|The strategy that your escorts use for determining when to fire their secondary weapons. Able to be toggled by the "Fleet: Toggle ammo usage" control.
+0641|- "never": your escorts will never use their secondary weapons.
+0642|- "frugal": your escorts will only fire their secondary weapons when their HP is low or the hostiles in the system are stronger than your fleet and friendlies.
+0643|- "always": your escorts will always use their secondary weapons when firing.
+0644|If a secondary weapon's ammo can be regenerated while in flight, such as fuel gained through having a ramscoop, then your escorts can be told to use that weapon more freely than weapons with limited ammo.
+0645|- "default": your escorts will treat secondary weapons with regenerating ammo the same way they treat all secondary weapons.
+0646|- "obey never": your escorts will use regenerating ammo if "Escorts expend ammo" is set to frugal or always, but not if it is set to never.
+0647|- "freely": your escorts will always use their secondary weapons that can regenerate ammo when firing, even if "Escorts expend ammo" is set to never.
+0648|Control which of your ships can pick up flotsam (cargo floating in space). Flotsam is picked up automatically when your ships overlap it.
+0649|- "off": your ships will never pick up flotsam.
+0650|- "flagship only": only your flagship will pick up flotsam.
+0651|- "escorts only": only your escorts will pick up flotsam.
+0652|- "on": your entire fleet will pick up flotsam.
+0653|The strategy used for repairing carried ships (e.g. fighters, drones) in your fleet while they are docked with their carrier.
+0654|- "series": repairs the highest HP ship until it is fully repaired, then moves on to the next one.
+0655|- "parallel": repairs the lowest HP ship at all times so that all ships increase in HP together.
+0656|When deployed, your fighters and drones will automatically recall themselves to the carrier if their health drops below 50%, then automatically deploy again after healing above 75% if a manual recall command has not been sent.
+0657|If your fighters cannot be repaired above this threshold while docked in their carrier, they will not leave the carrier if you send another deploy command without holding <shift>.
+0658|The health of a ship is calculated as its shields plus the amount of hull prior to the ship becoming disabled.
+0659|Fighters transfer any cargo that they have to their carried ship when they dock.
+0660|Rehires extra crew whenever you land if you lost additional (non-required) crew while in flight.
+0661|Automatically unpark a ship dragged to the first position in the ship list, and make it your flagship.
+0662|When distributing cargo and passengers among your ships on takeoff, prioritize the flagship over your escorts. (When your flagship does not have enough space, some mission cargo or passengers may still be moved to your other ships.)
+0663|For rush missions, subtract the distance to the destination from the deadline to determine how fast to blink the map marker.
+0664|Creates a dark shroud over regions of the galaxy that you haven't explored yet. The shroud is lifted as you explore systems.
+0665|If you have escorts, marks systems with escorts in them on the star map.
+0666|If you have outfits stored on a planet, marks systems with stored outfits on the star map.
+0667|Always underline the shortcut key for any buttons. Holding the alt key in any panel will also underline the button shortcut keys if this setting is off. For buttons that contain a character that is underlined twice, the hotkey is shift plus the double underlined character.
+0668|Reactivate the first-time help dialogs.
+0669|Disable fast-forward whenever you land or when a conversation, dialog, or other panel appears while in flight.
+0670|In the Trading panel, controls whether the "Sell Outfits" button will allow selling outfits even when there is no outfitter at which to buy them back.
+0671|In the Trading panel, controls whether or not to confirm sales of all outfits in cargo.
+0672|In the Trading panel, controls whether or not to confirm sales of minables, specials and other flotsam that may have been picked up.
+0673|Whether fast-forward should be in sync with the state of CapsLock on the system. The default setting keeps them in sync if the fast-forward key is CapsLock.
+0674|Apply a cinematic zoom in and out when you are landing and taking off.
+0675|The speed of scrolling in panels that can scroll.
+0676|For how long you need to hover over an item to show its tooltip.
+0677|The format that dates in the game are displayed in.
+0678|Toggle whether parentheses are shown around potential profits and losses in the ports map mode.
+0679|Control an indicator that occurs when you enter a system with a planet you must land on for a mission.
+0680|- "off": no indication given.
+0681|- "message": displays a message with the planets you must land on.
+0682|- "both": displays the message and plays a notification sound.
+0683|Include message logs in pilot files so they are not lost when closing the game or reloading the save file. This will increase save file sizes and may increase load times. The stored log history can be cleared from the message log panel.
+0684|Whether your monitor should be able to dim and turn off or change to the screen saver while the game is open.
+0685|Controls the ammo refill behavior when you enter the outfitter.
+0686|- "always": ammo will be automatically refilled if you have the credits for it.
+0687|- "when free": ammo will be automatically refilled only if it doesn't cost you anything, such as when you have spare ammo in cargo or storage.
+0688|- "ask": you will be prompted to refill any missing ammunition upon entering the outfitter.
+0689|- "never": you will always have to manually refill your ammunition.
+0690|Choose the theme of the title bar, or leave "system default" to use system settings. (Available on Windows 10 or newer; on Windows 10, the game window must be resized or restarted in order for the change to take effect.)
+0691|Control the appearance of window corners. (Available on Windows 11.)
+0692|Whether a confirmation dialog will be displayed when you attempt to demand tribute from a planet.
+0693|- "off": you will never be asked for confirmation.
+0694|- "friendly only": you will only be asked for confirmation against planets that you are friendly toward.
+0695|- "always": you will always be asked for confirmation.
+0696|Controls whether age-based depreciation is active. Even if depreciative aging is disabled, captured and plundered goods can still be given separate depreciation values.
+0697|The lowest value that an outfit or ship can depreciate to relative to its full price. All purchased items start at 100% value and then depreciate toward this value according to the other depreciation gamerules.
+0698|The value that captured outfits and ships will have. An outfit is considered captured if it is installed on a ship that is captured. Installed outfits taken from the ship before it is captured are instead considered plundered.
+0699|If this value is above the "Minimum value", then captured outfits will continue to depreciate toward the minimum value. This value is allowed to be below the minimum value, in which case the items will be locked to that value.
+0700|Note that modifying this value in an existing save file will not cause previously captured items to begin aging if this value is moved to above "Minimum value".
+0701|The value that plundered outfits will have. An outfit is considered plundered if it is installed on a ship and removed from that ship during a boarding action.
+0702|If this value is above the "Minimum value", then plundered outfits will continue to depreciate toward the minimum value. This value is allowed to be below the minimum value, in which case the outfits will be locked to that value.
+0703|Note that modifying this value in an existing save file will not cause previously plundered items to begin aging if this value is moved to above "Minimum value".
+0704|The value that outfits jettisoned from a ship or dropped by a ship when it explodes will have. If unset, outfits will use the value they had before being jettisoned.
+0705|If this value is above the "Minimum value", then jettisoned outfits will continue to depreciate toward the minimum value. This value is allowed to be below the minimum value, in which case the outfits will be locked to that value.
+0706|Note that modifying this value in an existing save file will not cause previously jettisoned items to begin aging if this value is moved to above "Minimum value".
+0707|If false, outfits taken from a ship's cargo hold or which are still in the ship's cargo hold at the moment it is captured will not be considered plundered and will use the "Minimum value" to determine their worth.
+0708|If true, such outfits will use "Plundered value" instead.
+0709|The number of days that must pass before a newly purchased outfit or ship will begin to depreciate. This allows you to have a short amount of time to test out an item and then sell it back at full value if you decide that you do not like it.
+0710|The number of days that must pass, after the grace period has ended, in order for an outfit or ship to become fully depreciated.
+0711|The percentage of an item's depreciable value that it maintains day over day. Only impacts the exponential term of the depreciation calculation. If set to 100%, an item will still linearly lose value.
+0712|The number of frames on average that the game waits before attempting to spawn a person ship. The game rolls a random number between 0 and this value minus one every frame. (There are 60 frames in a second.) If the value lands on 0, a person ship spawn attempt is made. In other words, higher values result in lower spawn rates of person ships.
+0713|When a person ship spawn attempt is made, this is the "weight" of the chance of having the spawn attempt fail. Each person ship has a "weight" associated with it which determines its chance of spawning. The chance of any single person ship spawning is its weight divided by the sum of the weights of all person ships and this value. That means that the chance of a spawn attempt failing is this number over that same sum.
+0714|Randomly spawned NPCs with the "mining" personality will spend this many frames mining in the current system before deciding to do something else. The purpose of this limit is so that NPC ships can be seen by the player to show how to mine without stripping the system bare of minable asteroids. This limit does not apply to mining ships that are spawned by a mission.
+0715|Ships with the "frugal" personality will only use weapons that consume ammo or fuel while their health (shields + hull - the hull level when they become disabled) is at or below this percentage, or if the hostiles in the system are considerably stronger than them.
+0716|Determines whether a ship's computers are "locked" when captured, disabling some of their abilities. Ships can have their locks removed by rewiring them at a shipyard.
+0717|Locked ship restrictions include but are not limited to being unable to be your flagship, fire weapons, use shield generators or hull repair, use fighter or drone bays, and use their cargo space or bunks for missions or trading.
+0718|How much rewiring a ship will cost, relative to the ship's chassis price without depreciation.
+0719|How much the hull of a ship will sell for if its computer systems are locked. This stacks multiplicatively with depreciation.
+0720|Determines whether the "universal ramscoop" is active on all ships. This ramscoop provides a very small amount of fuel to every ship regardless of whether it has an actual ramscoop installed. The strength of this ramscoop falls off much more strongly than normal ramscoops, requiring you to be as close to a star as possible to have any real gain in fuel. Having this enabled prevents needing to reload your save file if you run out of fuel and no NPCs spawn in the system that you can get fuel from.
+0721|The minimum arrival distance for all systems. Applies to both hyperdrive and jump drive travel. If the system has a defined arrival distance greater than this value, then it will be used instead. If this gamerule has a value of "(unset)", then the value defined by the system will always be used.
+0722|The minimum departure distance for all systems. A ship can only jump out of a system if it is farther from the system center than the departure distance. If a system has a defined departure distance greater than this value, then it will be used instead.
+0723|If true, then systems that do not define an arrival distance will generate one that is equal to the habitable distance of the system.
+0724|Note that the vanilla game does not define any arrival distances. A system without a defined arrival distance causes ships to appear near an inhabited planet, or near the system center if there is no inhabited planet.
+0725|If the "Habitable arrival distance" gamerule is true, systems with a habitable distance lower than this value will use this value as their arrival distance instead. If the "Minimum arrival distance" gamerule is set and is higher than this, then that will be used instead.
+0726|If the "Habitable arrival distance" gamerule is true, systems with a habitable distance higher than this value will use this value as their arrival distance instead.
+0727|A global fleet spawn rate multiplier for random fleet spawns within systems.
+0728|Controls whether gamerules can be altered after a pilot has been created. If true, the gamerules button will not appear on the main menu for this pilot. If you set this to true on an existing pilot, you will not be able to return to this menu after leaving.
+0729|Controls which carried ships (fighters and drones), when disabled, will not be hit by projectiles unless they are directly targeted. Fighters and drones are fragile ships that can be difficult and/or tedious to replace for the player, so this gamerule is a means of increasing their survivability without increasing their combat effectiveness. Disabled carried ships can still be hit by explosions, whether from weapons or exploding ships.
+0730|- "none": no carried ships are affected.
+0731|- "player": only ships owned by the player are affected.
+0732|- "all": all carried ships are affected.
+0733|Controls whether the ammo for most secondary weapons that you have installed or in your cargo will be available for purchase at any outfitter, even if that outfitter does not normally sell ammo of that type. The description of each secondary weapon will indicate whether it can be restocked anywhere when this rule is true.
+0734|Controls the chance of a raid fleet spawn attempt occurring each time you jump into a system.
+0735|Raid fleets are hostile fleets that can spawn in some systems if your fleet's cargo attractiveness is much higher than its deterrence. (That is, if you have a lot of cargo space and not a lot of firepower to defend it.) If this rule isn't 0%, your fleet's raid fleet spawn chance can be viewed from the player info panel.
+0736|Multiplies the raid fleet attraction value of all the ships in your fleet. 200% means that you would need half as much cargo space to have the same chance to spawn raid fleets, while 50% means you need twice as much.
+0737|Multiplies the raid fleet deterrence value of all the ships in your fleet. 200% means that you would need half as much firepower to have the same chance to spawn raid fleets, while 50% means you need twice as much.
+0738|Each time you jump into a system when your fleet is attractive to raid fleets and the raid fleet roll chance was successful, this is the maximum number of fleets that could possibly spawn
+0739|Determines whether the player can only have a limited number of escorts active at once. If active, your flagship, parked ships, and carried ships (fighters and drones) are excluded from your fleet capacity, and you will not be able to capture ships that would put you over your capacity or take off from a planet if your capacity has been reached.
+0740|- "none": you can have as many escorts as you want.
+0741|- "ship cap": you can only command up to a certain number of escorts.
+0742|- "crew cap": the base crew requirement of your active escorts may not exceed a certain limit.
+0743|- "admin cap": the limit is tied to an "administrative cost" that every ship has, with larger ships having a higher cost.
+0744|If the fleet size limitation is "ship cap," then this is the default maximum number of escorts that you can have active at once. This value may be increased through story events. Changing this value on an existing pilot will have no effect.
+0745|If the fleet size limitation is "crew cap," then this is the default maximum sum of the base required crew (i.e. excluding required crew added by outfits like turrets) across all your escorts that you can have at once. Automated ships will use a crew-equivalent value. This value may be increased through story events. Changing this value on an existing pilot will have no effect.
+0746|Default admin cap
+0747|If the fleet size limitation is "admin cap," then this is the default maximum administrative capacity. Ships will have individual administrative costs that count toward your capacity. This value may be increased through story events. Changing this value on an existing pilot will have no effect.
+0748|Whether permadeath mode is active, and how it should behave.
+0749|- "lock on death": When you die, this pilot will be locked. You will be unable to load any of its saves after it enters this state, but you'll still have the save files to share and for keeping memories.
+0750|- "delete on death": When you die, this pilot's save files will be deleted.
+0751|- "lock on takeoff": When you depart from a planet, this pilot will be locked. It will be unlocked again upon landing on a planet. Forces the "Restricted save loading" gamerule to be on.
+0752|- "delete on takeoff": When you depart from a planet, this pilot's save file will be deleted and will only be recreated when you land. Forces the "Single save file" and "Restricted save loading" gamerules to be on.
+0753|If true, this pilot will only be able to have a single save file at a time. You will be unable to create snapshots and the game will not create autosaves for previous days. Only your most recent landing point will be saved.
+0754|If true, this pilot will be unable to reload save files while not on the safety of a planet.
+0755|Controls whether and how the value of captured ships is shared among the crew members of your flagship.
+0756|- "off": You keep the full value of the captured ship.
+0757|- "dead crew": Death benefits must be paid to the families of crew members who died in the process of capturing a ship. A minimum payment per casualty may also be applied regardless of a successful capture.
+0758|- "surviving crew": Surviving crew members must be paid a bonus based on the value of the captured ship.
+0759|- "all crew": Both dead and surviving crew must be paid according to the rules stated above.
+0760|If capture profit sharing is active and you successfully capture a ship, this is the number of shares in the value of the captured ship that you as the captain receive.
+0761|If capture profit sharing is set to "dead crew" or "all crew", this is the number of shares in the value of the captured ship that each family of the dead crew members receives.
+0762|If capture profit sharing is set to "surviving crew" or "all crew", this is the number of shares in the value of the captured ship that each surviving crew member receives.
+0763|If death benefits are active and you lose crew during a boarding action, this is the minimum number of credits that must be paid to the families of the crew members who died. This amount must be paid even if you didn't successfully capture a ship.
+0764|Controls what percentage of the value of a captured ship is used to determine the size of a share. If unset, then a ship is valued at its sale price as it is captured.
+0765|The probability that a projectile will collide with a ship with the same government. The slower moving a projectile is relative to a ship, the less likely it is to cause friendly fire. Weapons with the "safe" attribute cannot cause friendly fire.
+0766|The probability that a projectile will collide with a friendly ship of the same government. Ships hit this way will not be provoked.
+0767|Projectiles that are fired by or intersect with fighters and drones have their chance to cause friendly fire multiplied by this value.
+0768|Makes carrier groups ignore friendly fire entirely. Carriers will be unable to hit their fighters, and their fighters will not be able to hit each other and their carrier.
+0769|This multiplier is applied to damage dealt by friendly fire. Blast damage and damage against ships being actively targeted are not affected.
+0770|When you take off from a planet, the game generates five seconds worth of fleet spawns in the system. This rule lets you control which fleets can be spawned based off of their hostility to you or other governments. For any option aside from "off", raid fleets will also be prevented from spawning when you take off.
+0771|- "off": All fleets will be capable of spawning.
+0772|- "loose": Fleets hostile to the current system won't be spawned. For example, pirate fleets won't already be spawned in when you take off from a Republic planet, but they may be if you take off from a pirate planet.
+0773|- "strict": Fleets hostile to the player won't be spawned, even if you're in a system owned by a hostile government.
+0774|If "take off protection" is on, this specifies an additional number of seconds after take off where hostile fleets will not be spawned. This protection only applies to the system you took off in and is lost upon jumping into another system if there was any remaining time.
+0775|boarding: in cargo
+0776|This item is in the ship's cargo hold.
+0777|boarding: installed
+0778|This item is installed on the ship. Removal may leave the ship inoperable.
+0779|player info: player:
+0780|Your name. Also known as what other people call you.
+0781|player info: net worth:
+0782|The total credit worth of the credits available in your account and the value of all your assets, minus any outstanding debts.
+0783|player info: fleet cargo:
+0784|The cargo usage and capacity of your entire fleet. Excludes parked ships.
+0785|player info: time played:
+0786|The total amount of time you have played on this save file. Reloading a prior save file loses any recorded time played after that checkpoint.
+0787|player info: combat rating:
+0788|Your combat experience stats. Being highly adept at combat can unlock certain doors in the galaxy, or draw unwanted attention...
+0789|player info: rank:
+0790|Your current combat rank and title. There are 22 total ranks, and each rank is increasingly more difficult to reach than the last.
+0791|player info: experience:
+0792|The total amount of combat experience that you have accrued. Combat experience is gained by disabling ships. The more valuable a ship, the more experience you gain for disabling it. Ships can be disabled either directly by you, or by one of your escorts.
+0793|player info: for next rank:
+0794|The amount of combat experience required to reach the next rank.
+0795|player info: piracy threat:
+0796|The chance upon entering each system that a piracy raid fleet will be present. Raid fleets appear when your fleet has a high volume of cargo space without a sufficient amount of firepower to defend it. The higher your "cargo" rating is than your "fleet" rating, the higher your chances of encountering a raid fleet.
+0797|player info: cargo:
+0798|A measure of your entire fleet's cargo space, as it applies to your piracy threat.
+0799|player info: fleet:
+0800|A measure of your entire fleet's firepower, as it applies to your piracy threat.
+0801|player info: salary:
+0802|Daily income from salaries that have been granted to you.
+0803|player info: tribute:
+0804|Daily income from planets that you have conquered.
+0805|player info: licenses:
+0806|The licenses that you own. Licenses grant access to purchasing certain outfits and ships.

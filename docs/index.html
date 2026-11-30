@@ -7,7 +7,9 @@
 <meta name="description" content="FERRUM: Endless Sky – ein deutsches Weltraum-Spiel mit eigener Galaxie, Fraktionen und KASKADA-Schiffen. Kostenlos, Windows, mit eigenem Launcher.">
 <meta property="og:title" content="FERRUM: Endless Sky">
 <meta property="og:description" content="Eine eigene Galaxie, sieben Fraktionen, ein Schiff. Dein Weg. Jetzt mit Launcher herunterladen.">
-<meta property="og:image" content="bilder/station.png">
+<meta property="og:image" content="https://www.mc-orca-games.de/Ferrum-11984_Endless_Sky/bilder/station.png">
+<meta property="og:url" content="https://www.mc-orca-games.de/Ferrum-11984_Endless_Sky/">
+<meta property="og:type" content="website">
 <link rel="icon" href="bilder/kardox-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -32,7 +34,7 @@ header.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
 nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
 nav a{font:600 14px var(--ui);letter-spacing:2px;text-transform:uppercase;color:var(--warm);text-decoration:none;padding:8px 12px;border-radius:4px}
 nav a:hover{background:rgba(255,138,26,.14);color:var(--gold)}
-.btn{display:inline-block;font:700 17px var(--ui);letter-spacing:3px;text-transform:uppercase;text-decoration:none;color:#1a0d00;background:linear-gradient(180deg,var(--amber),var(--orange));padding:15px 34px;border-radius:3px;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);box-shadow:0 0 28px rgba(255,138,26,.35)}
+.btn{display:inline-block;font:700 17px var(--ui);letter-spacing:3px;text-transform:uppercase;text-decoration:none;color:#1a0d00;background:linear-gradient(180deg,var(--amber),var(--orange));padding:15px 34px;border-radius:3px;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);box-shadow:0 0 28px rgba(255,138,26,.35);cursor:pointer;border:none}
 .btn:hover{filter:brightness(1.1)}
 .btn.ghost{background:transparent;color:var(--gold);box-shadow:none;border:1px solid var(--ember);clip-path:none;border-radius:3px;padding:14px 28px}
 .btn.ghost:hover{background:rgba(255,138,26,.14)}
@@ -80,12 +82,27 @@ h2{font:700 30px var(--ui);letter-spacing:5px;text-transform:uppercase;margin:0 
 footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--steel);font-size:13px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
 footer p{margin:0;max-width:620px}
+
+/* Bestätigungs-Modal */
+.modal-backdrop{position:fixed;inset:0;z-index:50;background:rgba(4,8,15,.84);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+.modal-backdrop.open{display:flex}
+.modal-box{max-width:480px;width:100%;background:linear-gradient(180deg,rgba(255,138,26,.10),transparent 45%),var(--panel);border:1px solid var(--ember);border-radius:4px;padding:28px 28px 24px;box-shadow:0 20px 60px rgba(0,0,0,.75),0 0 32px rgba(255,138,26,.18)}
+.modal-kicker{font:600 12px var(--ui);letter-spacing:4px;text-transform:uppercase;color:var(--ember);margin-bottom:4px}
+.modal-box h3{font:700 24px var(--ui);letter-spacing:3px;text-transform:uppercase;margin:0 0 10px;color:#fff}
+.modal-box p{margin:0 0 14px;color:#d9d2c4;font-size:15px}
+.modal-meta{background:var(--navy);border:1px solid var(--line);border-radius:3px;padding:12px 14px;margin:0 0 20px;font-size:13px;color:var(--steel);display:flex;flex-direction:column;gap:4px}
+.modal-meta b{color:var(--gold);font-family:var(--ui);letter-spacing:1.5px;font-size:15px}
+.modal-status{display:none;background:rgba(123,227,154,.10);border:1px solid var(--ok);color:var(--ok);border-radius:3px;padding:11px 14px;margin:0 0 18px;font-size:14px;font-weight:500}
+.modal-status.show{display:block}
+.modal-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.modal-actions .btn{padding:12px 24px;font-size:15px}
+
 @media(max-width:860px){
   .hero .wrap{grid-template-columns:1fr}.hero figure{order:-1}.hero figure img{max-height:320px}
   .cards,.steps{grid-template-columns:1fr}.fleet{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}
   nav a:not(.keep){display:none}
 }
-@media(max-width:480px){.btn{width:100%;text-align:center}.hero{padding-top:36px}.dl{padding:22px}}
+@media(max-width:480px){.btn{width:100%;text-align:center}.hero{padding-top:36px}.dl{padding:22px}.modal-actions{flex-direction:column-reverse}}
 </style>
 </head>
 <body>
@@ -162,7 +179,7 @@ footer p{margin:0;max-width:620px}
       <p>Kostenlos · keine Anmeldung · kein Python nötig</p>
       <ul class="facts"><li>Windows 10 / 11</li><li>Edge oder Chrome (bei Windows dabei)</li><li>ca. 400 MB Speicherplatz</li></ul>
     </div>
-    <a class="btn" href="#" data-dl id="dlBtn">Jetzt herunterladen</a>
+    <a class="btn" href="https://www.mc-orca-games.de/Ferrum-11984_Endless_Sky/FERRUM-Launcher.exe" data-dl id="dlBtn">Jetzt herunterladen</a>
   </div>
   <p class="small" style="margin-top:12px">Windows warnt bei neuen, unbekannten Programmen eventuell mit „Der Computer wurde durch Windows geschützt“. Klicke dann auf „Weitere Informationen“ und „Trotzdem ausführen“. Das Programm ist nicht digital signiert.</p>
 </div></section>
@@ -176,7 +193,7 @@ footer p{margin:0;max-width:620px}
 <section id="quellcode"><div class="wrap">
   <h2>Quellcode &amp; Lizenz</h2>
   <p class="sub">FERRUM: Endless Sky ist eine veränderte Version von <a href="https://endless-sky.github.io/" rel="noopener">Endless Sky</a> und steht wie das Original unter der GNU General Public License (GPL-3.0). Den vollständigen Quellcode gibt es offen auf GitHub.</p>
-  <a class="btn ghost" href="#" id="srcBtn" rel="noopener">Quellcode auf GitHub</a>
+  <a class="btn ghost" href="https://github.com/MC-ORCA-GAMES/Ferrum-11984_Endless_Sky" id="srcBtn" rel="noopener">Quellcode auf GitHub</a>
 </div></section>
 </main>
 
@@ -185,17 +202,75 @@ footer p{margin:0;max-width:620px}
   <p style="text-align:right"><a href="#top">Nach oben</a></p>
 </div></footer>
 
+<!-- Zweite Ebene: Download-Bestätigung -->
+<div class="modal-backdrop" id="dlModal" role="dialog" aria-modal="true" aria-labelledby="dlModalTitle">
+  <div class="modal-box">
+    <div class="modal-kicker">Download bestätigen</div>
+    <h3 id="dlModalTitle">FERRUM-Launcher laden?</h3>
+    <p>Du lädst jetzt den offiziellen Windows-Launcher von <b>mc-orca-games.de</b> herunter.</p>
+    <div class="modal-meta">
+      <div><b>FERRUM-Launcher.exe</b></div>
+      <div>System: Windows 10 / 11 · ca. 10 MB (Spiel ca. 400 MB)</div>
+      <div>Hinweis: Nicht digital signiert (SmartScreen-Meldung möglich)</div>
+    </div>
+    <div class="modal-status" id="dlStatus">✓ Download gestartet – schau in deinen Download-Ordner!</div>
+    <div class="modal-actions">
+      <button type="button" class="btn ghost" id="dlCancel">Abbrechen</button>
+      <a class="btn" href="https://www.mc-orca-games.de/Ferrum-11984_Endless_Sky/FERRUM-Launcher.exe" id="dlConfirm" download>Download starten</a>
+    </div>
+  </div>
+</div>
+
 <script>
 // === HIER ANPASSEN ===
 const CONFIG = {
-  // Direkter Link zur Launcher-EXE. Bei GitHub: im Repo unter "Releases" die EXE hochladen,
-  // dann ist dieser Link ".../releases/latest/download/FERRUM-Launcher.exe" (gleich bleibender Name!).
-  launcherUrl: "https://github.com/MC-ORCA-GAMES/Ferrum-11984_Endless_Sky/releases/latest/download/FERRUM-Launcher.exe",
+  launcherUrl: "https://www.mc-orca-games.de/Ferrum-11984_Endless_Sky/FERRUM-Launcher.exe",
   repoUrl:     "https://github.com/MC-ORCA-GAMES/Ferrum-11984_Endless_Sky"
 };
-document.getElementById('dlBtn').href = CONFIG.launcherUrl;
-document.querySelectorAll('a[data-dl]').forEach(a => { if (a.id === 'dlBtn') a.setAttribute('download',''); });
+
+const dlBtn = document.getElementById('dlBtn');
+const dlConfirm = document.getElementById('dlConfirm');
+const dlCancel = document.getElementById('dlCancel');
+const dlModal = document.getElementById('dlModal');
+const dlStatus = document.getElementById('dlStatus');
+let closeTimer = null;
+
+dlBtn.href = CONFIG.launcherUrl;
+dlConfirm.href = CONFIG.launcherUrl;
 document.getElementById('srcBtn').href = CONFIG.repoUrl;
+
+function closeModal() {
+  clearTimeout(closeTimer);
+  dlModal.classList.remove('open');
+  dlStatus.classList.remove('show');
+  dlConfirm.style.pointerEvents = '';
+  dlConfirm.style.opacity = '';
+}
+
+// Klick auf "Jetzt herunterladen" öffnet erst das Bestätigungsfenster
+dlBtn.addEventListener('click', (e) => {
+  e.preventDefault();
+  closeModal();
+  dlModal.classList.add('open');
+});
+
+dlCancel.addEventListener('click', closeModal);
+
+// Nach Bestätigung kurze grüne Rückmeldung zeigen und nach 2,5 Sek. schließen
+dlConfirm.addEventListener('click', () => {
+  dlStatus.classList.add('show');
+  dlConfirm.style.pointerEvents = 'none';
+  dlConfirm.style.opacity = '0.6';
+  closeTimer = setTimeout(closeModal, 2500);
+});
+
+dlModal.addEventListener('click', (e) => {
+  if (e.target === dlModal) closeModal();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
 </script>
 </body>
 </html>

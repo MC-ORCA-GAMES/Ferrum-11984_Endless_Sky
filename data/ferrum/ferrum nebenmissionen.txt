@@ -1,0 +1,158 @@
+# FERRUM: Endless Sky - NEBENMISSIONEN zur Story "Das Schweigen der Tore" (optional, strecken die Spielzeit).
+# Jede Nebenmission ist eine einzelne Fahrt, angeboten am Ort der Figur, nachdem ein bestimmter Story-Schritt erledigt ist. Sie setzen KEINE Bedingungen und aendern die Story nicht.
+#   [N1 Dichtungen] Kessa Brandt (TRIVAR III-1) -> TAROHI I-1       nach Akt1 [4 Das Schweigen]
+#   [N2 Gildenstempel] Taddeo Kross (MUME-6 I) -> BIJUNA I-1         nach Akt1 [8 Die Messkapsel]
+#   [N3 Proviant] Isa Korvin (SEBO-6 I-1) <- Lieferung aus XAVANE-3 I nach Akt2 [1 Graues Wrack]
+#   [N4 Lötspitzen] Joran Teck (MUHIFI I) -> TAMINO I-1               nach Akt3 [1 Die Karte]
+#   [N5 Abschrift] Rio Tamsen (FONADU I-1) -> MUME-6 I                nach Akt3 [4 Der Punkt]
+#   [N6 Torspulen zurueck] Janek Rue (TAROHI I-1) -> TRIVAR III-1     nach Akt4 [2 Der Befehl]
+# Figuren/Orte siehe Story-Dateien. Fraktionsname KARDOX.
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+
+mission "FERRUM Neben [N1 Dichtungen]"
+	name "Dichtungen nach <planet>"
+	description "Kessa Brandt braucht Ersatzdichtungen für die Werft. Bringe zwei Tonnen Dichtungen von <origin> nach <destination>, einen Sprung weit, zu Janek Rue. Bezahlung: <payment>."
+	blocked `Kessa schüttelt den Kopf. "Zwei Tonnen. Komm wieder, wenn dein Laderaum nicht voll ist."`
+	cargo "Dichtungen" 2
+	source "TRIVAR III-1"
+	destination "TAROHI I-1"
+	to offer
+		has "FERRUM Akt1 [4 Das Schweigen]: done"
+	on offer
+		conversation
+			`Kessa lehnt am Tor der Werft und kaut auf einem Stück Draht. "Die Tore hier sind gut", sagt sie. "Aber die Schiffe, die durchs Tor kommen, nicht. Janek Rue in TAROHI hat Dichtungen für die Schleusen. Wenn du eh dort vorbeikommst..."`
+			choice
+				`	"Ich bringe sie mit."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Kessa Brandt braucht Dichtungen für die Werft. Du bringst zwei Tonnen von TRIVAR III-1 nach TAROHI I-1 zu Janek Rue."
+	on complete
+		payment 14000
+		conversation
+			`Janek Rue nimmt die Dichtungen entgegen, wiegt eine in der Hand und gibt dir <payment>. "Kessa schickt immer das Falsche", sagt er. "Aber es ist das Falsche, das ich brauche."`
+
+
+mission "FERRUM Neben [N2 Gildenstempel]"
+	name "Gildenstempel nach <planet>"
+	description "Taddeo Kross schickt einen Gildenstempel von <origin> zu Pell Anders nach <destination>. Bezahlung: <payment>."
+	cargo "Gildenstempel" 1
+	source "MUME-6 I"
+	destination "BIJUNA I-1"
+	to offer
+		has "FERRUM Akt1 [8 Die Messkapsel]: done"
+	on offer
+		conversation
+			`Taddeo Kross klopft auf einen Kasten in der Ecke, in dem ein einzelner Stempel liegt, so groß wie eine Faust. "Der Beamte in BIJUNA hat meine letzten drei Anträge abgelehnt, weil mein Stempel nicht lesbar war. Bring ihm den hier. Der ist lesbar."`
+			choice
+				`	"Ich bringe ihn hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Taddeo Kross schickt einen frischen Gildenstempel an Pell Anders. Du bringst ihn von MUME-6 I nach BIJUNA I-1."
+	on complete
+		payment 18000
+		conversation
+			`Pell Anders prüft den Stempel mit der Lupe, hält ihn gegen das Licht und seufzt. "Er ist lesbar. Ich hätte gedacht, Kross schickt mir einen Abdruck von seinem Schuh." Er überweist dir <payment>. "Sagen Sie ihm, ich lehne seine Anträge trotzdem weiter ab. Aus Prinzip."`
+
+
+mission "FERRUM Neben [N3 Proviant]"
+	name "Proviant nach <planet>"
+	description "Isa Korvin vermisst eine Proviantlieferung, die in <origin> liegen geblieben ist. Bringe zwei Tonnen Proviant von <origin> nach <destination>. Bezahlung: <payment>."
+	blocked `Der Händler sieht dich entschuldigend an. "Zwei Tonnen Proviant, und dein Laderaum ist voll. Ich warte."`
+	cargo "Proviant" 2
+	source "XAVANE-3 I"
+	destination "SEBO-6 I-1"
+	to offer
+		has "FERRUM Akt2 [1 Graues Wrack]: done"
+	on offer
+		conversation
+			`Der Händler am Landeplatz hat zwei Kisten neben seinem Stand stehen, sorgfältig mit Isa Korvins Namen beschriftet. "Die hätten schon vor einer Woche in SEBO-6 sein sollen. Der Frachter hat nach dem Wrack kehrtgemacht. Aus Angst, sagt er."`
+			`	"Kannst du sie hinbringen? Ich zahle dir nichts, aber Korvin schon."`
+			choice
+				`	"Ich bringe sie hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Eine Proviantlieferung für Isa Korvin liegt in XAVANE-3 I fest, weil ein Frachter nach dem Fund des grauen Wracks umgekehrt ist. Du bringst zwei Tonnen nach SEBO-6 I-1."
+	on complete
+		payment 16000
+		conversation
+			`Isa Korvin steht an der Rampe, als sie die Kisten sieht, und schüttelt langsam den Kopf. "Er hat aufgegeben", sagt sie. "Ein Frachter, der vor einem Wrack kehrtmacht." Sie überweist dir <payment>. "Du nicht. Das merke ich mir."`
+
+
+mission "FERRUM Neben [N4 Lötspitzen]"
+	name "Lötspitzen nach <planet>"
+	description "Joran Teck braucht keine, aber Dr. Veyra will, dass er welche hat. Bringe eine Kiste Lötspitzen von <origin> nach <destination>, einen Sprung weit. Bezahlung: <payment>."
+	cargo "Lötspitzen" 1
+	source "MUHIFI I"
+	destination "TAMINO I-1"
+	to offer
+		has "FERRUM Akt3 [1 Die Karte]: done"
+	on offer
+		conversation
+			`Joran Teck drückt dir eine kleine Kiste in die Hand. "Meine Lötspitzen sind aus. Sanna hat welche, aber sie rückt sie nur raus, wenn ich frage. Ich frage nicht. Frag du."`
+			choice
+				`	"Ich frage."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Joran Teck braucht neue Lötspitzen, will aber Veyra nicht selbst fragen. Du bringst eine Kiste von MUHIFI I nach TAMINO I-1."
+	on complete
+		payment 9000
+		conversation
+			`Dr. Veyra liest den Zettel in der Kiste, sieht dich an und holt ohne Kommentar ein Päckchen aus der Schublade. "Er kann das auch selbst", sagt sie. "Aber manchmal ist es leichter, wenn jemand anderes fragt." Sie überweist dir <payment>.`
+
+
+mission "FERRUM Neben [N5 Abschrift]"
+	name "Abschrift nach <planet>"
+	description "Rio Tamsen hat eine Abschrift ihrer Wrackliste für Taddeo Kross angefertigt. Bringe den Datenkern von <origin> nach <destination>, einen Sprung weit. Bezahlung: <payment>."
+	cargo "Datenkern (Abschrift)" 1
+	source "FONADU I-1"
+	destination "MUME-6 I"
+	to offer
+		has "FERRUM Akt3 [4 Der Punkt]: done"
+	on offer
+		conversation
+			`Rio Tamsen reicht dir einen Datenkern, diesmal in eine Socke gewickelt. "Kross soll wissen, was die Gilde über die Wracks weiß. Ohne Umschlag, ohne Stempel. Er kann es nicht lesen, aber er weiß, wen er fragen muss."`
+			choice
+				`	"Ich bringe es hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Rio Tamsen schickt Taddeo Kross eine Abschrift der Wrackliste der Gilde. Du bringst den Datenkern von FONADU I-1 nach MUME-6 I."
+	on complete
+		payment 20000
+		conversation
+			`Taddeo Kross nimmt den Datenkern aus der Socke und sieht erst ihn an, dann dich. "Sie ist eine gute Frau", sagt er. "Die Gilde hat es nicht verdient, dass sie so viel Zeit in Archive steckt." Er überweist dir <payment>.`
+
+
+mission "FERRUM Neben [N6 Torspulen zurück]"
+	name "Torspulen nach <planet>"
+	description "Janek Rue hat drei Tonnen Torspulen übrig, die Mira Halden gebrauchen kann. Bringe sie von <origin> nach <destination>, einen Sprung weit. Bezahlung: <payment>."
+	blocked `Rue sieht dich über seine Brille hinweg an. "Drei Tonnen. Ohne Platz geht das nicht."`
+	cargo "Torspulen" 3
+	source "TAROHI I-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt4 [2 Der Befehl]: done"
+	on offer
+		conversation
+			`Rue hat die Torspulen in einer Ecke gestapelt, wo die Ersatzteile sonst verstauben. "Wenn die Tore so oft ausfallen, wie jemand behauptet, braucht Mira diese hier. Und wenn sie nicht ausfallen, braucht sie sie auch."`
+			choice
+				`	"Ich bringe sie zu Mira."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Janek Rue gibt dir drei Tonnen Torspulen für Mira Halden mit. Du bringst sie von TAROHI I-1 nach TRIVAR III-1."
+	on complete
+		payment 22000
+		conversation
+			`Mira nimmt die Spulen an und streicht über eine, als wäre sie ein Tier. "Danke", sagt sie. Sie überweist dir <payment>. "Er hätte sie auch selbst schicken können, aber Janek ist stolz. Er schickt jemanden, damit ich nicht danken muss."`

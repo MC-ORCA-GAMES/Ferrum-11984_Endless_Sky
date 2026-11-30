@@ -1,0 +1,156 @@
+# FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 3 Research Collective/TAMINO, Teil 1 (Missionen 1-4 von Akt 3).
+# Faehrt fort nach "ferrum akt2 teil2.txt" ([6 Ruf aus TAMINO]: Dr. Sanna Veyra zeigt die Karte mit mehr als hundert roten Punkten).
+# Kette (linear): [1 Die Karte] TAMINO I-1 -> MUHIFI I | [2 Das Echo] MUHIFI I -> XAVANE-3 I | [3 Die Wrackliste] XAVANE-3 I -> FONADU I-1 | [4 Der Punkt] FONADU I-1 -> TAMINO I-1.
+# Setzt: "ferrum akt3 antwort" ODER "ferrum akt3 still" (Mission 2, Spieler klopft zurueck oder schweigt); "ferrum akt3 teil1 fertig" (Ende Mission 4).
+# Liest: aus Akt 2 "ferrum akt2 gilde/miner/authority" (Veyras Haltung in [1]), aus Akt 3 "ferrum akt3 antwort/still" (Tamsen in [3], Veyra in [4]).
+# Neue Figuren: Joran Teck (MUHIFI I, Techniker Research Collective), Rio Tamsen (FONADU I-1, Archivarin Salvage Guild). Fraktionsname KARDOX (30.11. von KASKADA umgestellt, siehe ferrum_umbenennen.py).
+# Lore: Das Klopfen (drei kurze, Pause, drei kurze) kommt aus den Toren selbst, die Wracks geben es nur wieder. Die Fundorte liegen auf Linien, die sich in einem Punkt im Kern der Tore schneiden.
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+
+mission "FERRUM Akt3 [1 Die Karte]"
+	name "Messgerät nach <planet>"
+	description "Bringe das Interferometer von <origin> zum Außenposten des Research Collective auf <destination>, einen Sprung weit. Dr. Veyra will das Klopfen an einem zweiten Ort messen. Bezahlung: <payment>."
+	blocked `Veyra schüttelt den Kopf. "Das Gerät ist empfindlich und wiegt zwei Tonnen. Ohne freien Platz fahren Sie es nicht."`
+	cargo "Interferometer" 2
+	source "TAMINO I-1"
+	destination "MUHIFI I"
+	to offer
+		has "FERRUM Akt2 [6 Ruf aus TAMINO]: done"
+	on offer
+		conversation
+			`Veyra lässt dich vor der Karte stehen, bis du aufhörst zu zählen. Jeder rote Punkt ist ein graues Wrack, und sie liegen nicht verstreut. Wer genau hinsieht, erkennt Linien, dünne Geraden, die von den Toren ausgehen.`
+			`	"Das hier habe ich nicht erfunden", sagt sie. "Ich habe die Fundorte nur nach Torstrecken sortiert. Die Linien laufen alle in dieselbe Richtung. In einen Punkt, den es auf keiner Karte gibt."`
+			branch gilde
+				has "ferrum akt2 gilde"
+			branch miner
+				has "ferrum akt2 miner"
+			`	Sie zieht eine Augenbraue hoch. "Die Authority hat Ihre Akte bekommen, und seitdem sind drei meiner Anträge auf Zugang zu den Wracks abgelehnt worden. Mit Stempel. Sie wissen, dass ich das nicht mag."`
+				goto weiter
+			label gilde
+			`	"Kross hat mir Ihre Notizen gezeigt", sagt sie. "Nicht, weil er mich mag. Weil er Messwerte braucht, die er nicht selbst lesen kann. Das ist ein guter Anfang."`
+				goto weiter
+			label miner
+			`	"Sie haben ein Wrack versenkt", sagt sie ohne Vorwurf. "Ich habe die Daten dazu, denn das Klopfen hat in dieser Nacht einen Sprung gemacht. Ihre Freundin Korvin weiß nicht, wie wertvoll das war."`
+			label weiter
+			`	"Ich brauche ein zweites Messgerät an einem zweiten Ort. Zwei Messpunkte ergeben eine Richtung. Das Interferometer muss nach MUHIFI I zu Joran Teck. Er weiß, was zu tun ist."`
+			choice
+				`	"Ich bringe es hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Dr. Veyra hat die Fundorte der grauen Wracks nach Torstrecken sortiert: Sie laufen auf einen Punkt zu, den es auf keiner Karte gibt. Du bringst ein Interferometer von TAMINO I-1 zu Joran Teck nach MUHIFI I, damit das Klopfen an einem zweiten Ort gemessen werden kann."
+	on complete
+		payment 20000
+		conversation
+			`MUHIFI I ist kaum mehr als ein Funkturm mit Wohnmodul. Joran Teck, ein Mann mit rasiertem Schädel und Lötkolben im Gürtel, nimmt das Interferometer entgegen, als wäre es ein Neugeborenes.`
+			`	"Zwei Tonnen Präzision", sagt er. "Und Sanna hat Ihnen nicht gesagt, dass ich es nur kalibrieren kann, wenn es still ist. Hier wird es still, wenn man den Funk abschaltet. Dann hört man es."`
+			`	Er überweist dir <payment>. Aus einem Lautsprecher kommt ein leises Rauschen, darin, kaum hörbar, ein Rhythmus. Drei kurze, Pause, drei kurze. "Wenn Sie es hören wollen: jetzt. Aber es macht einen nicht ruhiger."`
+
+
+mission "FERRUM Akt3 [2 Das Echo]"
+	name "Messboje nach <planet>"
+	description "Bringe eine Messboje von <origin> nach <destination>, einen Sprung weit, und stelle sie dort auf, wo das erste graue Wrack lag. Joran Teck will wissen, ob die Tore das Klopfen von sich aus wiederholen. Bezahlung: <payment>."
+	blocked `Teck schüttelt den Kopf. "Die Boje braucht eine Tonne Platz, und ich fahre sie nicht selbst."`
+	cargo "Messboje" 1
+	source "MUHIFI I"
+	destination "XAVANE-3 I"
+	to offer
+		has "FERRUM Akt3 [1 Die Karte]: done"
+	on offer
+		conversation
+			`Teck hat eine Boje aus Trümmern gebaut, die so hässlich ist wie die Idee dahinter. Sie hat zwei Antennen, ein Mikrofon und einen Sender, der laut Beschriftung "nur im Notfall" benutzt werden soll.`
+			`	"Das Klopfen kommt nicht aus den Wracks", sagt er. "Ich glaube, es kommt aus dem Tor. Wenn das stimmt, hört man es dort besser, wo die Strecke endet. XAVANE-3, wo das erste Wrack lag. Stell die Boje auf und hör zu."`
+			choice
+				`	"Ich bringe sie hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Joran Teck vermutet, dass das Klopfen nicht aus den grauen Wracks kommt, sondern aus den Toren selbst. Du bringst eine Messboje von MUHIFI I nach XAVANE-3 I, an die Stelle, wo das erste Wrack lag."
+		log "Minor People" "Joran Teck" `Techniker des Research Collective auf MUHIFI I. Rasierter Schädel, Lötkolben im Gürtel, baut aus Trümmern Messgeräte und sagt, was er denkt.`
+	on complete
+		payment 25000
+		conversation
+			`Du schaltest die Boje ein. Sie knackt, rauscht, dann hörst du es: drei kurze, Pause, drei kurze. Diesmal nicht wie ein Echo, sondern wie jemand, der geduldig an einer Tür steht.`
+			`	Auf der Anzeige läuft eine Zahl hoch, die Teck dir vorher aufgeschrieben hat: Pausenlänge. Zwischen den Klopfzeichen ist sie nicht gleich. Sie wird kürzer. Als würde jemand ungeduldig.`
+			choice
+				`	Zurückklopfen: drei kurze, Pause, drei kurze, über den Sender der Boje.`
+					goto antwort
+				`	Nichts tun und nur zuhören.`
+					goto still
+			label antwort
+			action
+				set "ferrum akt3 antwort"
+			`	Du drückst die Taste dreimal kurz, wartest, drückst sie noch dreimal. Die Boje hängt still im Raum, wie ein Atemzug, den du anhältst.`
+			`	Dann klopft es zurück. Sofort. Zu schnell, um ein Echo zu sein. Die Pause ist kürzer als zuvor, und diesmal ist es ein viertes Klopfen, das hinzukommt. Du schaltest den Sender aus. Deine Hände sind kalt.`
+				goto ende
+			label still
+			action
+				set "ferrum akt3 still"
+			`	Du hörst zu, eine halbe Stunde lang. Das Klopfen wird nicht lauter, aber es wird gleichmäßiger. Wie eine Maschine, die ihren Takt gefunden hat. Als du die Boje abschaltest, ist es einen Moment still, als hätte etwas gemerkt, dass du gehst.`
+			label ende
+			`	Die Daten gehen als Datei an Teck, der dir <payment> überweisen lässt. In der Nachricht steht nur: "Fahr nach FONADU I-1. Die Gilde hat Wracklisten, die wir brauchen. Rio Tamsen führt sie."`
+
+
+mission "FERRUM Akt3 [3 Die Wrackliste]"
+	name "Messdaten nach <planet>"
+	description "Bringe Joran Tecks Messdaten vom Echo von <origin> zu Rio Tamsen, der Archivarin der Salvage Guild, nach <destination>, zwei Sprünge weit. Sie soll sie mit den Wracklisten der Gilde abgleichen. Bezahlung: <payment>."
+	cargo "Datenkern (Messdaten)" 1
+	source "XAVANE-3 I"
+	destination "FONADU I-1"
+	to offer
+		has "FERRUM Akt3 [2 Das Echo]: done"
+	on offer
+		conversation
+			`Der Datenkern ist so groß wie ein Brot und fast so schwer. Teck hat ihn mit Bandagen umwickelt, damit nichts in ihm zittert.`
+			choice
+				`	"Ich bringe ihn hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Du bringst Joran Tecks Messdaten vom Echo bei XAVANE-3 zur Archivarin Rio Tamsen auf FONADU I-1, damit die Salvage Guild sie mit ihren Wracklisten abgleicht."
+	on complete
+		payment 25000
+		conversation
+			`FONADU I-1 hat keine Schalter, nur eine lange Wand aus Regalen und eine Frau, die mit einem Rollwagen davor steht. Rio Tamsen, Mitte fünfzig, graue Zöpfe, Brille an einer Schnur. Sie nimmt den Datenkern entgegen und stöpselt ihn sofort an.`
+			branch antwort
+				has "ferrum akt3 antwort"
+			`	"Sie haben nur zugehört", sagt sie nach einer Weile. "Das war klug. Wer nur zuhört, bekommt meistens mehr Daten und weniger Ärger."`
+				goto weiter
+			label antwort
+			`	"Sie haben zurückgeklopft", sagt sie. Ihre Stimme ist ruhig, aber ihre Finger zittern auf der Tastatur. "Das war mutig. Und womöglich dumm. Ich sage Ihnen später, welches von beidem."`
+			label weiter
+			`	"Ich vergleiche das mit unseren Listen. Geben Sie mir einen Tag. Sie bekommen <payment> für die Fahrt und, wenn es klappt, eine Antwort, die Ihnen nicht gefallen wird."`
+			`	Am nächsten Morgen reicht sie dir einen versiegelten Umschlag. "Für Veyra. Nicht öffnen, nicht lesen. Und seien Sie vorsichtig mit dem, was Sie in Ihrem Frachtraum haben. Es ist leichter, als es sich anfühlt."`
+
+
+mission "FERRUM Akt3 [4 Der Punkt]"
+	name "Umschlag nach <planet>"
+	description "Bringe Rio Tamsens versiegelten Umschlag von <origin> zu Dr. Sanna Veyra nach <destination>, zwei Sprünge weit. Bezahlung: <payment>."
+	cargo "Umschlag (Wrackliste)" 1
+	source "FONADU I-1"
+	destination "TAMINO I-1"
+	to offer
+		has "FERRUM Akt3 [3 Die Wrackliste]: done"
+	on offer
+		conversation
+			`Tamsen hat den Umschlag dreimal mit Klebeband umwickelt und einen Zettel daraufgeklebt: "Nur an V. persönlich." Sie schiebt ihn über den Tresen.`
+			choice
+				`	"Ich bringe ihn hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Rio Tamsen hat die Messdaten mit den Wracklisten der Gilde abgeglichen. Du bringst ihren versiegelten Umschlag von FONADU I-1 zu Dr. Veyra nach TAMINO I-1."
+		log "Minor People" "Rio Tamsen" `Archivarin der Salvage Guild auf FONADU I-1. Graue Zöpfe, Brille an der Schnur, kennt jede Wrackliste der Gilde und sagt selten mehr, als sie muss.`
+	on complete
+		payment 40000
+		set "ferrum akt3 teil1 fertig"
+		conversation
+			`Veyra öffnet den Umschlag mit einem Skalpell und liest ihn im Stehen. Sie liest ihn einmal, dann ein zweites Mal. Dann legt sie ihn auf den Tisch und stützt sich mit beiden Händen daneben ab.`
+			`	"Die Gilde hat die Wracks nach Hersteller sortiert", sagt sie. "Es gibt keinen. Aber sie haben den Fundzeitpunkt notiert. Und wenn man den mit Tecks Daten vergleicht, ist das Klopfen in den Wracks immer genau dann lauter geworden, wenn jemand ein Tor benutzt hat."`
+			`	Sie überweist dir <payment>. "Es reagiert auf uns, wenn wir die Tore benutzen. Nicht auf die Wracks. Auf uns." Sie dreht sich zur Karte. Mit einem Marker zieht sie die Linien nach, bis sie sich in einem Punkt treffen. Der Punkt liegt mitten in der Karte, in einem Bereich, den keine Fahrstrecke berührt.`
+			`	"Das ist der Kern der Tore", sagt sie. "Dort geht die Strecke nicht hin, sie kommt von dort. Und etwas dort weiß, dass wir hinsehen."`

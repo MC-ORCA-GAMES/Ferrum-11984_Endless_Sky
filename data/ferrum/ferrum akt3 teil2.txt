@@ -1,0 +1,115 @@
+# FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 3 Research Collective/TAMINO, Teil 2 (Missionen 5-7 von Akt 3).
+# Faehrt fort nach "ferrum akt3 teil1.txt" ([4 Der Punkt]: Veyra zieht die Linien zusammen, der Punkt liegt im "Kern der Tore").
+# Kette (linear): [5 Der Behaelter] TAMINO I-1 -> SEBO-6 I-1 | [6 Der Kristall] SEBO-6 I-1 -> TAMINO I-1 | [7 Der Kompass] TAMINO I-1 -> TRIVAR III-1 (Ende Akt 3, setzt "ferrum akt3 fertig").
+# Wendung: Der Kristall aus dem Wrack bei SEBO-6 zeigt auf die ausgefallene Torstrecke TRIVAR <-> KARDOX-SYSTEM (Akt 1). Der "Kern der Tore" liegt auf der Strecke, die seit Akt 1 gesperrt ist.
+# Liest: "ferrum akt2 gilde/miner/authority" (Korvins Erklaerung, wieso sie den Kristall noch hat), "ferrum akt3 antwort/still" (Kristall leuchtet oder nicht), "ferrum akt3 teil1 fertig".
+# Neue Figuren: keine. Wiederkehrend: Isa Korvin (SEBO-6 I-1), Dr. Sanna Veyra (TAMINO I-1), Mira Halden (TRIVAR III-1).
+# Haken fuer Akt 4 (Verrat): Osk Dremmel (KARDOX AUTHORITY) hat die Strecke sperren lassen und weiss, wieso. "ferrum akt3 fertig" ist die Bedingung fuer Akt 4.
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+
+mission "FERRUM Akt3 [5 Der Behälter]"
+	name "Abschirmbehälter nach <planet>"
+	description "Bringe einen Abschirmbehälter des Research Collective von <origin> zu Isa Korvin nach <destination>. Dr. Veyra will den Kristall aus dem grauen Wrack holen lassen. Bezahlung: <payment>."
+	blocked `Veyra deutet auf den Behälter. "Er ist handlich, aber schwer. Eine Tonne Platz brauchen Sie dafür."`
+	cargo "Abschirmbehälter" 1
+	source "TAMINO I-1"
+	destination "SEBO-6 I-1"
+	to offer
+		has "ferrum akt3 teil1 fertig"
+	on offer
+		conversation
+			`Veyra hat den Behälter auf einen Tisch gestellt: ein Zylinder aus grauem Metall, fast ohne Beschläge. Sie klopft mit dem Knöchel dagegen. Er klingt wie eine Glocke aus Stein.`
+			`	"In dem zweiten Wrack bei SEBO-6 lag ein Kristall", sagt sie. "Sie haben ihn gesehen und nicht angefasst. Das war richtig. Aber ich brauche ihn. Er ist der einzige Gegenstand, der aus dem Takt der Tore kommt und sich transportieren lässt."`
+			`	"Der Behälter schirmt ihn ab. Wenn Isa Korvin ihn herausholt, bringen Sie ihn zu mir. Fahren Sie vorsichtig."`
+			choice
+				`	"Ich bringe ihn hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Dr. Veyra will den erloschenen Kristall aus dem zweiten grauen Wrack bei SEBO-6 holen lassen. Du bringst einen Abschirmbehälter von TAMINO I-1 zu Isa Korvin nach SEBO-6 I-1."
+	on complete
+		payment 20000
+		conversation
+			`Isa Korvin sieht den Behälter an, dann dich. Sie sagt eine Weile nichts.`
+			branch gilde
+				has "ferrum akt2 gilde"
+			branch miner
+				has "ferrum akt2 miner"
+			`	"Die Authority hat das Wrack bei SEBO-6 abgeholt, mit Trupp und Siegel", sagt sie. "Sie haben es zerlegt, ohne den Kristall zu finden. Weil ich ihn vorher aus der Nische genommen habe. Er liegt in meinem Spind, zwischen den Socken."`
+				goto weiter
+			label gilde
+			`	"Kross hat das Wrack nicht angefasst, nachdem die Akte bei ihm war", sagt sie. "Gilde-Anstand, vermutlich. Ich habe den Kristall trotzdem lieber selbst eingelagert. In meinem Spind, zwischen den Socken."`
+				goto weiter
+			label miner
+			`	"Wir haben das Wrack versenkt", sagt sie. "Den Kristall habe ich vorher rausgeholt. Ich bringe es nicht über mich, so etwas zu versenken. Er liegt in meinem Spind, zwischen den Socken."`
+			label weiter
+			`	Sie überweist dir <payment>. "Warte hier. Ich hole ihn. Aber leg ihn nicht neben deinen Funk."`
+
+
+mission "FERRUM Akt3 [6 Der Kristall]"
+	name "Kristall nach <planet>"
+	description "Bringe den Kristall im Abschirmbehälter von <origin> zu Dr. Sanna Veyra nach <destination>. Bezahlung: <payment>."
+	blocked `Korvin schüttelt den Kopf. "Er ist schwer und gehört nicht in einen vollen Laderaum. Komm wieder, wenn Platz ist."`
+	cargo "Kristall (abgeschirmt)" 1
+	source "SEBO-6 I-1"
+	destination "TAMINO I-1"
+	to offer
+		has "FERRUM Akt3 [5 Der Behälter]: done"
+	on offer
+		conversation
+			`Korvin kommt mit dem Behälter zurück. Sie hat ihn mit Klebeband gesichert und einen Zettel daraufgeschrieben: "Nicht schütteln. Nicht fragen." Sie drückt ihn dir in die Arme.`
+			`	"Als ich ihn herausgeholt habe, wurde mir übel", sagt sie. "Nicht schlimm, nur wie bei Seegang. Fahr direkt zu Veyra. Mach keine Umwege."`
+			choice
+				`	"Ich fahre direkt hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Isa Korvin hat den erloschenen Kristall aus dem grauen Wrack gerettet. Du bringst ihn im Abschirmbehälter von SEBO-6 I-1 zu Dr. Veyra nach TAMINO I-1."
+	on complete
+		payment 30000
+		conversation
+			`Veyra nimmt den Behälter entgegen und trägt ihn wie ein schlafendes Kind in ihr Labor. Joran Teck wartet schon, den Lötkolben im Gürtel. Im Labor ist es still, bis auf ein leises Brummen aus den Wänden.`
+			`	Sie öffnet den Deckel. Der Kristall liegt in einer Schale, handtellergroß, halb durchsichtig, farblos.`
+			branch antwort
+				has "ferrum akt3 antwort"
+			`	Er bleibt dunkel. Veyra wartet lange. "Seltsam. Er sollte reagieren, wenn Teck die Taktsignale abspielt." Sie sieht dich an. "Er mag Sie nicht, glaube ich. Oder er wartet auf etwas anderes."`
+				goto weiter
+			label antwort
+			`	Kaum steht die Schale auf dem Tisch, flackert der Kristall. Ein weißes Licht, kaum heller als eine Kerze, im Takt: drei kurze, Pause, drei kurze. Veyra wird blass. "Ihr Echo bei XAVANE", sagt sie leise. "Er hat es gespeichert."`
+			label weiter
+			`	Sie überweist dir <payment>. Teck dreht den Kristall langsam in seiner Schale, und das Licht wandert mit, als wäre es an einer Nadel befestigt. "Er zeigt", sagt er. "Nicht auf uns. Auf etwas anderes. Sanna, schau dir die Richtung an."`
+			`	Veyra legt ein Lineal auf die Karte, folgt der Richtung des Lichts und hält an einer Stelle inne, die sie schon kennt, in den Gängen zwischen TRIVAR und KARDOX-SYSTEM.`
+
+
+mission "FERRUM Akt3 [7 Der Kompass]"
+	name "Kristall nach <planet>"
+	description "Bringe den Kristall im Abschirmbehälter von <origin> zu Mira Halden, der Torwartungs-Ingenieurin, nach <destination>. Sie soll an der gesperrten Torstrecke zwischen TRIVAR und KARDOX-SYSTEM prüfen, ob der Kristall dorthin zeigt. Bezahlung: <payment>."
+	blocked `Veyra schüttelt den Kopf. "Der Behälter braucht eine Tonne freien Platz. Und ich lasse ihn nicht unbeaufsichtigt irgendwo liegen."`
+	cargo "Kristall (abgeschirmt)" 1
+	source "TAMINO I-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt3 [6 Der Kristall]: done"
+	on offer
+		conversation
+			`Veyra hat den Kristall wieder in den Behälter gelegt. Sie hat ihn mit einem Gurt versehen und einem Zettel: "Eigentum Research Collective. Bitte zurück."`
+			`	"Die Richtung führt zur Strecke, die vor Monaten in TRIVAR ausgefallen ist", sagt sie. "Ich erinnere mich daran, weil die Authority damals sehr schnell war. Zu schnell. Sperrung, Absperrung, Funkstille. Mira Halden hat die Wartungsprotokolle. Wenn jemand weiß, ob an dieser Strecke etwas nicht stimmt, dann sie."`
+			`	"Es ist eine lange Fahrt, bis in den Heimatraum, durch die ganze Mark. Ich schicke Sie nicht gern allein, aber ich kann nicht weg. Teck und ich müssen messen, solange der Kristall reagiert."`
+			choice
+				`	"Ich bringe ihn hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Der Kristall zeigt auf die ausgefallene Torstrecke zwischen TRIVAR und KARDOX-SYSTEM. Du bringst ihn im Abschirmbehälter von TAMINO I-1 zu Mira Halden nach TRIVAR III-1, die die Wartungsprotokolle der Strecke kennt."
+	on complete
+		payment 60000
+		set "ferrum akt3 fertig"
+		conversation
+			`Mira Halden empfängt dich in der Torwerkstatt, im Overall, einen Becher in der Hand. Sie nimmt den Behälter entgegen und stellt ihn auf eine Werkbank, neben einen Stapel Wartungsprotokolle, den du schon kennst.`
+			`	Sie öffnet ihn. Der Kristall liegt still. Dann dreht sie das Gerät, mit dem sie die Torspulen misst, in Richtung der Strecke. Der Kristall beginnt zu leuchten. Kein Takt diesmal, nur ein gleichmäßiges, ruhiges Licht, stärker als im Labor.`
+			`	"Das glaube ich nicht", sagt sie. Dann, nach einer langen Pause: "Die Strecke ist nicht ausgefallen. Ich habe das Protokoll gelesen, als sie sie gesperrt haben. Es war keine Störung. Es war ein Befehl."`
+			`	Sie überweist dir <payment>. "Ein Befehl von Dremmels Amt. Ich dachte damals, ich sollte nicht danach fragen. Ich habe nicht danach gefragt." Sie sieht dich an, und zum ersten Mal wirkt sie nicht wie jemand, der eine Maschine versteht, sondern wie jemand, der etwas bereut. "Ich glaube, ich muss Ihnen etwas zeigen."`

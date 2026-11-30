@@ -1,0 +1,157 @@
+# FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 1 TRIVAR, Teil 1 (Missionen 1-4 von Akt 1).
+# Neu geschrieben, deutsch, ohne Texte aus dem Browserspiel. Baut auf der Einstiegskette (ferrum einstieg.txt) auf.
+# Fraktionsname im Text: KARDOX (vorher Arbeitsname KASKADA): Umstellung mit  python tools/ferrum_umbenennen.py
+# Figuren: Kessa Brandt (Werft TRIVAR III-1, schon da), Mira Halden (Torwartungs-Ingenieurin, neu),
+#          Werkmeister Janek Rue (Torwerkstatt TAROHI I-1, neu), Amtsleiter Osk Dremmel (KARDOX AUTHORITY, neu).
+# Weg: TRIVAR III-1 -> TAROHI I-1 (Abholschein, Torspulen + Mira) -> TRIVAR III-1 -> KARDOX-SYSTEM I-1 (Verwaltung) -> zurueck:
+#      beim Eintreffen in TRIVAR faellt das Tor nach KARDOX-SYSTEM aus (Event unlink). Das Heimatsystem ist eine Sackgasse (1 Link),
+#      der Ausfall sperrt also niemand ein, der Spieler steht dabei in TRIVAR.
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+event "ferrum tor ausfall 1"
+	unlink "TRIVAR" "KARDOX-SYSTEM"
+
+event "ferrum tor ausfall 1 behoben"
+	link "TRIVAR" "KARDOX-SYSTEM"
+
+
+mission "FERRUM Akt1 [1 Abholschein]"
+	name "Abholschein nach <planet>"
+	description "Kessa Brandt schickt dich mit einem Abholschein zur Torwerkstatt auf <destination> im System TAROHI, einen Sprung von TRIVAR. Bezahlung: <payment>."
+	source "TRIVAR III-1"
+	destination "TAROHI I-1"
+	to offer
+		has "FERRUM Einstieg [4 Raeuberjagd]: done"
+	on offer
+		conversation
+			`Kessa Brandt steht am Geländer der Rampe, als hättest du sie dort zurückgelassen. Diesmal hält sie kein Datenpad, sondern einen Zettel, ein richtiges Stück Papier, mit drei Stempeln.`
+			`	"Du hast die Räuber vergessen lassen, dass es hier draußen Frachter gibt", sagt sie. "Das spricht sich herum. Heute Morgen hat mich jemand angerufen, der noch nie angerufen hat: die Torwerkstatt."`
+			`	Sie hält dir den Zettel hin. "Die Tore flackern. Nicht stark, nicht oft, aber die Wartung in TRIVAR hat dreimal in einer Woche den Strom gedrosselt, und das Tor nach KARDOX-SYSTEM geht nach jedem Schub langsamer an. Die Werkstatt in <planet> hat Ersatzspulen, aber der Lieferant fährt nicht mehr, und ich habe keinen anderen Piloten mit freiem Laderaum."`
+			choice
+				`	"Ich hole sie."`
+					accept
+				`	"Flackern die Tore öfter?"`
+					goto frage
+				`	"Gib mir einen Moment."`
+					defer
+			label frage
+			`	"Das fragst du lieber die Leute, die sie bauen", sagt Kessa. "Ich weiß nur, was auf meinem Tisch landet. Und seit einer Woche landet da viel zu viel von diesem Thema."`
+			choice
+				`	"Ich hole sie."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Kessa Brandt schickt dich mit einem Abholschein zur Torwerkstatt auf TAROHI I-1: Die Tore flackern, in TRIVAR fehlen Ersatzspulen."
+	on complete
+		payment 6000
+		conversation
+			`Die Torwerkstatt von <planet> ist eine Halle, die um ein halb abgebautes Torsegment herumgewachsen ist. Kabelstränge hängen von der Decke wie Wurzeln, und irgendwo schlägt Metall auf Metall, ohne Takt.`
+			`	Der Werkmeister, ein breiter Mann mit grauem Schnauzer und Schweißerbrille auf der Stirn, liest den Zettel zweimal. "Brandt", sagt er. "Immer noch auf Papier. Janek Rue. Sechs Spulen liegen für dich bereit." Er überweist dir <payment> für die Anfahrt.`
+
+
+mission "FERRUM Akt1 [2 Torspulen]"
+	name "Torspulen nach <planet>"
+	description "Bringe sechs Tonnen Torspulen und die Ingenieurin Mira Halden von <origin> zurück nach <destination>. Ein Sprung durch das Tor. Bezahlung: <payment>."
+	blocked `Janek Rue schüttelt den Kopf. "Sechs Tonnen und eine Passagierin. So viel Platz hast du noch nicht. Komm wieder, wenn du Raum hast."`
+	cargo "Torspulen" 6
+	passengers 1
+	source "TAROHI I-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt1 [1 Abholschein]: done"
+	on offer
+		conversation
+			`Die Spulen liegen auf einer Palette: sechs graue Zylinder, jeder so lang wie ein Mensch, mit Warnschildern in drei Sprachen. Janek Rue klopft auf einen davon, und er klingt dumpf und satt.`
+			`	"Die kommen nach TRIVAR", sagt er. "Und mit ihnen Mira. Sie ist die Einzige, die die Wartungsprotokolle wirklich liest."`
+			`	Eine junge Frau tritt aus dem Schatten der Halle. Overall, Werkzeugtasche, ein Notizbuch aus echtem Papier unter dem Arm, wie bei Kessa. Sie nickt dir zu. "Mira Halden. Torwartung. Keine Sorge, ich rede im Flug nicht viel."`
+			`	Janek wendet sich an dich. "Eins noch. Die Spulen sind in Ordnung. Das Tor in TRIVAR sollte sie gar nicht brauchen. Verschleiß sieht anders aus. Fahr vorsichtig."`
+			choice
+				`	"Ich bringe beide sicher hin."`
+					accept
+				`	"Ich komme gleich wieder."`
+					defer
+	on accept
+		log "Auf TAROHI I-1 hast du sechs Torspulen und die Torwartungs-Ingenieurin Mira Halden an Bord genommen, Ziel TRIVAR III-1."
+		log "Minor People" "Janek Rue" `Werkmeister der Torwerkstatt auf TAROHI I-1. Redet wenig, schweißt viel und misstraut allem, was die Tore als Verschleiß verbuchen.`
+		log "Minor People" "Mira Halden" `Torwartungs-Ingenieurin. Führt ein Notizbuch auf Papier und liest als Einzige die Wartungsprotokolle vollständig.`
+	on complete
+		payment 20000
+		conversation
+			`Der Weg zurück nach <planet> ist still. Mira schaut aus dem Fenster, den Stift im Mundwinkel, und zeichnet ein Muster aus Linien in ihr Notizbuch, das du nicht lesen kannst.`
+			`	Kessa Brandt nimmt dich am Dock in Empfang, zählt die Spulen mit dem Blick und nickt. "Sechs. Wenigstens eine Sache, die stimmt." Sie überweist dir <payment>.`
+			`	Mira sammelt ihre Tasche ein. "Ich hätte eine Bitte", sagt sie leise. "Aber nicht hier."`
+
+
+mission "FERRUM Akt1 [3 Zur Verwaltung]"
+	name "Mira Halden nach <planet>"
+	description "Fliege Mira Halden von <origin> zur Hauptstation der KARDOX AUTHORITY auf <destination> im System KARDOX-SYSTEM. Sie will Einsicht in die Torprotokolle verlangen. Bezahlung: <payment>."
+	blocked `Mira sieht auf deine Kojen und schüttelt den Kopf. "Ich brauche einen Platz. Komm wieder, wenn dein Schiff einen hat."`
+	passengers 1
+	source "TRIVAR III-1"
+	destination "KARDOX-SYSTEM I-1"
+	to offer
+		has "FERRUM Akt1 [2 Torspulen]: done"
+	on offer
+		conversation
+			`Im Wartungsraum hinter dem Dock ist es kalt. Mira legt das Notizbuch auf einen Metalltisch und schlägt es an einer vollgeschriebenen Seite auf.`
+			`	"Das Tor nach KARDOX-SYSTEM zeigt seit elf Tagen etwas, das in keinem Handbuch steht. Kein Verschleiß. Die Spulen, die du geholt hast, ersetzen nur Teile, die längst in Ordnung sind. Die Ursache sitzt woanders." Sie tippt auf ein Muster aus Zacken. "Das ist ein Rhythmus. Etwas schlägt im Tor, in regelmäßigen Abständen. Wie ein Herzschlag."`
+			`	"Die Torprotokolle liegen bei der KARDOX AUTHORITY, in der Hauptstation von KARDOX-SYSTEM I. Ich habe zweimal Einsicht beantragt. Zweimal abgelehnt, ohne Begründung. Wenn ich persönlich dort auftauche, vielleicht nicht. Und wenn ich einen Piloten mitbringe, der nicht für die Authority arbeitet, vielleicht noch weniger."`
+			choice
+				`	"Ich fliege dich hin."`
+					accept
+				`	"Das klingt nach Ärger, den ich nicht bezahlt bekomme."`
+					goto geld
+				`	"Gib mir einen Moment."`
+					defer
+			label geld
+			`	"<payment>", sagt sie. "Mehr habe ich nicht, und mehr bietet dir keiner an, der es nicht eilig hat, die Wahrheit zu hören."`
+			choice
+				`	"Einverstanden."`
+					accept
+				`	"Ich überlege es mir."`
+					defer
+	on accept
+		log "Mira Halden will bei der KARDOX AUTHORITY auf KARDOX-SYSTEM I-1 Einsicht in die Torprotokolle verlangen. Sie spricht von einem Rhythmus im Tor nach KARDOX-SYSTEM, einem Herzschlag."
+	on complete
+		payment 25000
+		conversation
+			`KARDOX-SYSTEM I-1 ist ein Verwaltungsring, kein Hafen. Marmorboden, Gänge ohne Fenster, überall Schalter mit Nummern und Menschen mit Tabletts voller Formulare. Mira hält den Rücken gerade und das Notizbuch fest.`
+			`	Amtsleiter Osk Dremmel empfängt sie in einem Büro mit hohen Decken. Er ist glatt rasiert, freundlich und hat einen Händedruck wie ein Stempel. Er hört sich alles an, ohne zu unterbrechen. Dann lächelt er.`
+			`	"Verschleiß", sagt er. "Eine altbekannte Erscheinung bei Hochleistungstoren. Ihre Sorge ehrt Sie. Die Torprotokolle sind aber Eigentum der KARDOX AUTHORITY und nach Paragraph neun nicht einsehbar. Ich bedauere."`
+			`	Mira öffnet den Mund, schließt ihn wieder. Draußen im Gang sagt sie, ohne dich anzusehen: "Er hat nicht einmal gefragt, was für ein Rhythmus." Sie überweist dir <payment>. "Bringst du mich zurück?"`
+
+
+mission "FERRUM Akt1 [4 Das Schweigen]"
+	name "Mira Halden zurück nach <planet>"
+	description "Bringe Mira Halden von <origin> zurück nach <destination>. Der Rückweg führt durch das Tor nach TRIVAR. Bezahlung: <payment>."
+	blocked `Mira sieht auf deine Kojen und schüttelt den Kopf. "Ich brauche einen Platz. Komm wieder, wenn dein Schiff einen hat."`
+	passengers 1
+	source "KARDOX-SYSTEM I-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt1 [3 Zur Verwaltung]: done"
+	on offer
+		conversation
+			`Mira sitzt schon auf der Rampe, als du aus der Station kommst, die Tasche zwischen den Füßen. Sie sieht älter aus als vor drei Stunden.`
+			`	"Ich habe etwas bekommen", sagt sie. "Nicht von ihm. Von einer Sekretärin, die im Gang ein Blatt hat fallen lassen. Ein Auszug aus dem Tor-Messlog. Er endet gestern. Ab da: nichts. Als hätte jemand das Messgerät ausgeschaltet."`
+			`	"Bring mich nach Hause, <first>. Ich möchte das Tor sehen, bevor es jemand anderes tut."`
+			choice
+				`	"Wir fliegen."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Mira Halden hat einen Auszug aus dem Messlog des Tors nach KARDOX-SYSTEM bekommen. Er endet gestern, danach gibt es keine Daten mehr."
+	on enter "TRIVAR"
+		dialog `Das Tor von TRIVAR zu KARDOX-SYSTEM liegt hinter dir, als es passiert. Erst glimmt es heller, ein warmes Gold, das vom Rand der Strecke ins Zentrum kriecht. Dann geht es aus. Kein Blitz, kein Knall. Die Strecke bleibt, aber was darin gelaufen ist, läuft nicht mehr.`
+		dialog `Mira presst die Stirn an die Scheibe. "Das war kein Verschleiß", flüstert sie. "Das war ein Entschluss."`
+		dialog `Auf deinem Funk reißt der Verkehr ab, Frachter und Fähren melden sich im Durcheinander. Dann übernimmt die Wartungsleitung TRIVAR: Das Tor nach KARDOX-SYSTEM ist gesperrt. Auf unbestimmte Zeit.`
+		event "ferrum tor ausfall 1"
+	on complete
+		payment 30000
+		conversation
+			`Auf TRIVAR III-1 hat sich die Nachricht schneller verbreitet als dein Schiff. Die Docks sind voller Menschen, die auf Anzeigetafeln schauen, als stünde dort etwas anderes als die Nummer des gesperrten Tors.`
+			`	Kessa Brandt wartet am Geländer. Sie sieht erst dich an, dann Mira, und dann lange nichts. Mira hält ihr das Notizbuch hin. "Das Tor hat nicht versagt. Es hat aufgehört."`
+			`	"Das sagst du hier laut", sagt Kessa. "Dann sag es dort, wo es hingehört." Sie überweist dir <payment>, schweigt, und fügt hinzu: "Die Authority wird sagen, es sei Verschleiß. Wenn ihr jemanden sucht, der Wracks kennt, die keiner zuordnen kann: Fragt die Salvage Guild. Die sehen, was sonst keiner sehen will."`
+			`	Auf der Anzeigetafel über euch rutscht eine Zeile nach oben. Das Heimatsystem der KARDOX AUTHORITY steht nicht mehr darauf.`

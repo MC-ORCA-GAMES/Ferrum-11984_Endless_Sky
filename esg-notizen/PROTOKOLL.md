@@ -1,5 +1,80 @@
 # Änderungsprotokoll
 
+### 1.12. Schiffsbilder neu (ChatGPT) auf Plan-Groesse gebracht
+- Nutzer: "lies esg", neue Schiffsbilder (`ferrum_schiffe_verbessert_.zip`, 29 Stueck) statt der alten (`ferrum_bilder.zip`), "zumindest Groesse anpassen".
+- Befund: alte Sprites = einheitlich 15 px/m (@2x), Hardpoints in `ferrum schiffe.txt` aber fuer die Plan-Groesse (`plan.json` ziel_px + 3 px @1x) erzeugt -> Groessen falsch, nur 73/126 Plaetze auf dem Schiff.
+- Neu: `tools/ferrum_schiffe_anpassen.py` (zuschneiden, auf Plan-Hoehe skalieren mit vormultipliziertem Alpha, @1x + @2x). Geliefert: `images/ship/ferrum/` (58 Dateien) als `ferrum_schiffe_groesse.zip`. Spielcode und Daten unveraendert.
+- Geprueft: Hardpoints neu 115/126 auf dem Schiff, Ueberlagerung angesehen, Werkzeug = Lieferung pixelgleich. **Nicht im Spiel gesehen.** Offen: `arche@2x` nur 425 px hoch (hochskaliert), Hardpoints neu setzen, Spinnen/Skorpione ohne Daten.
+
+### 1.12. Mining Schritt 4a: Erzmarkt (Marktpreis je System und Tag), nach Abbruch gerettet
+- Nutzer: "lies die esg" (Vorsitzung durch das Limit abgebrochen; "die zwei Dateien wurden im letzten Account erstellt"). Gerettet: `OreMarket.h/.cpp`; der Einbau fehlte in der Zip (grep: kein `OreMarket` im Projekt) und wurde aus dem kopierten Protokoll neu gemacht.
+- Neu: `source/OreMarket.h/.cpp` (Preis = Grundpreis x Streuung 0,83-1,17 x Welle +/-8 %, am Abbauort x0,90, Barren wie ihr Erz). Geaendert: `source/CMakeLists.txt`, `ErzhallePanel.cpp` (Spalte "Preis je t" mit Abweichung, Verkauf zum Marktpreis, Spalten/Fuss angepasst), `TradingPanel.cpp`, `OutfitterPanel.cpp`, `OutfitInfoDisplay.cpp`, `PlayerInfo.cpp` (Abflug ohne Ausruester). Verkauftes Erz kommt nicht mehr in den Bestand der Station.
+- Geprueft: g++ -fsyntax-only mit echten Headern fuer alle 6 Dateien ohne Fehler + Negativtest, Zahlentest der Formel (Faktor 0,77-1,26, stabil). **Nicht gebaut, nicht im Spiel gesehen.** Details `LIESMICH/LIESMICH_mining.md` (Schritt 4a).
+
+### 30.11. Mining Schritt 3: Erzhalle (Lager + Raffinerie), nach Abbruch gerettet
+- Nutzer: "lies das esg und den kopierten text, es wurde wieder mal unterbrochen, das sind die einzigen 3 Dateien aus dem letzten Chat" (Mining Schritt 3 war die Wahl im abgebrochenen Chat). Gerettet: `ErzhallePanel.cpp/.h`, `ferrum_erz_bauen.py`; der Einbau fehlte in der Zip und wurde aus dem kopierten Protokoll neu gemacht.
+- Neu: `source/ErzhallePanel.h/.cpp`, `tools/ferrum_erz_bauen.py` -> `data/ferrum/ferrum erz.txt` (12 Barren). Geaendert: `source/CMakeLists.txt`, `source/PlanetPanel.cpp` (Bedingung `has ore hall`, Taste E), `tools/ui_bilder.py` (`erzhalle_knopf`) -> `data/_ui/interfaces.txt` (+24 Zeilen), `tools/ferrum_import.py` (`hat_raffinerie`, Attribut `refinery`) -> `ferrum systeme.txt` (76 Stationen).
+- Geprueft: g++ -fsyntax-only mit echten Headern ohne Fehler + 2 Negativtests, Knopf-Skript idempotent, Missionspruefer 58/0. **Nicht gebaut, nicht im Spiel gesehen.** Details `LIESMICH/LIESMICH_mining.md` (Schritt 3).
+
+### 30.11. Nebenmissionen zur Story (6 Stueck)
+- Nutzer: "ok weioter" (nach der Wahl "Story verlaengern" war die Reihenfolge: erst Umbenennung, dann Nebenmissionen). Neue Datei `data/ferrum/ferrum nebenmissionen.txt`: `[N1 Dichtungen]` (TRIVAR III-1 -> TAROHI I-1, nach Akt1 [4]), `[N2 Gildenstempel]` (MUME-6 I -> BIJUNA I-1, 6 Spruenge, nach Akt1 [8]), `[N3 Proviant]` (XAVANE-3 I -> SEBO-6 I-1, nach Akt2 [1]), `[N4 Loetspitzen]` (MUHIFI I -> TAMINO I-1, nach Akt3 [1]), `[N5 Abschrift]` (FONADU I-1 -> MUME-6 I, nach Akt3 [4]), `[N6 Torspulen zurueck]` (TAROHI I-1 -> TRIVAR III-1, nach Akt4 [2]). Einzelne Fahrten mit Figuren aus der Story, setzen keine Bedingungen, aendern die Story nicht.
+- Pruefer: 58 Missionen, 0 Fehler. Nicht im Spiel gesehen. Geschaetzt nur ca. 30 min mehr: fuer ca. 10 Std. braeuchte es deutlich mehr (z. B. Nebenketten je Akt, Gebietsmissionen).
+
+### 30.11. Schiffsbaum KASKADA -> KARDOX
+- Nutzer: "ja mach das ^^" (Antwort auf die Frage, ob der Schiffsbaum auch KARDOX heissen soll). `KASKADA` -> `KARDOX` in `tools/ferrum_schiffe_bauen.py` (Beschreibungen) und `data/ferrum/ferrum schiffe.txt` (10 Stellen, direkt statt Neuerzeugen, da die Schiffsbilder in der Zip fehlen); ausserdem Landingpage `docs/index.html` (Kaskada-Flotte -> Kardox-Flotte) und Kommentare in `ferrum flotten.txt`, `ferrum_import.py`. Schiffs-IDs/Namen (Tropfen ... Mahlstrom) unveraendert. `esg-notizen/FERRUM_PLAN.md` (Mutterspiel-Doku) unveraendert.
+- Pruefer: 52 Missionen, 0 Fehler. Nicht im Spiel gesehen.
+
+### 30.11. Umbenennung KASKADA -> KARDOX (Fraktionsname endgueltig)
+- Nutzer (Auswahl): "Umbenennung KASKADA -> KARDOX". `python tools/ferrum_umbenennen.py kardox`: 305 Stellen (Regierung `KARDOX AUTHORITY`, `Kardox Werft`, `FERRUM Kardox Patrouille` + Texte in Daten und Skripten). Status: KARDOX aktiv. Region `KARDOX-MARK` und Heimatsystem `KARDOX-SYSTEM` hatten den Namen schon, **Schritt 2 der Umbenennung ist damit erledigt** (keine Bilddateien umzubenennen).
+- Story-Kommentarzeilen in `ferrum akt*.txt` angepasst. Pruefer: 52 Missionen, 0 Fehler. Nicht im Spiel gesehen.
+- **Nicht angefasst:** die 15 Schiffe `ferrum schiffe.txt` (Beschreibungen sagen "der KASKADA", 10 Stellen, Schiffsbaum-Name aus dem Mutterspiel, generiert von `tools/ferrum_schiffe_bauen.py`). Falls der Schiffsbaum ebenfalls KARDOX heissen soll: Nutzer fragen.
+
+### 30.11. Story Akt 5 "Der Kern" (4 Missionen, FINALE, Story komplett)
+- Nutzer: "weiter". Neue Datei `data/ferrum/ferrum akt5.txt`: `[1 Funkstille]` (TRIVAR III-1 -> TAMINO I-1), `[2 Zwei Passagiere]` (TAMINO I-1 -> TRIVAR III-1, Veyra + Teck als `passengers 2`), `[3 Der Kern]` (TRIVAR III-1 -> KARDOX-SYSTEM I, Event stellt die Strecke wieder her, **Endentscheidung** setzt `ferrum ende oeffnen|versiegeln|zuhoeren`, Dremmel tritt je nach `ferrum akt4 dremmel|gegen|spiel` anders auf), `[4 Nachklang]` (KARDOX-SYSTEM I -> TRIVAR III-1, Mira, setzt `ferrum story fertig`).
+- Der Kern liegt unter KARDOX-SYSTEM I (Heimatwelt der Authority; Beschreibung: "hier wurde das erste Tor gebaut"). Ring aus nahtlosem grauem Metall wie die Wracks.
+- Pruefer: 52 Missionen, 0 Fehler. Nicht im Spiel gesehen. Ungetestet: `passengers` + `blocked`, Event in `on accept`, Landung auf KARDOX-SYSTEM I (Planet, nicht Station I-1), 3-Wege-Entscheidung in `on complete`.
+
+### 30.11. Story Akt 4 "Verrat" (4 Missionen, Akt 4 komplett)
+- Nutzer: "weiter ^^". Neue Datei `data/ferrum/ferrum akt4.txt`: `[1 Der Schacht]` (TRIVAR III-1 -> TAROHI I-1, Schluesselkarte an Janek Rue), `[2 Der Befehl]` (TAROHI I-1 -> TRIVAR III-1, Sperrprotokoll "Kernzugang unterbunden"), `[3 Die Einladung]` (TRIVAR III-1 -> KARDOX-SYSTEM I-1, Dremmel bietet Platz im Amt an; Entscheidung setzt `ferrum akt4 dremmel|gegen|spiel`), `[4 Die Wahrheit]` (zurueck zu Mira: sie hat Dremmel gemeldet = der Verrat; gibt rote Wartungskarte; Veyras Funk ist still; setzt `ferrum akt4 fertig`).
+- Tor: In Akt 1 faellt TRIVAR <-> KARDOX-SYSTEM aus und wird nie repariert (KARDOX-SYSTEM hat nur diesen einen Link). Deshalb stellt [3] die Strecke per Event `ferrum tor ausfall 1 behoben` wieder her, [4] sperrt sie erneut (`ferrum tor ausfall 1`).
+- Pruefer: 48 Missionen, 0 Fehler. Nicht im Spiel gesehen. Ungetestet: Events in on accept/on complete, Entscheidung mit 3 Wegen in on complete.
+
+### 30.11. Story Akt 3 Teil 2 (3 Missionen, Akt 3 komplett)
+- Nutzer: "weiter ^^". Neue Datei `data/ferrum/ferrum akt3 teil2.txt`: `[5 Der Behaelter]` (TAMINO I-1 -> SEBO-6 I-1, Korvin hat den Kristall in allen drei Wegen selbst gerettet), `[6 Der Kristall]` (SEBO-6 I-1 -> TAMINO I-1, Kristall leuchtet im Takt bei `ferrum akt3 antwort`, sonst dunkel), `[7 Der Kompass]` (TAMINO I-1 -> TRIVAR III-1, Mira Halden; setzt `ferrum akt3 fertig`).
+- Wendung: Der Kristall zeigt auf die in Akt 1 "ausgefallene" Torstrecke TRIVAR <-> KARDOX-SYSTEM; laut Mira war es keine Stoerung, sondern ein Befehl von Dremmels Amt. Haken fuer Akt 4 (Verrat).
+- Pruefer: 44 Missionen, 0 Fehler. Nicht im Spiel gesehen.
+
+### 30.11. Story Akt 3 Teil 1 (4 Missionen)
+- Nutzer: "lies esg und weiter". Neue Datei `data/ferrum/ferrum akt3 teil1.txt`: `[1 Die Karte]` (TAMINO I-1 -> MUHIFI I, Interferometer, Veyras Haltung je nach `ferrum akt2 gilde|miner|authority`), `[2 Das Echo]` (MUHIFI I -> XAVANE-3 I, Messboje; Spieler klopft zurueck oder schweigt, setzt `ferrum akt3 antwort` oder `ferrum akt3 still`), `[3 Die Wrackliste]` (XAVANE-3 I -> FONADU I-1, Archivarin Rio Tamsen), `[4 Der Punkt]` (FONADU I-1 -> TAMINO I-1, setzt `ferrum akt3 teil1 fertig`).
+- Neue Figuren: Joran Teck, Rio Tamsen. Lore: Klopfen kommt aus den Toren selbst und reagiert auf Torbenutzung; Fundorte liegen auf Linien, die sich im "Kern der Tore" schneiden.
+- Pruefer: 41 Missionen, 0 Fehler. Nicht im Spiel gesehen. Ungetestet: Entscheidung mit `action set` in `on complete`-Gespraech (Mission 2), Frachtraum-Blocker.
+
+### 30.11. Story Akt 2 Teil 2 (Entscheidung, 5 Missionen, Akt 2 komplett)
+- Nutzer: "WEITER". Neue Datei `data/ferrum/ferrum akt2 teil2.txt`: `[4 Die Entscheidung]` (invisible, reines Gespraech bei Isa Korvin, setzt EINE Bedingung `ferrum akt2 gilde|miner|authority`), danach je Weg eine Mission: `[5G Die Fundakte]` (-> MUME-6 I, Kross), `[5M Das Versteck]` (Abschirmplatten -> VOJOTA I-1), `[5A Die Meldung]` (-> REVE I-1, Inspektorin Lene Varga, 50000, reagiert auf `ferrum akt1 gesprochen`). Alle setzen `ferrum akt2 fertig`; `[6 Ruf aus TAMINO]` (ohne source, Dr. Sanna Veyra, Research Collective, -> TAMINO I-1) = Ende Akt 2 / Start Akt 3.
+- Neue Figuren: Lene Varga, Sanna Veyra. Enthaltene Lore: graue Wracks liegen nur an den Torstrecken zwischen den Systemen (Kross), das Wrack bei VOJOTA klopft beim Versenken zurueck (Miner-Weg), Karte mit >100 roten Punkten bei Veyra.
+- Pruefer: 37 Missionen, 0 Fehler. Nicht im Spiel gesehen. Ungetestet: `invisible`-Entscheidungsmission mit `action set` + `decline`, Mission ohne `source` (Nr. 6).
+
+### 30.11. Story Akt 2 Teil 1 (3 Missionen)
+- Nutzer: "OK WEITER ^^". Neue Datei `data/ferrum/ferrum akt2 teil1.txt`: `[1 Graues Wrack]` (XAVANE-3, `npc board` + `on board`-Dialoge, Probe), `[2 Schlichtungsbrief]` (Brief von Kross nach SEBO-6 I-1 zu Isa Korvin), `[3 Das zweite Wrack]` (Wrack im Guertel von SEBO-6, Authority-Funkspruch: Meldepflicht 7 Tage fuer alle grauen Wracks). Linear 1->2->3, setzt Akt 1 [8] voraus.
+- Neue Figur: Isa Korvin (INDEPENDENT MINERS, SEBO-6 I-1). Graue Wracks: nahtlos, ohne Hersteller, klopfen im Takt "drei kurze, Pause, drei kurze"; im Wrack bei SEBO-6 liegt ein erloschener Kristall (Haken fuer spaeter).
+- Entscheidung "wem gibst du die Funde" (Guild/Miners/Authority) folgt in Akt 2 Teil 2. Pruefer: 32 Missionen, 0 Fehler. Nicht im Spiel gesehen. Ungetestet im Spiel: `npc board` an `Freighter (Derelict)` mit `on board`-Dialog.
+
+### 30.11. Story Akt 1 Teil 2 (4 Missionen, Akt 1 komplett)
+- Nutzer: "WEITER ^^". Neue Datei `data/ferrum/ferrum akt1 teil2.txt`: `[5 Amtliche Mitteilung]` (Aushaenge nach BIJUNA I-1, Zweig: Spieler spricht/schweigt, setzt `ferrum akt1 gesprochen` oder `ferrum akt1 schweigen`), `[6 Zweites Flackern]` (Mira + Messsonden nach MONI I, `on enter "MONI"` Dialog), `[7 Raeuber am Tor]` (Kopfgeld BODA-3), `[8 Die Messkapsel]` (nach MUME-6 I, Salvage Guild, 5 Spruenge; Ende Akt 1, reagiert auf den Zweig aus 5).
+- Neue Figuren: Pell Anders (BIJUNA I-1), Taddeo Kross (MUME-6 I). Haken fuer Akt 2: graue Wracks ohne Flotte in der Halde, Takt "drei kurze, Pause, drei kurze".
+- Missionspruefer: 29 Missionen, 0 Fehler. Nicht im Spiel gesehen.
+
+### 30.11. Story Akt 1 Teil 1 (4 Missionen)
+- Nutzer: "WEITER". Neue Datei `data/ferrum/ferrum akt1.txt`: Missionen `FERRUM Akt1 [1 Abholschein]` bis `[4 Das Schweigen]` (TRIVAR III-1 -> TAROHI I-1 -> TRIVAR III-1 -> KARDOX-SYSTEM I-1 -> zurueck) + Events `ferrum tor ausfall 1` (unlink TRIVAR/KARDOX-SYSTEM) und `... behoben` (link). Figuren neu: Mira Halden, Janek Rue, Osk Dremmel; Kessa Brandt bleibt.
+- Das Tor nach KARDOX-SYSTEM faellt beim Eintreffen in TRIVAR aus (`on enter "TRIVAR"` in Mission 4). KARDOX-SYSTEM ist eine Sackgasse (1 Link), niemand wird eingesperrt.
+- `tools/ferrum_missionen_pruefen.py` nimmt jetzt auch Dateien `ferrum akt*.txt`. Ergebnis: 25 Missionen, 0 Fehler. Nicht im Spiel gesehen.
+
+### 30.11. Fraktionsname KASKADA (Arbeitsname fuer KARDOX)
+- Nutzer: neue Story ab jetzt mit KASKADA statt KARDOX, spaeter Rueckbenennung auf KARDOX. Regierung `KASKADA AUTHORITY`, Werft `Kaskada Werft`, Flotte `FERRUM Kaskada Patrouille` und alle Fraktionssaetze in Texten/Auftraegen umgestellt (217 Stellen in `data/ferrum/`, Skripte angeglichen).
+- Neues Werkzeug `tools/ferrum_umbenennen.py` (`status`, `kardox`, `kaskada`, `--dry`) tauscht beide Richtungen in einem Durchlauf.
+- Bewusst NICHT umbenannt (Schritt 2): Region `KARDOX-MARK` und Heimatsystem `KARDOX-SYSTEM`, weil Bilddateinamen daran haengen (`images/ferrum haze/kardox-mark`, `label/ferrum/kardox-mark`, `planet/ferrum kardox station`).
+- Geprueft: Missionspruefer 21 Missionen, 0 Fehler; Trockenlauf beider Richtungen. Nicht im Spiel gesehen.
+
 ### 30.11. Release-Knopf Schritt 3 (Oberflaeche)
 - Knopf RELEASE, Dialog, Aufgabenknoepfe, Doku; im Chromium geprueft.
 

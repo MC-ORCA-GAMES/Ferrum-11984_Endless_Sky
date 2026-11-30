@@ -18,6 +18,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "Depreciation.h"
 #include "text/Format.h"
 #include "GameData.h"
+#include "OreMarket.h"
 #include "Outfit.h"
 #include "PlayerInfo.h"
 #include "Weapon.h"
@@ -319,7 +320,9 @@ void OutfitInfoDisplay::UpdateRequirements(const Outfit &outfit, const PlayerInf
 	int day = player.GetDate().DaysSinceEpoch();
 	int64_t cost = outfit.Cost();
 	int64_t buyValue = player.StockDepreciation().Value(&outfit, day);
-	int64_t sellValue = player.FleetDepreciation().Value(&outfit, day);
+	// Erz und Barren haben einen Marktpreis je System und Tag (OreMarket).
+	int64_t sellValue = OreMarket::IsTraded(&outfit) ? OreMarket::UnitPrice(player.GetSystem(), &outfit, day)
+		: player.FleetDepreciation().Value(&outfit, day);
 
 	for(const string &license : outfit.Licenses())
 	{

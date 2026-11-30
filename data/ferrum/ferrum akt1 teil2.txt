@@ -1,0 +1,157 @@
+# FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 1 TRIVAR, Teil 2 (Missionen 5-8 von Akt 1).
+# Faehrt fort nach "ferrum akt1.txt" (Tor nach KARDOX-SYSTEM ist ausgefallen). Linear: 5 -> 6 -> 7 -> 8.
+# Zweig in Mission 5: Spieler spricht ("ferrum akt1 gesprochen") oder schweigt ("ferrum akt1 schweigen"); Mission 8 reagiert darauf.
+# Mission 8 endet in MUME-6 I (Salvage Guild, 5 Spruenge von TRIVAR, Region ROSTSAUM) = Ende Akt 1, Haken fuer Akt 2.
+# Neue Figuren: Beamter Pell Anders (BIJUNA I-1), Gildenmeister Taddeo Kross (MUME-6 I). Fraktionsname KARDOX (30.11. von KASKADA umgestellt, siehe ferrum_umbenennen.py).
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+
+mission "FERRUM Akt1 [5 Amtliche Mitteilung]"
+	name "Amtliche Aushänge nach <planet>"
+	description "Die KARDOX AUTHORITY lässt auf allen Stationen Aushänge verteilen: Das Tor nach KARDOX-SYSTEM wird wegen Wartungsarbeiten gesperrt. Bringe drei Tonnen davon von <origin> nach <destination>. Bezahlung: <payment>."
+	blocked `Kessa Brandt sieht auf dein Frachtdeck. "Drei Tonnen Papier. Wenn dein Laderaum voll ist, komm wieder, wenn er es nicht mehr ist."`
+	cargo "Amtliche Aushänge" 3
+	source "TRIVAR III-1"
+	destination "BIJUNA I-1"
+	to offer
+		has "FERRUM Akt1 [4 Das Schweigen]: done"
+	on offer
+		conversation
+			`Am Brett der Auftragstafel hängt schon der erste Aushang: Amtsdeutsch, drei Absätze, ein Siegel. Kessa Brandt lehnt daneben. "Wartungsarbeiten", sagt sie und tippt mit dem Finger auf das Wort. "Das steht jetzt auf jeder Station."`
+			`	"Die Authority bezahlt gut, wenn man keine Fragen stellt. Ich bezahle schlechter, aber ich frage trotzdem." Sie schiebt dir eine Kiste hin. "Drei Tonnen Aushänge für die Station in BIJUNA. Wenn du sie nicht fährst, fährt sie jemand, der nicht hinsieht."`
+			choice
+				`	"Ich fahre sie."`
+					accept
+				`	"Ich mache keine Propaganda."`
+					goto nein
+				`	"Gib mir einen Moment."`
+					defer
+			label nein
+			`	"Das ist keine Propaganda, das ist Papier", sagt Kessa. "Propaganda wird es erst, wenn jemand es glaubt."`
+			choice
+				`	"Gut, ich fahre sie."`
+					accept
+				`	"Trotzdem nicht."`
+					decline
+	on accept
+		log "Die KARDOX AUTHORITY lässt Aushänge verteilen, die den Ausfall des Tors nach KARDOX-SYSTEM als Wartungsarbeiten bezeichnen. Du bringst drei Tonnen nach BIJUNA I-1."
+	on complete
+		payment 18000
+		conversation
+			`BIJUNA I-1 ist eine Station, die aus Knoten besteht: Gänge, Rampen, Bänke. Ein Beamter in grauer Jacke nimmt die Aushänge entgegen und zählt sie, ohne ein einziges Blatt anzusehen. Auf seinem Schild steht Pell Anders.`
+			`	"Sie kamen aus TRIVAR zurück?", fragt er, während er stempelt. "Heute Mittag? Haben Sie etwas bemerkt, als das Tor gesperrt wurde? Reine Routinefrage."`
+			choice
+				`	"Ein Tor ist ausgefallen. Mehr nicht."`
+					goto still
+				`	"Ich habe gesehen, wie es erlosch. Das war kein Verschleiß."`
+					goto laut
+			label still
+			action
+				set "ferrum akt1 schweigen"
+			`	"Verstanden." Er nickt, als hättest du ihm eine Zahl genannt. "Wartungsarbeiten. So steht es im Bericht. Danke für Ihre Zeit."`
+				goto ende
+			label laut
+			action
+				set "ferrum akt1 gesprochen"
+			`	Er hört auf zu stempeln. Seine Stimme bleibt freundlich. "Das notiere ich gern. Ihr Name?" Er schreibt ihn auf, in Schönschrift, auf ein Formular, das er danach nicht in die Ablage legt, sondern in die Innentasche.`
+			label ende
+			`	Auf deinem Konto erscheinen <payment>.`
+
+
+mission "FERRUM Akt1 [6 Zweites Flackern]"
+	name "Messsonden nach <planet>"
+	description "Mira Halden will am Tor von TRIVAR nach MONI messen: Auch dort flackert es. Bringe sie und zwei Tonnen Messsonden von <origin> nach <destination> im System MONI, einen Sprung weit. Bezahlung: <payment>."
+	blocked `Mira sieht auf dein Frachtdeck und deine Kojen. "Zwei Tonnen Sonden und ich. Ich brauche beides. Komm wieder, wenn es passt."`
+	cargo "Messsonden" 2
+	passengers 1
+	source "TRIVAR III-1"
+	destination "MONI I"
+	to offer
+		has "FERRUM Akt1 [5 Amtliche Mitteilung]: done"
+	on offer
+		conversation
+			`Mira wartet im Wartungsraum, wo es immer noch kalt ist. Auf dem Tisch liegen zwei Kisten mit Messgeräten, die aussehen, als wären sie älter als die Tore selbst.`
+			`	"Das Tor nach MONI zeigt dasselbe Muster", sagt sie. "Schwächer, aber derselbe Takt. Wenn ich es dort messen kann, bevor es jemand sperrt, habe ich einen zweiten Datenpunkt. Mit zwei Punkten kann man ein Signal aus dem Rauschen ziehen."`
+			`	Sie sieht dich an, ohne zu blinzeln. "Die Authority weiß, dass ich nicht aufgegeben habe. Ein Mann in grauer Jacke hat mich heute Morgen gefragt, ob ich Urlaub brauche."`
+			choice
+				`	"Ich fliege dich nach MONI."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Mira Halden will am Tor nach MONI messen, ob das Muster aus dem Tor nach KARDOX-SYSTEM dort ebenfalls auftritt. Du bringst sie und zwei Tonnen Messsonden nach MONI I."
+	on enter "MONI"
+		dialog `Beim Einflug in MONI summt dein Schiff, kaum hörbar, tief in der Hülle. Erst denkst du an einen Defekt. Dann hörst du den Takt: drei kurze Schläge, eine Pause, drei kurze Schläge. Mira hat die Hand auf der Wand.`
+		dialog `"Ich spüre es", sagt sie. "Das ist es."`
+	on complete
+		payment 22000
+		conversation
+			`MONI I ist eine trockene Welt aus Fels und Schatten. Mira baut ihre Sonden am Rand des Landefelds auf, mit ruhigen, geübten Handgriffen, und lässt dich nicht aus dem Blick, als würde sie auf eine Bestätigung warten.`
+			`	Nach einer Stunde liegt ein Ausdruck vor ihr, drei Ellen lang. Sie legt zwei Finger auf eine Stelle und liest laut: "Zwei Tore, ein Takt. Und der Takt kommt nicht aus den Toren. Er kommt durch sie hindurch." Sie hebt den Kopf. "Von weit her. Von weiter als alles, was wir kartiert haben."`
+			`	Sie überweist dir <payment> und rollt den Streifen ein. "Wenn jemand das hört, wird er nichts Gutes damit anfangen. Ich glaube, es ist an der Zeit, die Gilde zu fragen. Sie kennen Wracks, die keiner zuordnen kann."`
+
+
+mission "FERRUM Akt1 [7 Raeuber am Tor]"
+	name "Räuber bei BODA-3"
+	description "Seit die Patrouillen der KARDOX AUTHORITY um KARDOX-SYSTEM zusammengezogen wurden, überfallen Räuber die Fähren im System BODA-3, einen Sprung von TRIVAR. Schalte sie aus und melde dich bei Kessa Brandt auf <destination>. Bezahlung: <payment>."
+	source "TRIVAR III-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt1 [6 Zweites Flackern]: done"
+	npc kill
+		government "PIRATE CLANS"
+		personality staying marked target tracked
+		system "BODA-3"
+		fleet "FERRUM Piraten Raeuber"
+	on offer
+		conversation
+			`Kessa Brandt reibt sich die Augen, als du das Dock betrittst. Auf dem Tisch vor ihr liegen mehr Meldungen als an jedem Tag davor.`
+			`	"Die Authority hat ihre Patrouillen um KARDOX-SYSTEM zusammengezogen. Sie bewachen ein Tor, durch das keiner mehr fliegt." Sie schüttelt den Kopf. "Und in BODA-3 haben die Räuber das gemerkt. Zwei Fähren in einer Woche. Du hast gezeigt, dass du Räubern nicht davonläufst. Das Kopfgeld ist <payment>."`
+			choice
+				`	"Ich übernehme das."`
+					accept
+				`	"Dafür brauche ich erst ein besseres Schiff."`
+					defer
+	on accept
+		log "Räuber nutzen die Lücke aus, die der Rückzug der Patrouillen hinterlassen hat. Kessa Brandt schickt dich nach BODA-3, einen Sprung von TRIVAR."
+	on complete
+		payment 35000
+		conversation
+			`Kessa hört dir zu, wie du von den Räubern berichtest, und sagt dann nur: "Gut." Sie überweist dir <payment>, und für einen Moment sieht sie aus, als würde sie lächeln.`
+			`	"Die Welt macht sich bemerkbar", sagt sie. "Erst ein Tor, dann die Patrouillen, dann die Räuber. Eins zieht das nächste nach. Wenn du ein Gefühl hast, wohin das führt, behalte es für dich. Oder sag es mir."`
+
+
+mission "FERRUM Akt1 [8 Die Messkapsel]"
+	name "Messkapsel nach <planet>"
+	description "Mira Halden hat ihre Messungen in eine Kapsel versiegelt. Bringe sie von <origin> zur Salvage Guild nach <destination> im Gebiet ROSTSAUM, etwa fünf Sprünge von TRIVAR. Bezahlung: <payment>."
+	cargo "Messkapsel" 1
+	source "TRIVAR III-1"
+	destination "MUME-6 I"
+	to offer
+		has "FERRUM Akt1 [7 Raeuber am Tor]: done"
+	on offer
+		conversation
+			`Mira und Kessa stehen am selben Tisch im Wartungsraum, und das allein ist schon ungewöhnlich. Zwischen ihnen liegt eine Kapsel, kaum größer als eine Faust, mit einem Siegel, das mehr nach Handarbeit aussieht als nach Behörde.`
+			`	"Alles, was wir gemessen haben", sagt Mira. "Zwei Tore, ein Takt. Wenn jemand in dieser Gegend weiß, wie so etwas klingt, dann die Gilde."`
+			`	"Taddeo Kross führt die Salvage Guild in MUME-6", sagt Kessa. "Er schuldet mir etwas. Der Weg dorthin ist fünf Sprünge lang und führt durch Gebiet, in dem die Authority nicht mehr nach dir fragt. Nimm nur mit, was du bereit bist zu verlieren." Sie wartet kurz. "Und lass die Kapsel nicht aus den Augen."`
+			choice
+				`	"Ich bringe sie hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Mira Halden und Kessa Brandt schicken dich mit einer Messkapsel zu Taddeo Kross von der Salvage Guild nach MUME-6 I, etwa fünf Sprünge von TRIVAR."
+	on complete
+		payment 45000
+		conversation
+			`MUME-6 I ist eine Halde. Kein Hafen im üblichen Sinn, sondern ein Berg aus Wracks, Spanten und Rümpfen, durch den sich ein Landefeld wie eine Wunde zieht. Der Wind pfeift in Stahlröhren. Ein Mann mit Atemmaske und einem Mantel aus zusammengeflickten Dichtungen erwartet dich schon am Fuß der Rampe.`
+			`	"Taddeo Kross", sagt er. "Kessa hat angefunkt. Sie sagte, du bringst etwas, das knackt." Er nimmt die Kapsel, wiegt sie in der Hand. Dann sieht er dich lange an.`
+			branch laut
+				has "ferrum akt1 gesprochen"
+			`	"Du hast den Mund gehalten, als sie dich gefragt haben", sagt er. "Das war klug. Und es heißt, dass sie dich noch nicht auf dem Zettel haben."`
+				goto weiter
+			label laut
+			`	"Du hast ihnen ins Gesicht gesagt, dass es kein Verschleiß war", sagt er. "Das war mutig. Und es heißt, dass sie deinen Namen jetzt auf dem Zettel haben. Dreh dich nicht um. Sie sind nicht weit."`
+			label weiter
+			`	Er öffnet die Kapsel mit einem Daumennagel, ohne Werkzeug, und hält den Streifen ins Licht. Seine Maske hebt und senkt sich zweimal. Dann sagt er leise: "Drei kurze, Pause, drei kurze. Ich kenne das."`
+			`	"Komm mit." Er geht voraus, in die Halde hinein, zwischen Spanten und Rümpfen. Du bekommst <payment> auf dein Konto, aber dein Blick bleibt an den Wracks hängen. Sie haben alle dieselbe Farbe, ein stumpfes Grau, das zu keiner Flotte gehört, die du je gesehen hast.`

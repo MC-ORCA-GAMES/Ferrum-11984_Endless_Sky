@@ -1767,6 +1767,18 @@ interface "planet"
 		align right
 		pad 10 0
 	
+	visible if "has ore hall"
+	sprite "ui/ferrum/knopf 140x40"
+		hover "ui/ferrum/knopf 140x40 hover"
+		inactive "ui/ferrum/knopf 140x40 inaktiv"
+		center 340 255
+	button e "Erzhalle (_E)"
+		center 340 255
+		dimensions 140 40
+		size 18
+		align right
+		pad 10 0
+	
 	visible
 	active if "has ship"
 	sprite "ui/ferrum/knopf 140x40"
@@ -1885,6 +1897,18 @@ interface "planet (small screen)"
 		center 280 200
 	button h "Crew an_heuern"
 		center 280 200
+		dimensions 140 40
+		size 18
+		align right
+		pad 10 0
+	
+	visible if "has ore hall"
+	sprite "ui/ferrum/knopf 140x40"
+		hover "ui/ferrum/knopf 140x40 hover"
+		inactive "ui/ferrum/knopf 140x40 inaktiv"
+		center 280 255
+	button e "Erzhalle (_E)"
+		center 280 255
 		dimensions 140 40
 		size 18
 		align right

@@ -27,6 +27,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "GameData.h"
 #include "Hardpoint.h"
 #include "Mission.h"
+#include "OreMarket.h"
 #include "Outfit.h"
 #include "Planet.h"
 #include "PlayerInfo.h"
@@ -972,9 +973,13 @@ ShopPanel::TransactionResult OutfitterPanel::MoveOutfit(OutfitLocation fromLocat
 		{
 			// Do the sale.
 			howManyPer = hold.Remove(selectedOutfit, howManyPer);
-			int64_t price = player.FleetDepreciation().Value(selectedOutfit, day, howManyPer);
+			// Erz und Barren: Marktpreis dieses Systems (OreMarket), nicht in den Bestand des Ladens.
+			const bool traded = OreMarket::IsTraded(selectedOutfit);
+			int64_t price = traded ? OreMarket::Value(player.GetSystem(), selectedOutfit, day, howManyPer)
+				: player.FleetDepreciation().Value(selectedOutfit, day, howManyPer);
 			player.Accounts().AddCredits(price);
-			player.AddStock(selectedOutfit, howManyPer);
+			if(!traded)
+				player.AddStock(selectedOutfit, howManyPer);
 		}
 		else if(toLocation == OutfitLocation::Ship)
 		{

@@ -119,6 +119,8 @@ target_sources(EndlessSkyLib PRIVATE
 	Engine.h
 	Entity.cpp
 	Entity.h
+	ErzhallePanel.cpp
+	ErzhallePanel.h
 	EsUuid.cpp
 	EsUuid.h
 	EscortDisplay.cpp
@@ -243,6 +245,8 @@ target_sources(EndlessSkyLib PRIVATE
 	News.h
 	OptionalInputDialogPanel.cpp
 	OptionalInputDialogPanel.h
+	OreMarket.cpp
+	OreMarket.h
 	Orbit.cpp
 	Orbit.h
 	OrderedMap.h

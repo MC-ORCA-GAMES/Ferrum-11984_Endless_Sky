@@ -1,0 +1,92 @@
+{
+ "tropfen": {
+  "analog": "Scout",
+  "len_m": 17.6,
+  "ziel_px": 86,
+  "ppm1x": 4.909
+ },
+ "maeander": {
+  "analog": "Bounder",
+  "len_m": 14.95,
+  "ziel_px": 95,
+  "ppm1x": 6.357
+ },
+ "rinnsal": {
+  "analog": "Star Barge",
+  "len_m": 16.0,
+  "ziel_px": 82,
+  "ppm1x": 5.13
+ },
+ "strom": {
+  "analog": "Hauler",
+  "len_m": 18.0,
+  "ziel_px": 265,
+  "ppm1x": 14.7
+ },
+ "schleuse": {
+  "analog": "Hauler II",
+  "len_m": 22.0,
+  "ziel_px": 345,
+  "ppm1x": 15.66
+ },
+ "gischt": {
+  "analog": "Sparrow",
+  "len_m": 12.0,
+  "ziel_px": 76,
+  "ppm1x": 6.3
+ },
+ "welle": {
+  "analog": "Corvette",
+  "len_m": 21.4,
+  "ziel_px": 257,
+  "ppm1x": 12.011
+ },
+ "brandung": {
+  "analog": "Frigate",
+  "len_m": 21.0,
+  "ziel_px": 208,
+  "ppm1x": 9.926
+ },
+ "sturmflut": {
+  "analog": "Leviathan",
+  "len_m": 26.02,
+  "ziel_px": 272,
+  "ppm1x": 10.46
+ },
+ "delta": {
+  "analog": "Container Transport",
+  "len_m": 37.9,
+  "ziel_px": 422,
+  "ppm1x": 11.142
+ },
+ "springflut": {
+  "analog": "Bulk Freighter",
+  "len_m": 32.9,
+  "ziel_px": 428,
+  "ppm1x": 12.999
+ },
+ "arche": {
+  "analog": "Behemoth",
+  "len_m": 37.9,
+  "ziel_px": 321,
+  "ppm1x": 8.463
+ },
+ "katarakt": {
+  "analog": "Hauler III",
+  "len_m": 34.6,
+  "ziel_px": 424,
+  "ppm1x": 12.267
+ },
+ "sturzbach": {
+  "analog": "Dreadnought",
+  "len_m": 40.13,
+  "ziel_px": 402,
+  "ppm1x": 10.011
+ },
+ "mahlstrom": {
+  "analog": "Mammoth",
+  "len_m": 64.66,
+  "ziel_px": 321,
+  "ppm1x": 4.961
+ }
+}

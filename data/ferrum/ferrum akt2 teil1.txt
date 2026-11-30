@@ -1,0 +1,107 @@
+# FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 2 KARDOX-Mark/ROSTSAUM, Teil 1 (Missionen 1-3 von Akt 2).
+# Faehrt fort nach Akt 1 [8 Die Messkapsel] (Ende in MUME-6 I bei Taddeo Kross). Linear: 1 -> 2 -> 3.
+# Graue Wracks: Rumpf ohne Naehte, ohne Hersteller, in ein Hohlraum klopft der Takt "drei kurze, Pause, drei kurze".
+# Neue Figur: Vorarbeiterin Isa Korvin (INDEPENDENT MINERS, SEBO-6 I-1). Weg: MUME-6 I -> XAVANE-3 (Wrack 1) -> MUME-6 I
+#   -> SEBO-6 I-1 (3 Spruenge) -> SEBO-6 (Wrack 2) -> SEBO-6 I-1.
+# Ende Teil 1: Authority erklaert alle grauen Wracks zu Staatseigentum (Meldepflicht). Die ENTSCHEIDUNG (Guild / Miners / Authority)
+#   faellt in Akt 2 Teil 2. Fraktionsname KARDOX (30.11. von KASKADA umgestellt, siehe ferrum_umbenennen.py).
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+
+mission "FERRUM Akt2 [1 Graues Wrack]"
+	name "Graues Wrack bei XAVANE-3"
+	description "Taddeo Kross will wissen, was in dem grauen Wrack steckt, das die Gilde bei XAVANE-3 treiben sieht, einen Sprung von MUME-6. Geh an Bord, nimm eine Probe und melde dich bei ihm auf <destination>. Bezahlung: <payment>."
+	source "MUME-6 I"
+	destination "MUME-6 I"
+	to offer
+		has "FERRUM Akt1 [8 Die Messkapsel]: done"
+	npc board
+		government "Derelict (Boardable)"
+		personality derelict mute marked
+		system "XAVANE-3"
+		ship "Freighter (Derelict)" "Grauer Rumpf"
+		on board
+			dialog `Die Schleuse gibt nach, ohne dass du sie aufbrechen musst. Innen ist es kalt und glatt. Die Wände haben keine Nähte, keine Niete, keine Schweißraupen, als wäre der Rumpf aus einem einzigen Stück gewachsen. Kein Hersteller, keine Seriennummer, nicht einmal Kratzer.`
+			dialog `Im Frachtraum steht ein Hohlraum offen, kaum größer als ein Sarg. Etwas darin klopft. Drei kurze Schläge, eine Pause, drei kurze Schläge. Du legst die Hand an die Wand, und der Takt läuft dir durch den Arm. Du nimmst eine Probe vom Rand und gehst, ohne den Rücken zu zeigen.`
+	on offer
+		conversation
+			`Taddeo Kross führt dich durch die Halde, vorbei an Rümpfen, die in ihrer Reihe stehen wie Zähne. Zwischen den Wracks aus allen bekannten Werften steht ein einzelnes in stumpfem Grau, unversehrt und fremd.`
+			`	"Das ist das dritte, das wir in diesem Monat gefunden haben", sagt er. "Alle am Rand unseres Gebiets, alle ohne Besatzung, alle ohne Papiere. Und alle klopfen." Er legt die flache Hand an den Rumpf. "Das hier ist leer. Das andere, das bei XAVANE-3, ist noch voll. Ich habe keine Leute, die ich einfach so hinschicken kann. Und niemanden, der nicht nach der Authority riecht."`
+			`	"Dich kennt hier keiner. Das ist ein Vorteil. Geh an Bord, nimm eine Probe vom Hohlraum. Ich bezahle <payment>."`
+			choice
+				`	"Ich fliege hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Taddeo Kross von der Salvage Guild schickt dich zu einem grauen Wrack bei XAVANE-3, einen Sprung von MUME-6. Es hat keine Nähte und keinen Hersteller."
+	on complete
+		payment 25000
+		conversation
+			`Taddeo Kross wiegt die Probe in der Hand, als würde sie etwas anderes wiegen, als sie wiegt. Er nimmt die Maske ab, was du bei ihm noch nicht gesehen hast: ein schmales, graues Gesicht mit tiefen Linien.`
+			`	"Dasselbe Material wie das hier", sagt er und nickt zum Wrack in der Halde. "Es gibt zu viele von denen, um Zufall zu sein. Und alle tauchen auf, seit die Tore flackern." Er überweist dir <payment>. "Die Miner im Süden haben auch eines gefunden. Sie sind nicht gut auf die Gilde zu sprechen. Aber ich glaube, sie reden mit dir."`
+
+
+mission "FERRUM Akt2 [2 Schlichtungsbrief]"
+	name "Brief nach <planet>"
+	description "Taddeo Kross schickt einen versiegelten Brief an die Vorarbeiterin Isa Korvin auf <destination> im System SEBO-6, drei Sprünge von MUME-6. Die Miner haben dort ein graues Wrack gefunden und wollen es nicht herausgeben. Bezahlung: <payment>."
+	cargo "Schlichtungsbrief" 1
+	source "MUME-6 I"
+	destination "SEBO-6 I-1"
+	to offer
+		has "FERRUM Akt2 [1 Graues Wrack]: done"
+	on offer
+		conversation
+			`Kross schreibt von Hand, mit einem echten Stift auf echtem Papier, und es dauert länger, als du es für einen kurzen Brief gehalten hättest. Er faltet das Blatt zweimal und drückt ein Siegel darauf.`
+			`	"Die Independent Miners haben bei SEBO-6 ein graues Wrack im Gürtel gefunden", sagt er. "Nach dem alten Bergungsrecht gehört es der Gilde. Nach dem Recht der Faust gehört es dem, der es aufschneidet. Die Vorarbeiterin dort heißt Isa Korvin. Sie ist stur, aber ehrlich. In dem Brief steht, dass ich nicht streiten will. Ich will nur, dass keiner das Ding der Authority gibt."`
+			`	"Es sind drei Sprünge. Ich zahle <payment>."`
+			choice
+				`	"Ich bringe ihn hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Du bringst einen Brief von Taddeo Kross zu Isa Korvin, Vorarbeiterin der Independent Miners auf SEBO-6 I-1. Es geht um ein graues Wrack im Gürtel."
+		log "Minor People" "Isa Korvin" `Vorarbeiterin der Independent Miners auf SEBO-6 I-1. Stur, ehrlich, und der Meinung, dass ein Fund dem gehört, der ihn aufschneidet.`
+	on complete
+		payment 20000
+		conversation
+			`SEBO-6 I-1 ist eine Werkstatt mit angedocktem Hafen. Funkenregen von irgendwo, der Geruch von heißem Metall und Maschinenöl. Isa Korvin steht in der Mitte der Rampe, in einem Overall mit zu langen Ärmeln, und liest den Brief zweimal.`
+			`	"Kross", sagt sie. "Immer höflich, immer zu spät." Sie faltet das Blatt zusammen und steckt es in die Brusttasche. "Und er schickt dich? Ein Fremder, der keinem gehört. Schlau."`
+			`	Sie überweist dir <payment> und nickt zu einem Gang hinter dir. "Dann komm mit. Ich zeige dir, was wir gefunden haben. Und warum ich es nicht der Gilde gebe, nicht der Authority und nicht irgendwem, der nicht weiß, was es ist."`
+
+
+mission "FERRUM Akt2 [3 Das zweite Wrack]"
+	name "Graues Wrack bei SEBO-6"
+	description "Isa Korvin will beweisen, dass das graue Wrack im Gürtel von SEBO-6 zu denselben gehört wie die bei XAVANE-3 und in der Halde von MUME-6. Geh an Bord, nimm eine Probe und melde dich bei ihr auf <destination>. Bezahlung: <payment>."
+	source "SEBO-6 I-1"
+	destination "SEBO-6 I-1"
+	to offer
+		has "FERRUM Akt2 [2 Schlichtungsbrief]: done"
+	npc board
+		government "Derelict (Boardable)"
+		personality derelict mute marked
+		system "SEBO-6"
+		ship "Freighter (Derelict)" "Grauer Rumpf (Gürtel)"
+		on board
+			dialog `Das Wrack treibt zwischen Eisenbrocken im Gürtel, so ruhig, als hätte es die Felsen eingeladen. Innen sind die Wände glatt und warm, nicht kalt wie bei dem Wrack bei XAVANE-3. Du hörst den Takt schon, bevor du die Hand an die Wand legst: drei kurze, Pause, drei kurze.`
+			dialog `Dieses Wrack ist stärker. Du spürst den Takt im Zahnfleisch. In einer Wandnische liegt etwas, das aussieht wie ein erloschener Kristall, handtellergroß, halb durchsichtig. Du fasst ihn nicht an. Aber du merkst dir, wo er liegt.`
+	on offer
+		conversation
+			`Der Gang hinter der Rampe führt in einen Hangar, in dem ein Schlepper ein Frachtnetz hält. Isa Korvin bleibt davor stehen und zeigt in den Gürtel hinaus, auf einen Fleck, der kaum heller ist als der Hintergrund.`
+			`	"Da treibt es, seit sechs Wochen. Vier Mann haben versucht, es aufzuschneiden. Der Schneidbrenner ist durchgerutscht, als wäre es Wasser. Seitdem fasst es keiner mehr an." Sie sieht dich an. "Taddeo glaubt, es gehört zu denen bei XAVANE-3. Ich glaube es auch. Aber ich habe keinen Beweis, den ein Anwalt versteht. Du hast eine Probe von dem anderen, richtig?"`
+			choice
+				`	"Ich schaue mir deines an."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Isa Korvin will wissen, ob das graue Wrack im Gürtel von SEBO-6 zu den Funden der Gilde gehört. Du sollst an Bord gehen und eine Probe nehmen."
+	on complete
+		payment 30000
+		conversation
+			`Du legst die Probe aus dem Wrack neben die Probe aus XAVANE-3 auf Korvins Werkbank. Sie sind gleich: dasselbe Grau, dieselbe Maserung, derselbe Takt. Korvin schweigt lange und sagt dann nur: "Sie klopfen."`
+			`	"Ich habe einen Cousin, der für die Authority arbeitet", sagt sie. "Er hat mir geschrieben. Man hat einen Funkspruch vorbereitet. Alle grauen Wracks im Gebiet sollen als Staatseigentum eingezogen werden. Bis Ende der Woche muss jeder Fund gemeldet werden."`
+			`	Während sie spricht, springt über deinem Kopf der Stationsfunk an. Eine glatte Stimme, die du kennst: Amtsleiter Osk Dremmel.`
+			`	"... unterliegen alle grauen Fundstücke dem Sicherungsvorbehalt der KARDOX AUTHORITY. Eine Meldepflicht von sieben Tagen wird hiermit angeordnet. Wer Funde zurückhält, handelt gegen das öffentliche Interesse."`
+			`	Die Stimme verstummt. Korvin zieht den Overall zu und überweist dir <payment>. "Sieben Tage", sagt sie. "Und wir haben drei Wracks, drei Parteien, und keinen, dem ich traue. Du bist der Einzige, der bei allen war."`

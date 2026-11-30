@@ -1,0 +1,866 @@
+# FERRUM: KARDOX-Schiffe (GENERIERT von tools/ferrum_schiffe_bauen.py - nicht von Hand aendern).
+# Werte/Ausruestung = Vorlage (Original-Schiff), Bild/Hardpoints/Name/Text = FERRUM.
+
+ship "Tropfen"
+	sprite "ship/ferrum/tropfen"
+	"administrative cost" 1
+	attributes
+		category "Transport"
+		"cost" 850000
+		"shields" 2000
+		"hull" 400
+		"required crew" 1
+		"bunks" 12
+		"mass" 160
+		"drag" 3.9
+		"heat dissipation" .61
+		"fuel capacity" 800
+		"cargo space" 55
+		"outfit space" 220
+		"weapon capacity" 40
+		"engine capacity" 100
+		weapon
+			"blast radius" 16
+			"shield damage" 160
+			"hull damage" 80
+			"hit force" 240
+	outfits
+		"Energy Blaster" 2
+		"Anti-Missile Turret"
+		
+		"nGVF-CC Fuel Cell"
+		"LP036a Battery Pack"
+		"D14-RN Shield Generator"
+		"Small Radar Jammer"
+		"Ramscoop"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+		
+	explode "tiny explosion" 10
+	explode "small explosion" 20
+	explode "medium explosion" 15
+	leak "leak" 50 50
+	leak "flame" 60 80
+	"final explode" "final explosion small"
+	engine -6.3 40.5
+	engine 6.3 40.5
+	gun -4.6 -27.9 "Energy Blaster"
+	gun 4.6 -27.9 "Energy Blaster"
+	turret -6.7 0 "Anti-Missile Turret"
+	description `Kleiner Aufklärer der KARDOX. Schlank, sparsam und schneller als er aussieht: ein Tropfen, der sich durch jede Lücke schiebt.`
+
+ship "Mäander"
+	sprite "ship/ferrum/maeander"
+	"administrative cost" 1
+	attributes
+		category "Transport"
+		"cost" 1140000
+		"shields" 2200
+		"hull" 700
+		"required crew" 1
+		"bunks" 17
+		"mass" 200
+		"drag" 4.4
+		"heat dissipation" .67
+		"fuel capacity" 800
+		"cargo space" 40
+		"outfit space" 220
+		"weapon capacity" 50
+		"engine capacity" 110
+		weapon
+			"blast radius" 30
+			"shield damage" 300
+			"hull damage" 150
+			"hit force" 450
+	outfits
+		"Anti-Missile Turret" 2
+		
+		"nGVF-CC Fuel Cell"
+		"KP-6 Photovoltaic Array"
+		"LP036a Battery Pack"
+		"D14-RN Shield Generator"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+		
+	leak "leak" 60 50
+	explode "tiny explosion" 10
+	explode "small explosion" 20
+	explode "medium explosion" 15
+	"final explode" "final explosion small"
+	engine -7.5 44.6
+	engine 7.5 44.6
+	turret -8 0 "Anti-Missile Turret"
+	turret 8 0 "Anti-Missile Turret"
+	description `Erkundungsschiff mit Platz für Proben und Ausrüstung. Der Mäander folgt keiner geraden Linie, aber er kommt immer an.`
+
+ship "Rinnsal"
+	sprite "ship/ferrum/rinnsal"
+	"administrative cost" 1
+	attributes
+		category "Light Freighter"
+		"cost" 190000
+		"shields" 600
+		"hull" 1000
+		"required crew" 1
+		"bunks" 3
+		"mass" 80
+		"drag" 2.2
+		"heat dissipation" .77
+		"fuel capacity" 300
+		"cargo space" 50
+		"outfit space" 130
+		"weapon capacity" 20
+		"engine capacity" 40
+		weapon
+			"blast radius" 16
+			"shield damage" 160
+			"hull damage" 80
+			"hit force" 240
+	outfits
+		"Anti-Missile Turret"
+
+		"nGVF-BB Fuel Cell"
+		"LP036a Battery Pack"
+		"D14-RN Shield Generator"
+		
+		"X1700 Ion Thruster"
+		"X1200 Ion Steering"
+		"Hyperdrive"
+		
+	leak "leak" 60 50
+	explode "tiny explosion" 10
+	explode "small explosion" 10
+	engine -4.2 38.2
+	engine 4.2 38.2
+	turret -4.5 0 "Anti-Missile Turret"
+	description `Kleines Arbeitsschiff für Bergbau und Kurzstrecke. Billig, genügsam, und nach einem Tag im Asteroidenfeld riecht es nach heissem Staub.`
+
+ship "Strom"
+	sprite "ship/ferrum/strom"
+	"administrative cost" 1
+	attributes
+		category "Light Freighter"
+		"cost" 1430000
+		"shields" 2500
+		"hull" 3700
+		"required crew" 3
+		"bunks" 12
+		"mass" 490
+		"drag" 9.8
+		"heat dissipation" .43
+		"fuel capacity" 400
+		"cargo space" 130
+		"outfit space" 350
+		"weapon capacity" 140
+		"engine capacity" 80
+		weapon
+			"blast radius" 60
+			"shield damage" 600
+			"hull damage" 300
+			"hit force" 900
+	outfits
+		"Meteor Missile Pod" 2
+		"Meteor Missile" 14
+		"Quad Blaster Turret" 2
+		"Heavy Anti-Missile Turret" 2
+		
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		"Small Radar Jammer"
+		
+		"Greyhound Plasma Thruster"
+		"Impala Plasma Steering"
+		"Capybara Reverse Thruster"
+		"Hyperdrive"
+	leak "leak" 60 50
+	leak "flame" 50 80
+	leak "big leak" 90 30
+	explode "tiny explosion" 20
+	explode "small explosion" 35
+	explode "medium explosion" 20
+	explode "large explosion" 5
+	"final explode" "final explosion medium"
+	engine -12.2 120.6
+	engine 12.2 120.6
+	gun -8.9 -83.1
+	gun 8.9 -83.1
+	turret -13 -33.5 "Quad Blaster Turret"
+	turret 13 -33.5 "Heavy Anti-Missile Turret"
+	turret -13 60.3 "Heavy Anti-Missile Turret"
+	turret 13 60.3 "Quad Blaster Turret"
+	description `Mittlerer Frachter der KARDOX. Stetig und ruhig, wie sein Name: Er bringt, was geladen wurde, und fragt nicht nach dem Weg.`
+
+ship "Schleuse"
+	sprite "ship/ferrum/schleuse"
+	"administrative cost" 2
+	attributes
+		category "Heavy Freighter"
+		"cost" 2340000
+		"shields" 2900
+		"hull" 5200
+		"required crew" 3
+		"bunks" 12
+		"mass" 640
+		"drag" 10.7
+		"heat dissipation" .43
+		"fuel capacity" 400
+		"cargo space" 260
+		"outfit space" 350
+		"weapon capacity" 140
+		"engine capacity" 80
+		weapon
+			"blast radius" 80
+			"shield damage" 800
+			"hull damage" 400
+			"hit force" 1200
+	outfits
+		"Meteor Missile Pod" 2
+		"Meteor Missile" 59
+		"Meteor Missile Box" 3
+		"Quad Blaster Turret" 2
+		"Heavy Anti-Missile Turret" 2
+		
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		"Small Radar Jammer"
+		"Laser Rifle"
+		
+		"Greyhound Plasma Thruster"
+		"Impala Plasma Steering"
+		"Capybara Reverse Thruster"
+		"Hyperdrive"
+		
+	leak "leak" 60 50
+	leak "flame" 40 80
+	leak "big leak" 80 30
+	explode "tiny explosion" 10
+	explode "small explosion" 25
+	explode "medium explosion" 30
+	explode "large explosion" 15
+	"final explode" "final explosion medium"
+	engine -18.9 156.6
+	engine 18.9 156.6
+	gun -13.9 -107.9
+	gun 13.9 -107.9
+	turret -20.2 -43.5 "Quad Blaster Turret"
+	turret 20.2 -43.5 "Heavy Anti-Missile Turret"
+	turret -20.2 78.3 "Heavy Anti-Missile Turret"
+	turret 20.2 78.3 "Quad Blaster Turret"
+	description `Schwerer Industrieschiff-Rumpf mit großem Laderaum. Die Schleuse öffnet den Weg für Ladung, die sonst nirgends hindurchpasst.`
+
+ship "Gischt"
+	sprite "ship/ferrum/gischt"
+	"administrative cost" 1
+	attributes
+		category "Interceptor"
+		"cost" 225000
+		"shields" 1400
+		"hull" 300
+		"required crew" 1
+		"bunks" 3
+		"mass" 60
+		"drag" .95
+		"heat dissipation" .77
+		"fuel capacity" 300
+		"cargo space" 15
+		"outfit space" 130
+		"weapon capacity" 25
+		"engine capacity" 40
+		weapon
+			"blast radius" 16
+			"shield damage" 160
+			"hull damage" 80
+			"hit force" 240
+	outfits
+		"Beam Laser" 2
+		
+		"nGVF-BB Fuel Cell"
+		"LP036a Battery Pack"
+		"D14-RN Shield Generator"
+		
+		"Chipmunk Plasma Thruster"
+		"Chipmunk Plasma Steering"
+		"Hyperdrive"
+		
+	leak "flame" 60 80
+	explode "tiny explosion" 15
+	explode "small explosion" 5
+	engine -7.6 35.6
+	engine 7.6 35.6
+	gun -5.6 -24.5
+	gun 5.6 -24.5
+	gun -6.9 -21.7
+	gun 6.9 -21.7
+	description `Schneller Jäger der KARDOX. Wendig, leicht gepanzert und gefährlich im Schwarm: die erste Welle, die ein Gegner sieht.`
+
+ship "Welle"
+	sprite "ship/ferrum/welle"
+	"administrative cost" 2
+	attributes
+		category "Medium Warship"
+		"cost" 4400000
+		"shields" 6800
+		"hull" 800
+		"required crew" 8
+		"bunks" 32
+		"mass" 380
+		"drag" 4.9
+		"heat dissipation" .5
+		"fuel capacity" 500
+		"cargo space" 40
+		"outfit space" 420
+		"weapon capacity" 150
+		"engine capacity" 100
+		weapon
+			"blast radius" 80
+			"shield damage" 800
+			"hull damage" 400
+			"hit force" 1200
+	outfits
+		"Heavy Laser" 2
+		"Sidewinder Missile Launcher" 2
+		"Sidewinder Missile" 90
+		"Heavy Laser Turret"
+		"Anti-Missile Turret"
+		
+		"NT-200 Nucleovoltaic"
+		"KP-6 Photovoltaic Array"
+		"KP-6 Photovoltaic Panel" 2
+		"LP072a Battery Pack"
+		"D94-YV Shield Generator"
+		"Large Radar Jammer"
+		"Laser Rifle" 3
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+		
+	leak "leak" 40 50
+	leak "flame" 50 80
+	leak "big leak" 90 30
+	explode "tiny explosion" 18
+	explode "small explosion" 36
+	explode "medium explosion" 24
+	explode "large explosion" 8
+	"final explode" "final explosion medium"
+	engine -11.1 117
+	engine 11.1 117
+	gun -8.1 -80.6 "Heavy Laser"
+	gun 8.1 -80.6 "Heavy Laser"
+	gun -10 -71.5 "Sidewinder Missile Launcher"
+	gun 10 -71.5 "Sidewinder Missile Launcher"
+	turret -11.8 0 "Heavy Laser Turret"
+	turret 11.8 0 "Anti-Missile Turret"
+	description `Korvette der KARDOX. Gute Waffenplaetze für ihre Größe, hoher Schildwert und ein Rumpf, der Schläge eher ableitet als aushält.`
+
+ship "Brandung"
+	sprite "ship/ferrum/brandung"
+	"administrative cost" 3
+	attributes
+		category "Medium Warship"
+		"cost" 5200000
+		"shields" 8000
+		"hull" 2500
+		"required crew" 21
+		"bunks" 44
+		"mass" 710
+		"drag" 8.1
+		"heat dissipation" .46
+		"fuel capacity" 500
+		"cargo space" 35
+		"outfit space" 410
+		"weapon capacity" 170
+		"engine capacity" 100
+		weapon
+			"blast radius" 100
+			"shield damage" 1000
+			"hull damage" 500
+			"hit force" 1500
+	outfits
+		"Particle Cannon" 2
+		"Torpedo Launcher" 2
+		"Torpedo" 60
+		"Blaster Turret" 2
+		"Anti-Missile Turret"
+		
+		"NT-200 Nucleovoltaic"
+		"LP072a Battery Pack"
+		"LP036a Battery Pack"
+		"D41-HY Shield Generator"
+		"Large Radar Jammer"
+		"Laser Rifle" 5
+		"Fragmentation Grenades" 5
+		"Security Station"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"Hyperdrive"
+		
+	leak "leak" 40 50
+	leak "flame" 50 80
+	leak "big leak" 90 30
+	explode "tiny explosion" 18
+	explode "small explosion" 36
+	explode "medium explosion" 24
+	explode "large explosion" 8
+	"final explode" "final explosion medium"
+	engine -9.2 95.4
+	engine 9.2 95.4
+	gun -6.7 -65.7 "Particle Cannon"
+	gun 6.7 -65.7 "Particle Cannon"
+	gun -8.2 -58.3 "Torpedo Launcher"
+	gun 8.2 -58.3 "Torpedo Launcher"
+	turret -9.8 -26.5 "Anti-Missile Turret"
+	turret 9.8 -26.5 "Blaster Turret"
+	turret -9.8 47.7 "Blaster Turret"
+	description `Fregatte der KARDOX. Ausgewogen in Waffen, Schilden und Hülle: wer in die Brandung gerät, wird lange gegen sie anschwimmen.`
+
+ship "Sturmflut"
+	sprite "ship/ferrum/sturmflut"
+	"administrative cost" 5
+	attributes
+		category "Heavy Warship"
+		"cost" 9800000
+		"shields" 14400
+		"hull" 5000
+		"required crew" 43
+		"bunks" 64
+		"mass" 1515
+		"drag" 14.2
+		"heat dissipation" .3
+		"fuel capacity" 500
+		"cargo space" 80
+		"outfit space" 620
+		"weapon capacity" 240
+		"engine capacity" 120
+		weapon
+			"blast radius" 80
+			"shield damage" 800
+			"hull damage" 400
+			"hit force" 1200
+	outfits
+		"Particle Cannon" 4
+		"Quad Blaster Turret" 3
+		"Anti-Missile Turret"
+		
+		"Fusion Reactor"
+		"LP144a Battery Pack"
+		"D67-TM Shield Generator"
+		"Liquid Helium Cooler"
+		"Laser Rifle" 15
+		
+		"X3700 Ion Thruster"
+		"X4200 Ion Steering"
+		"Hyperdrive"
+		
+	leak "leak" 50 50
+	leak "flame" 30 80
+	leak "big leak" 60 30
+	explode "tiny explosion" 18
+	explode "small explosion" 36
+	explode "medium explosion" 24
+	explode "large explosion" 8
+	"final explode" "final explosion large"
+	engine -11.2 123.8
+	engine 11.2 123.8
+	gun -8.2 -85.2 "Particle Cannon"
+	gun 8.2 -85.2 "Particle Cannon"
+	gun -10.1 -75.6 "Particle Cannon"
+	gun 10.1 -75.6 "Particle Cannon"
+	turret -12 -34.4 "Quad Blaster Turret"
+	turret 12 -34.4 "Quad Blaster Turret"
+	turret -12 61.9 "Quad Blaster Turret"
+	turret 12 61.9 "Anti-Missile Turret"
+	description `Zerstörer der KARDOX. Schwer bewaffnet, mit tiefen Schilden und viel Hülle. Wenn die Sturmflut kommt, sucht man besser Schutz.`
+
+ship "Delta"
+	sprite "ship/ferrum/delta"
+	"administrative cost" 4
+	attributes
+		category "Heavy Freighter"
+		"cost" 9200000
+		"shields" 3500
+		"hull" 8000
+		"required crew" 6
+		"bunks" 18
+		"mass" 1525
+		"drag" 21.1
+		"heat dissipation" .4
+		"fuel capacity" 600
+		"cargo space" 550
+		"outfit space" 410
+		"weapon capacity" 180
+		"engine capacity" 85
+		weapon
+			"blast radius" 120
+			"shield damage" 1200
+			"hull damage" 600
+			"hit force" 1800
+	outfits
+		"Sidewinder Missile Launcher"
+		"Sidewinder Missile" 45
+		"Laser Turret" 3
+		"Heavy Anti-Missile Turret" 2
+		
+		"RT-I Radiothermal"
+		"LP144a Battery Pack"
+		"D23-QP Shield Generator"
+		"Laser Rifle"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"X1100 Ion Reverse Thruster"
+		"Scram Drive"
+		
+	leak "leak" 40 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "small explosion" 15
+	explode "medium explosion" 25
+	explode "large explosion" 35
+	explode "huge explosion" 20
+	"final explode" "final explosion large"
+	engine -15.1 191.2
+	engine 15.1 191.2
+	gun -11.1 -131.8 "Sidewinder Missile Launcher"
+	gun 11.1 -131.8
+	turret -16.2 -53.1 "Laser Turret"
+	turret 16.2 -53.1 "Heavy Anti-Missile Turret"
+	turret -16.2 21.2 "Laser Turret"
+	turret 16.2 21.2 "Heavy Anti-Missile Turret"
+	turret -16.2 95.6 "Laser Turret"
+	description `Großer Frachter für Massengut. Das Delta nimmt, was alle Flüsse bringen, und sammelt es an einem Ort.`
+
+ship "Springflut"
+	sprite "ship/ferrum/springflut"
+	"administrative cost" 4
+	attributes
+		category "Heavy Freighter"
+		"cost" 11100000
+		"shields" 4000
+		"hull" 7600
+		"required crew" 12
+		"bunks" 21
+		"mass" 1510
+		"drag" 16.8
+		"heat dissipation" .27
+		"fuel capacity" 900
+		"cargo space" 640
+		"outfit space" 410
+		"weapon capacity" 180
+		"engine capacity" 85
+		weapon
+			"blast radius" 120
+			"shield damage" 1200
+			"hull damage" 600
+			"hit force" 1800
+	outfits
+		"Sidewinder Missile Launcher"
+		"Sidewinder Missile" 45
+		"Laser Turret" 3
+		"Heavy Anti-Missile Turret" 2
+		
+		"RT-I Radiothermal"
+		"LP144a Battery Pack"
+		"D23-QP Shield Generator"
+		"Laser Rifle"
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"X1100 Ion Reverse Thruster"
+		"Scram Drive"
+		
+	leak "leak" 40 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "small explosion" 15
+	explode "medium explosion" 25
+	explode "large explosion" 35
+	explode "huge explosion" 20
+	"final explode" "final explosion large"
+	engine -17.7 194
+	engine 17.7 194
+	gun -13 -133.6 "Sidewinder Missile Launcher"
+	gun 13 -133.6
+	turret -18.9 -53.9 "Laser Turret"
+	turret 18.9 -53.9 "Heavy Anti-Missile Turret"
+	turret -18.9 21.5 "Laser Turret"
+	turret 18.9 21.5 "Heavy Anti-Missile Turret"
+	turret -18.9 97 "Laser Turret"
+	description `Schwerer Frachter mit großem Frachtraum. Die Springflut kommt selten, aber mit allem auf einmal.`
+
+ship "Arche"
+	sprite "ship/ferrum/arche"
+	"administrative cost" 4
+	attributes
+		category "Heavy Freighter"
+		"cost" 10800000
+		"shields" 7600
+		"hull" 6300
+		"required crew" 12
+		"bunks" 30
+		"mass" 1120
+		"drag" 14.6
+		"heat dissipation" .26
+		"fuel capacity" 600
+		"cargo space" 490
+		"outfit space" 510
+		"weapon capacity" 280
+		"engine capacity" 90
+		weapon
+			"blast radius" 140
+			"shield damage" 1400
+			"hull damage" 700
+			"hit force" 2100
+	outfits
+		"Heavy Laser Turret" 4
+		"Heavy Anti-Missile Turret" 2
+		
+		"NT-200 Nucleovoltaic"
+		"LP144a Battery Pack"
+		"D41-HY Shield Generator"
+		"Small Radar Jammer"
+		"Laser Rifle" 3
+		
+		"X3700 Ion Thruster"
+		"X3200 Ion Steering"
+		"X1100 Ion Reverse Thruster" 2
+		"Scram Drive"
+		
+	leak "leak" 30 50
+	leak "flame" 30 80
+	leak "big leak" 50 30
+	explode "small explosion" 15
+	explode "medium explosion" 25
+	explode "large explosion" 35
+	explode "huge explosion" 20
+	"final explode" "final explosion large"
+	engine -11.8 146.2
+	engine -4 146.2
+	engine 3.9 146.2
+	engine 11.8 146.2
+	gun -8.7 -100.8
+	gun 8.7 -100.8
+	turret -12.6 -40.6 "Heavy Laser Turret"
+	turret 12.6 -40.6 "Heavy Anti-Missile Turret"
+	turret -12.6 16.2 "Heavy Laser Turret"
+	turret 12.6 16.2 "Heavy Laser Turret"
+	turret -12.6 73.1 "Heavy Anti-Missile Turret"
+	turret 12.6 73.1 "Heavy Laser Turret"
+	description `Riesiger Transporter der KARDOX. Die Arche trägt Ladung, Besatzung und Hoffnung, und braucht dafür mehr Platz als jedes andere Schiff.`
+
+ship "Katarakt"
+	sprite "ship/ferrum/katarakt"
+	"administrative cost" 2
+	attributes
+		category "Heavy Freighter"
+		"cost" 3260000
+		"shields" 3300
+		"hull" 6700
+		"required crew" 3
+		"bunks" 12
+		"mass" 790
+		"drag" 11.6
+		"heat dissipation" .43
+		"fuel capacity" 400
+		"cargo space" 390
+		"outfit space" 350
+		"weapon capacity" 140
+		"engine capacity" 80
+		weapon
+			"blast radius" 100
+			"shield damage" 1000
+			"hull damage" 500
+			"hit force" 1500
+	outfits
+		"Meteor Missile Pod" 2
+		"Meteor Missile" 59
+		"Meteor Missile Box" 3
+		"Quad Blaster Turret" 2
+		"Heavy Anti-Missile Turret" 2
+		
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D23-QP Shield Generator"
+		"Small Radar Jammer"
+		"Laser Rifle"
+		
+		"Greyhound Plasma Thruster"
+		"Impala Plasma Steering"
+		"Capybara Reverse Thruster"
+		"Hyperdrive"
+	leak "leak" 50 50
+	leak "flame" 40 80
+	leak "big leak" 80 30
+	explode "small explosion" 15
+	explode "medium explosion" 30
+	explode "large explosion" 20
+	explode "huge explosion" 5
+	"final explode" "final explosion large"
+	engine -16.1 192.2
+	engine 16.1 192.2
+	gun -11.8 -132.4
+	gun 11.8 -132.4
+	turret -17.1 -53.4 "Quad Blaster Turret"
+	turret 17.1 -53.4 "Heavy Anti-Missile Turret"
+	turret -17.1 96.1 "Heavy Anti-Missile Turret"
+	turret 17.1 96.1 "Quad Blaster Turret"
+	description `Schwerer Bergbauer. Wie ein Katarakt stürzt er sich in Felder, die kleinere Schiffe meiden, und kommt voll beladen wieder heraus.`
+
+ship "Sturzbach"
+	sprite "ship/ferrum/sturzbach"
+	"administrative cost" 6
+	attributes
+		category "Heavy Warship"
+		"cost" 11900000
+		"shields" 18100
+		"hull" 7300
+		"required crew" 84
+		"bunks" 147
+		"mass" 1840
+		"drag" 18.7
+		"heat dissipation" .36
+		"fuel capacity" 600
+		"cargo space" 100
+		"outfit space" 790
+		"weapon capacity" 360
+		"engine capacity" 190
+		weapon
+			"blast radius" 260
+			"shield damage" 2600
+			"hull damage" 1300
+			"hit force" 3900
+	outfits
+		"Torpedo Launcher" 4
+		"Torpedo" 120
+		"Plasma Turret" 3
+		"Heavy Anti-Missile Turret" 2
+		
+		"Breeder Reactor"
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator"
+		"Small Radar Jammer"
+		"Liquid Helium Cooler"
+		"Tactical Scanner"
+		"Laser Rifle" 25
+		
+		"Orca Plasma Thruster"
+		"Orca Plasma Steering"
+		"Hyperdrive"
+		
+	leak "leak" 40 50
+	leak "flame" 20 80
+	leak "big leak" 80 30
+	explode "tiny explosion" 50
+	explode "small explosion" 50
+	explode "medium explosion" 50
+	explode "large explosion" 50
+	explode "huge explosion" 20
+	"final explode" "final explosion large"
+	engine -17.4 182.2
+	engine 17.4 182.2
+	gun -12.8 -125.5 "Torpedo Launcher"
+	gun 12.8 -125.5 "Torpedo Launcher"
+	gun -15.7 -111.4 "Torpedo Launcher"
+	gun 15.7 -111.4 "Torpedo Launcher"
+	turret -18.6 -50.6 "Plasma Turret"
+	turret 18.6 -50.6 "Heavy Anti-Missile Turret"
+	turret -18.6 20.2 "Heavy Anti-Missile Turret"
+	turret 18.6 20.2 "Plasma Turret"
+	turret -18.6 91.1 "Plasma Turret"
+	description `Großes Kampfschiff der KARDOX. Der Sturzbach reisst alles mit, was ihm im Weg steht. Teuer, schwer und kaum aufzuhalten.`
+
+ship "Mahlstrom"
+	sprite "ship/ferrum/mahlstrom"
+	"administrative cost" 4
+	attributes
+		category "Utility"
+		"cost" 18800000
+		"shields" 6200
+		"hull" 7400
+		"required crew" 18
+		"bunks" 30
+		"mass" 1361
+		"drag" 18.5
+		"heat dissipation" .21
+		"fuel capacity" 1000
+		"cargo space" 400
+		"outfit space" 536
+		"weapon capacity" 294
+		"engine capacity" 114
+		"scan interference" 2
+		weapon
+			"blast radius" 136
+			"shield damage" 1360
+			"hull damage" 680
+			"hit force" 2040
+	outfits
+		"Sidewinder Missile Launcher" 2
+		"Sidewinder Missile" 90
+		"Proton Turret" 2
+		"Quad Blaster Turret" 2
+		"Anti-Missile Turret" 4
+		
+		"Fission Reactor"
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator"
+		"Large Radar Jammer"
+		"Cooling Ducts"
+		"Catalytic Ramscoop"
+		"Laser Rifle" 18
+		
+		"Volcano Afterburner" 2
+		"AR120 Reverse Thruster"
+		"A370 Atomic Thruster"
+		"A375 Atomic Steering"
+		"Scram Drive"
+		
+	leak "leak" 40 50
+	leak "flame" 40 80
+	leak "big leak" 50 30
+	explode "small explosion" 15
+	explode "medium explosion" 20
+	explode "large explosion" 40
+	explode "huge explosion" 20
+	"final explode" "final explosion large"
+	engine -15.1 146.2
+	engine -9.1 146.2
+	engine -3 146.2
+	engine 3 146.2
+	engine 9.1 146.2
+	engine 15.1 146.2
+	gun -11.1 -100.8
+	gun 11.1 -100.8
+	turret -16.2 -40.6 "Anti-Missile Turret"
+	turret 16.2 -40.6 "Anti-Missile Turret"
+	turret -16.2 -2.7 "Quad Blaster Turret"
+	turret 16.2 -2.7 "Quad Blaster Turret"
+	turret -16.2 35.2 "Proton Turret"
+	turret 16.2 35.2 "Proton Turret"
+	turret -16.2 73.1 "Anti-Missile Turret"
+	turret 16.2 73.1 "Anti-Missile Turret"
+	description `Das Flaggschiff der KARDOX. Wo der Mahlstrom auftaucht, ordnen sich alle anderen Schiffe um ihn herum.`
+
+shipyard "Kardox Werft"
+	"Tropfen"
+	"Mäander"
+	"Rinnsal"
+	"Strom"
+	"Schleuse"
+	"Gischt"
+	"Welle"
+	"Brandung"
+	"Sturmflut"
+	"Delta"
+	"Springflut"
+	"Arche"
+	"Katarakt"
+	"Sturzbach"
+	"Mahlstrom"

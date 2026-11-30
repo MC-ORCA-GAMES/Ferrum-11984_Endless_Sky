@@ -1,6 +1,6 @@
 # FERRUM: Flotten der Fraktionen (Platzhalter-Vorschlag: Schiffe und Namenslisten vom Original, bis es eigene gibt).
 # Welche Flotte in welchem System auftaucht, steht in "ferrum systeme.txt" (generiert aus tools/ferrum_import.py, Tabelle FLEETS).
-# Schiffe stammen aus dem Original (Republic Logistics, Small Southern Merchants/Pirates, Large Southern Pirates).
+# KARDOX Patrouille fliegt eigene KARDOX-Schiffe (ferrum schiffe.txt); alle anderen Flotten: Schiffe vom Original (Republic Logistics, Small Southern Merchants/Pirates, Large Southern Pirates).
 
 fleet "FERRUM Kardox Patrouille"
 	government "KARDOX AUTHORITY"
@@ -8,13 +8,13 @@ fleet "FERRUM Kardox Patrouille"
 	personality
 		heroic
 	variant 6
-		"Gunboat"
+		"Welle"
 	variant 3
-		"Gunboat" 2
+		"Welle" 2
 	variant 2
-		"Frigate"
+		"Brandung"
 	variant 1
-		"Cruiser"
+		"Sturmflut"
 
 fleet "FERRUM Direktorat Patrouille"
 	government "SECURITY DIRECTORATE"

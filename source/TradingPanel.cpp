@@ -27,6 +27,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "Interface.h"
 #include "MapDetailPanel.h"
 #include "Messages.h"
+#include "OreMarket.h"
 #include "Outfit.h"
 #include "Planet.h"
 #include "PlayerInfo.h"
@@ -370,11 +371,15 @@ void TradingPanel::SellOutfitsOrMinables(bool sellMinables)
 	{
 		if(!count || sellMinables != static_cast<bool>(outfit->GetPrecise("minable")))
 			continue;
-		int64_t value = player.FleetDepreciation().Value(outfit, day, count);
+		// Erz und Barren: Marktpreis dieses Systems (OreMarket), nicht in den Bestand der Station.
+		const bool traded = OreMarket::IsTraded(outfit);
+		int64_t value = traded ? OreMarket::Value(&system, outfit, day, count)
+			: player.FleetDepreciation().Value(outfit, day, count);
 		profit += value;
 		tonsSold += static_cast<int>(count * outfit->Mass());
 
-		player.AddStock(outfit, count);
+		if(!traded)
+			player.AddStock(outfit, count);
 		player.Accounts().AddCredits(value);
 		player.Cargo().Remove(outfit, count);
 	}
@@ -398,7 +403,8 @@ string TradingPanel::OutfitSalesMessage(bool sellMinables) const
 			continue;
 		if(!count)
 			continue;
-		int64_t value = player.FleetDepreciation().Value(outfit, day, count);
+		int64_t value = OreMarket::IsTraded(outfit) ? OreMarket::Value(&system, outfit, day, count)
+			: player.FleetDepreciation().Value(outfit, day, count);
 		profit += value;
 		tonsSold += static_cast<int>(count * outfit->Mass());
 		// Store a description of the count & item, followed by its value.

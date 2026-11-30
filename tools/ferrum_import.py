@@ -155,7 +155,7 @@ def musik_planet(name, station):
 
 
 # --- LAEDEN (30.11.): Werften/Ausruester je Station nach Abstand zum Start "d" (0-5) ---
-# PLATZHALTER-VORSCHLAG mit Original-Sortimenten (data/human/sales.txt), bis die FERRUM-Schiffsbaeume (KASKADA, NYXARA ...) da sind.
+# PLATZHALTER-VORSCHLAG mit Original-Sortimenten (data/human/sales.txt), bis die FERRUM-Schiffsbaeume (KARDOX, NYXARA ...) da sind.
 # Stufe = d (0 = Start, 4 = alles Bessere), Ausruester der Region RESEARCH COLLECTIVE eine Stufe besser.
 SHIP_YARDS_NEU = {   # neu freigeschaltete Werften je Stufe
     0: ["Basic Ships"],
@@ -174,6 +174,13 @@ OUTFITS_NEU = {
     4: ["Deep Sky Advanced", "Lovelace Advanced", "Delta V Advanced"],
 }
 SHOP_START_STUFE = {"TRIVAR": 0}      # Startsystem bleibt Stufe 0 (nur Einsteigerware)
+
+
+def hat_raffinerie(gov, d, system_name=None):
+    """Bergbau-Stationen (INDEPENDENT MINERS / SALVAGE GUILD ab Stufe 1) haben den Laden "FERRUM Bergbau" und eine
+    Erzhalle (Lager + Raffinerie, source/ErzhallePanel.cpp): Planeten-Attribut "refinery"."""
+    st = SHOP_START_STUFE.get(system_name, min(max(int(d), 0), 4))
+    return gov in ("INDEPENDENT MINERS", "SALVAGE GUILD") and st >= 1
 
 
 def shop_lines(name, gov, d, system_name=None):
@@ -197,7 +204,7 @@ def shop_lines(name, gov, d, system_name=None):
         outs += r.sample(pool, 1 if t < ost and len(pool) > 1 else (2 if len(pool) > 1 else 1))
     if gov == "PIRATE CLANS" and st >= 2:
         outs.append("Pirate Basics")
-    if gov in ("INDEPENDENT MINERS", "SALVAGE GUILD") and st >= 1:
+    if hat_raffinerie(gov, d, system_name):
         outs.append("FERRUM Bergbau")      # Mining-Ausruester (data/ferrum/ferrum laeden.txt)
     return "\n".join([f"\tshipyard {q(y)}" for y in yards] + [f"\toutfitter {q(o)}" for o in outs])
 
@@ -210,10 +217,13 @@ def planet_block(name, art, landscape, station, special=None, ctx=None, shop=Non
     desc = [f"\tdescription `{p.lstrip(chr(9))}`".replace("`", "`\t", 1) for p in paras]
     txt = []
     if station:
-        txt.append(f"planet {q(name)}\n\tattributes station ferrum\n\tlandscape land/station25")
+        attrs = "station ferrum" + (" refinery" if shop and hat_raffinerie(*shop) else "")
+        txt.append(f"planet {q(name)}\n\tattributes {attrs}\n\tlandscape land/station25")
         txt.extend(desc)
         txt.append(f"\tspaceport `{port}`")
         txt.append(shop_lines(name, *shop) if shop else '\tshipyard "Basic Ships"\n\toutfitter "Basic Outfits"')
+        if name.endswith(" III-1"):   # Knotenpunkt (TRIVAR): Kardox Werft = KARDOX-Schiffe (data/ferrum/ferrum schiffe.txt)
+            txt.append('\tshipyard "Kardox Werft"')
     else:
         txt.append(f"planet {q(name)}\n\tattributes ferrum\n\tlandscape {landscape}")
         txt.extend(desc)

@@ -1,0 +1,171 @@
+# FERRUM Erzhalle: Barren der Raffinerie (Mining Schritt 3). ERZEUGT von tools/ferrum_erz_bauen.py, nicht von Hand aendern.
+# Erz -> Barren nur ueber den Namen: Erz "X" wird zu Outfit "X Bar". Bilder und Flottsam-Sprites sind die des Erzes.
+# "minable" macht den Barren zur Sonderware: Er laesst sich im Handelsfenster wie Erz verkaufen (Taste N).
+
+outfit "Aluminum Bar"
+	"display name" "Aluminiumbarren"
+	plural "Aluminiumbarren"
+	category "Minerals"
+	cost 4320
+	thumbnail "outfit/harvested aluminum"
+	"flotsam sprite" "effect/flotsam aluminum"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Copper Bar"
+	"display name" "Kupferbarren"
+	plural "Kupferbarren"
+	category "Minerals"
+	cost 7200
+	thumbnail "outfit/harvested copper"
+	"flotsam sprite" "effect/flotsam copper"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Gold Bar"
+	"display name" "Goldbarren"
+	plural "Goldbarren"
+	category "Minerals"
+	cost 19200
+	thumbnail "outfit/harvested gold"
+	"flotsam sprite" "effect/flotsam gold"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Iron Bar"
+	"display name" "Eisenbarren"
+	plural "Eisenbarren"
+	category "Minerals"
+	cost 2880
+	thumbnail "outfit/harvested iron"
+	"flotsam sprite" "effect/flotsam iron"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Lead Bar"
+	"display name" "Bleibarren"
+	plural "Bleibarren"
+	category "Minerals"
+	cost 2160
+	thumbnail "outfit/harvested lead"
+	"flotsam sprite" "effect/flotsam lead"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Neodymium Bar"
+	"display name" "Neodymbarren"
+	plural "Neodymbarren"
+	category "Minerals"
+	cost 9120
+	thumbnail "outfit/harvested neodymium"
+	"flotsam sprite" "effect/flotsam neodymium"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Platinum Bar"
+	"display name" "Platinbarren"
+	plural "Platinbarren"
+	category "Minerals"
+	cost 24000
+	thumbnail "outfit/harvested platinum"
+	"flotsam sprite" "effect/flotsam platinum"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Silicon Bar"
+	"display name" "Siliziumbarren"
+	plural "Siliziumbarren"
+	category "Minerals"
+	cost 960
+	thumbnail "outfit/harvested silicon"
+	"flotsam sprite" "effect/flotsam silicon"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Silver Bar"
+	"display name" "Silberbarren"
+	plural "Silberbarren"
+	category "Minerals"
+	cost 14400
+	thumbnail "outfit/harvested silver"
+	"flotsam sprite" "effect/flotsam silver"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Titanium Bar"
+	"display name" "Titanbarren"
+	plural "Titanbarren"
+	category "Minerals"
+	cost 6000
+	thumbnail "outfit/harvested titanium"
+	"flotsam sprite" "effect/flotsam titanium"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Tungsten Bar"
+	"display name" "Wolframbarren"
+	plural "Wolframbarren"
+	category "Minerals"
+	cost 10800
+	thumbnail "outfit/harvested tungsten"
+	"flotsam sprite" "effect/flotsam tungsten"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`
+
+outfit "Uranium Bar"
+	"display name" "Uranbarren"
+	plural "Uranbarren"
+	category "Minerals"
+	cost 12000
+	thumbnail "outfit/harvested uranium"
+	"flotsam sprite" "effect/flotsam uranium"
+	"mass" 1
+	"uninstallable"
+	"minable"
+	"ore per bar" 2
+	"refining fee percent" 5
+	description `Aus 2 Tonnen Erz in der Raffinerie gegossen: dichter, handlicher und mehr wert als das Rohmaterial. Barren nehmen nur halb so viel Frachtraum ein und lassen sich überall verkaufen, wo Erz gehandelt wird.`

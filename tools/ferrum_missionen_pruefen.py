@@ -333,7 +333,7 @@ info = []
 def main():
     dateien = [Path(a) for a in sys.argv[1:]] or sorted(p for p in FERRUM.glob("*.txt")
                                                           if p.name in ("ferrum einstieg.txt", "ferrum auftraege.txt")
-                                                          or "mission" in p.name or "einstieg" in p.name)
+                                                          or "mission" in p.name or "einstieg" in p.name or p.name.startswith("ferrum akt"))
     w = welt()
     gesamt = 0
     for d in dateien:

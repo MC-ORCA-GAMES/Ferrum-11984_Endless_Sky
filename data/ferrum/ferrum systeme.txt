@@ -36112,7 +36112,7 @@ planet "VOJOTA I"
 	music "ferrum/feierabend"
 
 planet "VOJOTA I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei VOJOTA I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Der AMBOSS-GÜRTEL lebt von Stahl und Schweiß. Wer hier arbeitet, hat Hände wie Schmiedezangen.`
@@ -36145,7 +36145,7 @@ planet "RIJIFU I"
 	music "ferrum/stahlhall"
 
 planet "RIJIFU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station RIJIFU I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Ein blauer Riese beherrscht den Himmel; wer ohne Filter hineinsieht, bereut es.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Im AMBOSS-GÜRTEL hört man das Hämmern der Werften noch im Funk: Metall wird gegossen, geschnitten und wieder zusammengesetzt.`
@@ -36318,7 +36318,7 @@ planet "JIBU-9 I"
 	music "ferrum/stahlhall"
 
 planet "JIBU-9 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	JIBU-9 I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Das Licht des heißen Sterns macht jede Kante scharf und jeden Schatten schwarz.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Der AMBOSS-GÜRTEL lebt von Stahl und Schweiß. Wer hier arbeitet, hat Hände wie Schmiedezangen.`
@@ -36342,7 +36342,7 @@ planet "LESA I"
 	music "ferrum/morgenschicht"
 
 planet "LESA I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	LESA I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Ein orangefarbener Stern hängt tief am Himmel und färbt alles in Kupfer.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Die GLUTBANK brennt sich in jede Erinnerung. Wer sie verlässt, nimmt ihre Hitze noch Wochen mit.`
@@ -36508,7 +36508,7 @@ planet "ZUDIJU I"
 	music "ferrum/atriumlicht"
 
 planet "ZUDIJU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	ZUDIJU I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Ein matter roter Zwerg schwelt am Himmel, mehr Glut als Sonne.`
 	description `	Die Werkstätten der SALVAGE GUILD füllen ganze Ringe der Station. Funken, Lärm und das Knirschen von Schweißbrennern gehören zum Alltag. Im ROSTSAUM hängt der Geruch von altem Eisen in jeder Schleuse. Nichts ist neu, vieles ist geflickt.`
@@ -36535,7 +36535,7 @@ planet "VEJIGE I"
 	music "ferrum/feierabend"
 
 planet "VEJIGE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	VEJIGE I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Das Licht eines gelben Sterns fällt schräg über die Landefelder und wärmt die Metallwände.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Im AMBOSS-GÜRTEL hört man das Hämmern der Werften noch im Funk: Metall wird gegossen, geschnitten und wieder zusammengesetzt.`
@@ -36568,7 +36568,7 @@ planet "NORUNU-2 I"
 	music "ferrum/atriumlicht"
 
 planet "NORUNU-2 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei NORUNU-2 I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Das Licht des heißen Sterns macht jede Kante scharf und jeden Schatten schwarz.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -36624,7 +36624,7 @@ planet "HOLEKU-9 I"
 	music "ferrum/stahlhall"
 
 planet "HOLEKU-9 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	HOLEKU-9 I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -36679,7 +36679,7 @@ planet "VUTI-2 I"
 	music "ferrum/ruhedeck"
 
 planet "VUTI-2 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station VUTI-2 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -36742,7 +36742,7 @@ planet "KEBOVO-5 I"
 	music "ferrum/stahlhall"
 
 planet "KEBOVO-5 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	KEBOVO-5 I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Das Licht ist warm und rötlich, wie Glut hinter einer Scheibe.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Der AMBOSS-GÜRTEL lebt von Stahl und Schweiß. Wer hier arbeitet, hat Hände wie Schmiedezangen.`
@@ -36766,7 +36766,7 @@ planet "NIMA I"
 	music "ferrum/stahlhall"
 
 planet "NIMA I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	NIMA I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -36820,7 +36820,7 @@ planet "ZONIVA-1 I"
 	music "ferrum/feierabend"
 
 planet "ZONIVA-1 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	ZONIVA-1 I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Im ROSTSAUM hängt der Geruch von altem Eisen in jeder Schleuse. Nichts ist neu, vieles ist geflickt.`
@@ -36937,7 +36937,7 @@ planet "DULEFI-7 I"
 	music "ferrum/feierabend"
 
 planet "DULEFI-7 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station DULEFI-7 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Die gelbe Sonne des Systems wirkt beinahe vertraut.`
 	description `	Die SALVAGE GUILD betreibt die Station als schwimmenden Schrottplatz. In den Dockhallen hängen Teile von Hunderten Schiffen. Der STERNENFRIEDHOF erzählt von Schiffen, die nie zurückgekehrt sind. Die SALVAGE GUILD erzählt von dem, was sie darin gefunden hat.`
@@ -37011,7 +37011,7 @@ planet "LENAKE I"
 	music "ferrum/stahlhall"
 
 planet "LENAKE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station LENAKE I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -37049,7 +37049,7 @@ planet "RILUDU I"
 	music "ferrum/feierabend"
 
 planet "RILUDU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station RILUDU I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -37252,7 +37252,7 @@ planet "BAXUDO-1 I"
 	music "ferrum/ruhedeck"
 
 planet "BAXUDO-1 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei BAXUDO-1 I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Der Stern des Systems ist heiß und blauweiß, sein Licht wirft harte Schatten.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Die GLUTBANK brennt sich in jede Erinnerung. Wer sie verlässt, nimmt ihre Hitze noch Wochen mit.`
@@ -37299,7 +37299,7 @@ planet "FIZEJO I"
 	music "ferrum/atriumlicht"
 
 planet "FIZEJO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	FIZEJO I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Das Licht des roten Zwergs ist trüb, und die Tage fühlen sich lang an.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -37328,7 +37328,7 @@ planet "FOZIXE I"
 	music "ferrum/stahlhall"
 
 planet "FOZIXE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	FOZIXE I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Die gelbe Sonne des Systems wirkt beinahe vertraut.`
 	description `	Die SALVAGE GUILD betreibt die Station als schwimmenden Schrottplatz. In den Dockhallen hängen Teile von Hunderten Schiffen. Der ROSTSAUM erinnert an eine Naht, die mehrfach aufgerissen und jedes Mal anders zugenäht wurde.`
@@ -37403,7 +37403,7 @@ planet "ZOVOHU-7 I"
 	music "ferrum/atriumlicht"
 
 planet "ZOVOHU-7 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei ZOVOHU-7 I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Ein bläulicher Stern steht grell am Himmel und taucht alles in kaltes Licht.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. In der GLUTBANK sind die Tage lang und die Nächte kurz. Die Kühlanlagen laufen immer an der Grenze.`
@@ -37537,7 +37537,7 @@ planet "KILU I"
 	music "ferrum/ruhedeck"
 
 planet "KILU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	KILU I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Die Werkstätten der SALVAGE GUILD füllen ganze Ringe der Station. Funken, Lärm und das Knirschen von Schweißbrennern gehören zum Alltag. Der ROSTSAUM ist der ausgefranste Rand der besiedelten Welt. Hier wird repariert, was anderswo längst ersetzt wurde.`
@@ -37575,7 +37575,7 @@ planet "BAGULU I"
 	music "ferrum/ruhedeck"
 
 planet "BAGULU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	BAGULU I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Die gelbe Sonne des Systems wirkt beinahe vertraut.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -37650,7 +37650,7 @@ planet "NEDI-7 I"
 	music "ferrum/feierabend"
 
 planet "NEDI-7 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	NEDI-7 I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Im ROSTSAUM hängt der Geruch von altem Eisen in jeder Schleuse. Nichts ist neu, vieles ist geflickt.`
@@ -37679,7 +37679,7 @@ planet "XEFEFA-5 I"
 	music "ferrum/atriumlicht"
 
 planet "XEFEFA-5 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	XEFEFA-5 I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Die SALVAGE GUILD betreibt die Station als schwimmenden Schrottplatz. In den Dockhallen hängen Teile von Hunderten Schiffen. Der ROSTSAUM ist der ausgefranste Rand der besiedelten Welt. Hier wird repariert, was anderswo längst ersetzt wurde.`
@@ -38024,7 +38024,7 @@ planet "BABO-5 I"
 	music "ferrum/stahlhall"
 
 planet "BABO-5 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei BABO-5 I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Die gelbe Sonne des Systems wirkt beinahe vertraut.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die GLUTBANK glüht im Licht heißer Sterne. Die Schiffe hier sind vom Schweiß der Triebwerke gezeichnet.`
@@ -38078,7 +38078,7 @@ planet "SITU-8 I"
 	music "ferrum/ruhedeck"
 
 planet "SITU-8 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	SITU-8 I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Ein bläulicher Stern steht grell am Himmel und taucht alles in kaltes Licht.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Im AMBOSS-GÜRTEL hört man das Hämmern der Werften noch im Funk: Metall wird gegossen, geschnitten und wieder zusammengesetzt.`
@@ -38120,7 +38120,7 @@ planet "ZESIBO-5 I"
 	music "ferrum/feierabend"
 
 planet "ZESIBO-5 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station ZESIBO-5 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Das Licht des heißen Sterns macht jede Kante scharf und jeden Schatten schwarz.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -38167,7 +38167,7 @@ planet "SAFI I"
 	music "ferrum/ruhedeck"
 
 planet "SAFI I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei SAFI I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Ein orangefarbener Stern hängt tief am Himmel und färbt alles in Kupfer.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der GLUTBANK sind die Tage lang und die Nächte kurz. Die Kühlanlagen laufen immer an der Grenze.`
@@ -38259,7 +38259,7 @@ planet "DAGI-5 I"
 	music "ferrum/atriumlicht"
 
 planet "DAGI-5 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei DAGI-5 I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Ein bläulicher Stern steht grell am Himmel und taucht alles in kaltes Licht.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Der ROSTSAUM erinnert an eine Naht, die mehrfach aufgerissen und jedes Mal anders zugenäht wurde.`
@@ -38329,7 +38329,7 @@ planet "GEVOHE I"
 	music "ferrum/stahlhall"
 
 planet "GEVOHE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei GEVOHE I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Der AMBOSS-GÜRTEL lebt von Stahl und Schweiß. Wer hier arbeitet, hat Hände wie Schmiedezangen.`
@@ -38521,7 +38521,7 @@ planet "HIVU-9 I"
 	music "ferrum/feierabend"
 
 planet "HIVU-9 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station HIVU-9 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Der gelblich weiße Stern spendet ein klares, nüchternes Licht.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die KUPFERDRIFT ist ein stilles Revier. Kupfer klingt hier nach Geld, nach Kabeln und nach langen Reisen.`
@@ -38604,7 +38604,7 @@ planet "BAHUZO I"
 	music "ferrum/atriumlicht"
 
 planet "BAHUZO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei BAHUZO I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Das Licht ist warm und rötlich, wie Glut hinter einer Scheibe.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. In der GLUTBANK sind die Tage lang und die Nächte kurz. Die Kühlanlagen laufen immer an der Grenze.`
@@ -38633,7 +38633,7 @@ planet "BOXOFO I"
 	music "ferrum/stahlhall"
 
 planet "BOXOFO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	BOXOFO I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Der Tag ist hell und etwas zu blass, als hätte jemand die Farben herausgewaschen.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -38689,7 +38689,7 @@ planet "HULOZU-9 I"
 	music "ferrum/ruhedeck"
 
 planet "HULOZU-9 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station HULOZU-9 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Das Licht des roten Zwergs ist trüb, und die Tage fühlen sich lang an.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -38775,7 +38775,7 @@ planet "JUBA-7 I"
 	music "ferrum/morgenschicht"
 
 planet "JUBA-7 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	JUBA-7 I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Das Licht eines gelben Sterns fällt schräg über die Landefelder und wärmt die Metallwände.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die GLUTBANK glüht im Licht heißer Sterne. Die Schiffe hier sind vom Schweiß der Triebwerke gezeichnet.`
@@ -38874,7 +38874,7 @@ planet "ZELIRO I"
 	music "ferrum/feierabend"
 
 planet "ZELIRO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei ZELIRO I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Der Stern des Systems ist heiß und blauweiß, sein Licht wirft harte Schatten.`
 	description `	Die Werkstätten der SALVAGE GUILD füllen ganze Ringe der Station. Funken, Lärm und das Knirschen von Schweißbrennern gehören zum Alltag. Im ROSTSAUM hängt der Geruch von altem Eisen in jeder Schleuse. Nichts ist neu, vieles ist geflickt.`
@@ -39081,7 +39081,7 @@ planet "BIXE-1 I"
 	music "ferrum/atriumlicht"
 
 planet "BIXE-1 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	BIXE-1 I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Der Stern des Systems ist heiß und blauweiß, sein Licht wirft harte Schatten.`
 	description `	Die SALVAGE GUILD betreibt die Station als schwimmenden Schrottplatz. In den Dockhallen hängen Teile von Hunderten Schiffen. Der ROSTSAUM ist der ausgefranste Rand der besiedelten Welt. Hier wird repariert, was anderswo längst ersetzt wurde.`
@@ -39117,7 +39117,7 @@ planet "VEZU I"
 	music "ferrum/atriumlicht"
 
 planet "VEZU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	VEZU I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Der Tag ist hell und etwas zu blass, als hätte jemand die Farben herausgewaschen.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Die KUPFERDRIFT ist ein stilles Revier. Kupfer klingt hier nach Geld, nach Kabeln und nach langen Reisen.`
@@ -39191,7 +39191,7 @@ planet "DORANO-3 I"
 	music "ferrum/stahlhall"
 
 planet "DORANO-3 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station DORANO-3 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Ein blauer Riese beherrscht den Himmel; wer ohne Filter hineinsieht, bereut es.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Der ROSTSAUM erinnert an eine Naht, die mehrfach aufgerissen und jedes Mal anders zugenäht wurde.`
@@ -39283,7 +39283,7 @@ planet "SEHIGU I"
 	music "ferrum/atriumlicht"
 
 planet "SEHIGU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei SEHIGU I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Der gelblich weiße Stern spendet ein klares, nüchternes Licht.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die KUPFERDRIFT ist ein stilles Revier. Kupfer klingt hier nach Geld, nach Kabeln und nach langen Reisen.`
@@ -39425,7 +39425,7 @@ planet "BOFOSO I"
 	music "ferrum/atriumlicht"
 
 planet "BOFOSO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	BOFOSO I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Die GLUTBANK brennt sich in jede Erinnerung. Wer sie verlässt, nimmt ihre Hitze noch Wochen mit.`
@@ -39524,7 +39524,7 @@ planet "TILA I"
 	music "ferrum/stahlhall"
 
 planet "TILA I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei TILA I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Ein bläulicher Stern steht grell am Himmel und taucht alles in kaltes Licht.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -39553,7 +39553,7 @@ planet "TEGI-1 I"
 	music "ferrum/ruhedeck"
 
 planet "TEGI-1 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	TEGI-1 I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Der Stern des Systems ist heiß und blauweiß, sein Licht wirft harte Schatten.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die KUPFERDRIFT ist ein stilles Revier. Kupfer klingt hier nach Geld, nach Kabeln und nach langen Reisen.`
@@ -39646,7 +39646,7 @@ planet "SIFODE I"
 	music "ferrum/ruhedeck"
 
 planet "SIFODE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	SIFODE I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Ein matter roter Zwerg schwelt am Himmel, mehr Glut als Sonne.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Der ROSTSAUM ist der ausgefranste Rand der besiedelten Welt. Hier wird repariert, was anderswo längst ersetzt wurde.`
@@ -39702,7 +39702,7 @@ planet "ZAXE I"
 	music "ferrum/feierabend"
 
 planet "ZAXE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	ZAXE I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Das Licht eines gelben Sterns fällt schräg über die Landefelder und wärmt die Metallwände.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Der ROSTSAUM erinnert an eine Naht, die mehrfach aufgerissen und jedes Mal anders zugenäht wurde.`
@@ -39749,7 +39749,7 @@ planet "MAHO I"
 	music "ferrum/atriumlicht"
 
 planet "MAHO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	MAHO I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Die gelbe Sonne des Systems wirkt beinahe vertraut.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die KUPFERDRIFT ist ein stilles Revier. Kupfer klingt hier nach Geld, nach Kabeln und nach langen Reisen.`
@@ -40035,7 +40035,7 @@ planet "LESA-7 I"
 	music "ferrum/ruhedeck"
 
 planet "LESA-7 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station LESA-7 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Ein orangefarbener Stern hängt tief am Himmel und färbt alles in Kupfer.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -40320,7 +40320,7 @@ planet "SONABO-1 I"
 	music "ferrum/ruhedeck"
 
 planet "SONABO-1 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	SONABO-1 I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Der Tag ist hell und etwas zu blass, als hätte jemand die Farben herausgewaschen.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. In der GLUTBANK sind die Tage lang und die Nächte kurz. Die Kühlanlagen laufen immer an der Grenze.`
@@ -40601,7 +40601,7 @@ planet "XELU I"
 	music "ferrum/ruhedeck"
 
 planet "XELU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	XELU I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Die gelbe Sonne des Systems wirkt beinahe vertraut.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -40773,7 +40773,7 @@ planet "LUBE I"
 	music "ferrum/ruhedeck"
 
 planet "LUBE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei LUBE I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Der ROSTSAUM erinnert an eine Naht, die mehrfach aufgerissen und jedes Mal anders zugenäht wurde.`
@@ -40802,7 +40802,7 @@ planet "NOFE I"
 	music "ferrum/ruhedeck"
 
 planet "NOFE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	NOFE I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Ein matter roter Zwerg schwelt am Himmel, mehr Glut als Sonne.`
 	description `	Die SALVAGE GUILD betreibt die Station als schwimmenden Schrottplatz. In den Dockhallen hängen Teile von Hunderten Schiffen. Der ROSTSAUM ist der ausgefranste Rand der besiedelten Welt. Hier wird repariert, was anderswo längst ersetzt wurde.`
@@ -40872,7 +40872,7 @@ planet "HUVE-8 I"
 	music "ferrum/atriumlicht"
 
 planet "HUVE-8 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	HUVE-8 I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Der gelblich weiße Stern spendet ein klares, nüchternes Licht.`
 	description `	Die Werkstätten der SALVAGE GUILD füllen ganze Ringe der Station. Funken, Lärm und das Knirschen von Schweißbrennern gehören zum Alltag. Im STERNENFRIEDHOF ziehen Wracks ihre Bahnen wie Grabsteine ohne Namen.`
@@ -40940,7 +40940,7 @@ planet "LOVUSA I"
 	music "ferrum/stahlhall"
 
 planet "LOVUSA I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	LOVUSA I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Das Licht des heißen Sterns macht jede Kante scharf und jeden Schatten schwarz.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die GLUTBANK brennt sich in jede Erinnerung. Wer sie verlässt, nimmt ihre Hitze noch Wochen mit.`
@@ -40969,7 +40969,7 @@ planet "TAVI-4 I"
 	music "ferrum/morgenschicht"
 
 planet "TAVI-4 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	TAVI-4 I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Ein bläulicher Stern steht grell am Himmel und taucht alles in kaltes Licht.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die GLUTBANK glüht im Licht heißer Sterne. Die Schiffe hier sind vom Schweiß der Triebwerke gezeichnet.`
@@ -41114,7 +41114,7 @@ planet "ZABISO-9 I"
 	music "ferrum/atriumlicht"
 
 planet "ZABISO-9 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	ZABISO-9 I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Das Licht ist warm und rötlich, wie Glut hinter einer Scheibe.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Der ROSTSAUM ist der ausgefranste Rand der besiedelten Welt. Hier wird repariert, was anderswo längst ersetzt wurde.`
@@ -41168,7 +41168,7 @@ planet "DOLOZA-6 I"
 	music "ferrum/stahlhall"
 
 planet "DOLOZA-6 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	DOLOZA-6 I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Das Licht des heißen Sterns macht jede Kante scharf und jeden Schatten schwarz.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -41204,7 +41204,7 @@ planet "FONADU I"
 	music "ferrum/feierabend"
 
 planet "FONADU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	FONADU I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Der Tag ist hell und etwas zu blass, als hätte jemand die Farben herausgewaschen.`
 	description `	Die Werkstätten der SALVAGE GUILD füllen ganze Ringe der Station. Funken, Lärm und das Knirschen von Schweißbrennern gehören zum Alltag. Der ROSTSAUM erinnert an eine Naht, die mehrfach aufgerissen und jedes Mal anders zugenäht wurde.`
@@ -41319,7 +41319,7 @@ planet "LOLUDI I"
 	music "ferrum/stahlhall"
 
 planet "LOLUDI I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	LOLUDI I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Das Licht des heißen Sterns macht jede Kante scharf und jeden Schatten schwarz.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Der AMBOSS-GÜRTEL lebt von Stahl und Schweiß. Wer hier arbeitet, hat Hände wie Schmiedezangen.`
@@ -41406,7 +41406,7 @@ planet "TUNI-5 I"
 	music "ferrum/stahlhall"
 
 planet "TUNI-5 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station TUNI-5 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Der Tag ist hell und etwas zu blass, als hätte jemand die Farben herausgewaschen.`
 	description `	Wer bei der SALVAGE GUILD andockt, sollte wissen, was sein eigenes Schiff wert ist. Die Händler hier wissen es. Der ROSTSAUM erinnert an eine Naht, die mehrfach aufgerissen und jedes Mal anders zugenäht wurde.`
@@ -41522,7 +41522,7 @@ planet "SEBO-6 I"
 	music "ferrum/stahlhall"
 
 planet "SEBO-6 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei SEBO-6 I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Der Gürtel um den AMBOSS ist ein Gewirr aus Werften, Hallen und Förderanlagen, das nie ganz zur Ruhe kommt.`
@@ -41616,7 +41616,7 @@ planet "MIKU I"
 	music "ferrum/atriumlicht"
 
 planet "MIKU I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei MIKU I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Ein orangefarbener Stern hängt tief am Himmel und färbt alles in Kupfer.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die GLUTBANK glüht im Licht heißer Sterne. Die Schiffe hier sind vom Schweiß der Triebwerke gezeichnet.`
@@ -41688,7 +41688,7 @@ planet "DIVE I"
 	music "ferrum/stahlhall"
 
 planet "DIVE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station DIVE I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Der Tag ist hell und etwas zu blass, als hätte jemand die Farben herausgewaschen.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -41724,7 +41724,7 @@ planet "FOZI I"
 	music "ferrum/atriumlicht"
 
 planet "FOZI I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	FOZI I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Ein bläulicher Stern steht grell am Himmel und taucht alles in kaltes Licht.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -41762,7 +41762,7 @@ planet "JOMILO I"
 	music "ferrum/stahlhall"
 
 planet "JOMILO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	JOMILO I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Ein bläulicher Stern steht grell am Himmel und taucht alles in kaltes Licht.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -41798,7 +41798,7 @@ planet "DAMIKO I"
 	music "ferrum/feierabend"
 
 planet "DAMIKO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	DAMIKO I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Der Stern des Systems ist heiß und blauweiß, sein Licht wirft harte Schatten.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Der Gürtel um den AMBOSS ist ein Gewirr aus Werften, Hallen und Förderanlagen, das nie ganz zur Ruhe kommt.`
@@ -41845,7 +41845,7 @@ planet "RIVA I"
 	music "ferrum/atriumlicht"
 
 planet "RIVA I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	RIVA I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Die gelbe Sonne des Systems wirkt beinahe vertraut.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -41987,7 +41987,7 @@ planet "MAXE-3 I"
 	music "ferrum/atriumlicht"
 
 planet "MAXE-3 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	MAXE-3 I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Das Licht des heißen Sterns macht jede Kante scharf und jeden Schatten schwarz.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die KUPFERDRIFT ist ein stilles Revier. Kupfer klingt hier nach Geld, nach Kabeln und nach langen Reisen.`
@@ -42032,7 +42032,7 @@ planet "GALE I"
 	music "ferrum/stahlhall"
 
 planet "GALE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei GALE I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -42070,7 +42070,7 @@ planet "BERUTA I"
 	music "ferrum/feierabend"
 
 planet "BERUTA I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	BERUTA I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Die Werkstätten der SALVAGE GUILD füllen ganze Ringe der Station. Funken, Lärm und das Knirschen von Schweißbrennern gehören zum Alltag. Im ROSTSAUM hängt der Geruch von altem Eisen in jeder Schleuse. Nichts ist neu, vieles ist geflickt.`
@@ -42099,7 +42099,7 @@ planet "VALAME-9 I"
 	music "ferrum/stahlhall"
 
 planet "VALAME-9 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station VALAME-9 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Die gelbe Sonne des Systems wirkt beinahe vertraut.`
 	description `	Die SALVAGE GUILD betreibt die Station als schwimmenden Schrottplatz. In den Dockhallen hängen Teile von Hunderten Schiffen. Der ROSTSAUM erinnert an eine Naht, die mehrfach aufgerissen und jedes Mal anders zugenäht wurde.`
@@ -42572,7 +42572,7 @@ planet "NUTOVU-1 I"
 	music "ferrum/morgenschicht"
 
 planet "NUTOVU-1 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	NUTOVU-1 I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. In der KUPFERDRIFT liegen die Systeme weit verstreut, und der Funk rauscht in jedem Kanal.`
@@ -42647,7 +42647,7 @@ planet "NIZUJA-3 I"
 	music "ferrum/stahlhall"
 
 planet "NIZUJA-3 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	NIZUJA-3 I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Der AMBOSS-GÜRTEL lebt von Stahl und Schweiß. Wer hier arbeitet, hat Hände wie Schmiedezangen.`
@@ -42717,7 +42717,7 @@ planet "BAJAVE I"
 	music "ferrum/feierabend"
 
 planet "BAJAVE I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	BAJAVE I-1 hängt im Orbit wie ein Ring aus Stahl und Licht. Von außen sieht man Docks, Antennen und die Spuren vieler Frachter. Das Licht ist warm und rötlich, wie Glut hinter einer Scheibe.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -42771,7 +42771,7 @@ planet "XAHI I"
 	music "ferrum/feierabend"
 
 planet "XAHI I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	XAHI I-1 ist eine enge, zweckmäßige Station. Gänge, Schotten und Leitungen bestimmen das Bild, und überall riecht es nach Kühlmittel und warmem Metall. Ein weißer Stern steht kühl und klar am Himmel.`
 	description `	Die Station der INDEPENDENT MINERS ist ein Umschlagplatz für Erz. Containerzüge rollen durch die Ringe, und die Bar ist voller müder Gesichter. Die GLUTBANK glüht im Licht heißer Sterne. Die Schiffe hier sind vom Schweiß der Triebwerke gezeichnet.`
@@ -42939,7 +42939,7 @@ planet "JELI-2 I"
 	music "ferrum/stahlhall"
 
 planet "JELI-2 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Wer bei JELI-2 I-1 andockt, spürt das leichte Zittern der Triebwerke im Boden. Die Station dreht sich langsam und ist nie ganz still. Der Stern des Systems ist heiß und blauweiß, sein Licht wirft harte Schatten.`
 	description `	Wer bei den INDEPENDENT MINERS andockt, bekommt einen Becher Brühe und einen Platz am Tisch. Gesprochen wird über Erzpreise. Die KUPFERDRIFT leuchtet im Licht ihrer Sterne grünlich und rötlich zugleich, als hätte die Patina den Raum ergriffen.`
@@ -43396,7 +43396,7 @@ planet "XIBO I"
 	music "ferrum/feierabend"
 
 planet "XIBO I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	XIBO I-1 kreist als Knotenpunkt für Fracht und Passagiere. Die Wände sind mit Hinweisschildern, Frachtlisten und alten Aufklebern bedeckt. Das weiße Licht des Sterns lässt die Landefelder wie frisch poliert wirken.`
 	description `	Die INDEPENDENT MINERS haben die Station aus Förderschrott gebaut. Sie ist laut, warm und zuverlässig. Die KUPFERDRIFT ist ein stilles Revier. Kupfer klingt hier nach Geld, nach Kabeln und nach langen Reisen.`
@@ -43423,7 +43423,7 @@ planet "HEROXU-5 I"
 	music "ferrum/morgenschicht"
 
 planet "HEROXU-5 I-1"
-	attributes station ferrum
+	attributes station ferrum refinery
 	landscape land/station25
 	description `	Die Station HEROXU-5 I-1 besteht aus aneinandergereihten Modulen, die im Lauf der Jahre angebaut wurden. Kein Teil passt ganz zum anderen. Ein bläulicher Stern steht grell am Himmel und taucht alles in kaltes Licht.`
 	description `	Die SALVAGE GUILD betreibt die Station als schwimmenden Schrottplatz. In den Dockhallen hängen Teile von Hunderten Schiffen. Im ROSTSAUM hängt der Geruch von altem Eisen in jeder Schleuse. Nichts ist neu, vieles ist geflickt.`
@@ -43492,5 +43492,6 @@ planet "TRIVAR III-1"
 	spaceport `Die Docks von TRIVAR III-1: Werft, Frachtbörse und eine Kantine, in der Piloten, Händler und Schrauber um die gleichen Tische sitzen.`
 	shipyard "Basic Ships"
 	outfitter "Basic Outfits"
+	shipyard "Kardox Werft"
 	music "ferrum/auftrag"
 

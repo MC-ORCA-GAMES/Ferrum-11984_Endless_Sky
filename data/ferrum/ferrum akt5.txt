@@ -1,0 +1,176 @@
+# FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 5 Der Kern (Missionen 1-4 von Akt 5) = FINALE mit 3 Enden.
+# Faehrt fort nach "ferrum akt4.txt" ([4 Die Wahrheit]: Mira gibt die rote Wartungskarte, Veyras Funk ist still, Strecke TRIVAR <-> KARDOX-SYSTEM wieder gesperrt).
+# Kette (linear): [1 Funkstille] TRIVAR III-1 -> TAMINO I-1 | [2 Zwei Passagiere] TAMINO I-1 -> TRIVAR III-1 | [3 Der Kern] TRIVAR III-1 -> KARDOX-SYSTEM I (ENDENTSCHEIDUNG) | [4 Nachklang] KARDOX-SYSTEM I -> TRIVAR III-1.
+# Der "Kern der Tore" liegt unter KARDOX-SYSTEM I (Heimatwelt der Authority, "hier wurde das erste Tor gebaut"). Die Strecke TRIVAR <-> KARDOX-SYSTEM fuehrt direkt dorthin.
+# ENDENTSCHEIDUNG in [3], setzt genau eine Bedingung:
+#     "ferrum ende oeffnen"    -> Tore oeffnen, Klopfen antworten lassen
+#     "ferrum ende versiegeln" -> Kern versiegeln (Dremmels Weg), Tore verstummen
+#     "ferrum ende zuhoeren"   -> weder noch: zuhoeren, Kristall als Uebersetzer
+# Ende: "ferrum story fertig" (nach [4]).
+# Liest: "ferrum akt4 dremmel/gegen/spiel" (Dremmel in [3], Mira in [4]), "ferrum akt3 antwort/still" (Kristall in [3]), "ferrum akt2 gilde/miner/authority" (Epilog in [4]).
+# Tor: [3] stellt die Strecke per Event "ferrum tor ausfall 1 behoben" wieder her (on accept), danach bleibt sie offen.
+# Figuren: Dr. Sanna Veyra, Joran Teck (Passagiere), Mira Halden, Osk Dremmel. Fraktionsname KARDOX (30.11. von KASKADA umgestellt, siehe ferrum_umbenennen.py).
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+
+mission "FERRUM Akt5 [1 Funkstille]"
+	name "Funkstille bei <planet>"
+	description "Dr. Veyra antwortet seit einem Tag nicht mehr. Fliege von <origin> nach <destination>, fünf Sprünge weit, und sieh nach, ob das Research Collective noch arbeiten kann. Bezahlung: <payment>."
+	source "TRIVAR III-1"
+	destination "TAMINO I-1"
+	to offer
+		has "ferrum akt4 fertig"
+	on offer
+		conversation
+			`Mira steht neben dir an der Werkbank, die rote Karte in der Hand. Sie hat in der Nacht kaum geschlafen.`
+			`	"Wenn die Authority TAMINO abgeschaltet hat, brauchen Sie Veyra und Teck, bevor Sie in den Kern fliegen. Ohne sie verstehen Sie nicht, was Sie dort sehen." Sie schluckt. "Ich komme nicht mit. Ich bleibe hier und lenke ab, was ich kann."`
+			choice
+				`	"Ich fliege nach TAMINO."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Veyras Funk ist seit einem Tag still. Du fliegst von TRIVAR III-1 nach TAMINO I-1, fünf Sprünge weit, um nachzusehen, ob das Research Collective noch arbeiten kann."
+	on complete
+		payment 40000
+		conversation
+			`TAMINO I-1 ist abgeriegelt, aber nicht besetzt. Die Authority hat die Schleusen versiegelt und ist wieder abgezogen, vermutlich in dem Glauben, damit sei alles erledigt. Joran Teck knackt ein Siegel mit dem Lötkolben und lässt dich von innen ein.`
+			`	Veyra sitzt im Labor, unrasiert und übermüdet, und hat den Kristall in beiden Händen. Er leuchtet, gleichmäßig und sehr hell.`
+			branch antwort
+				has "ferrum akt3 antwort"
+			`	"Er zeigt seit gestern nur noch in eine Richtung", sagt sie. "Und er ist leiser geworden. Vermutlich, weil Sie nur zugehört haben."`
+				goto weiter
+			label antwort
+			`	"Er klopft seit gestern ununterbrochen", sagt sie. "Seit Sie zurückgeklopft haben, hört er nicht mehr auf. Ich glaube, er wartet auf Sie."`
+			label weiter
+			`	Sie überweist dir <payment> und hebt den Blick. "Wir kommen mit. Teck und ich. Wenn es einen Kern gibt, dann will ich ihn sehen, bevor jemand ihn zumauert."`
+
+
+mission "FERRUM Akt5 [2 Zwei Passagiere]"
+	name "Veyra und Teck nach <planet>"
+	description "Bringe Dr. Sanna Veyra und Joran Teck von <origin> nach <destination>, fünf Sprünge weit, zu Mira Halden. Bezahlung: <payment>."
+	blocked `Veyra schüttelt den Kopf. "Wir brauchen zwei freie Kojen. Wir warten, bis Sie sie haben."`
+	passengers 2
+	source "TAMINO I-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt5 [1 Funkstille]: done"
+	on offer
+		conversation
+			`Veyra und Teck packen in zehn Minuten das Nötigste: Kristall im Abschirmbehälter, Interferometer, Tecks Lötkolben. Teck pfeift beim Packen leise vor sich hin, und es dauert, bis du merkst, dass er den Takt klopft.`
+			choice
+				`	"Kommt an Bord."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Dr. Veyra und Joran Teck kommen mit. Du bringst sie von TAMINO I-1 zu Mira Halden nach TRIVAR III-1."
+	on complete
+		payment 80000
+		conversation
+			`Mira wartet am Dock, mit Overall und rotem Gesicht. Sie steht da, als wüsste sie nicht, ob sie Veyra umarmen oder um Verzeihung bitten soll, und tut dann keins von beidem.`
+			`	Veyra nickt ihr nur zu. "Sie haben ihn gemeldet", sagt sie. "Ich weiß. Teck hat es in Ihrem Funkverkehr gehört. Aber Sie haben auch die Karte gebracht. Ich rechne es auf."`
+			`	Du überweist ihnen den Rest der Fahrt und bekommst <payment>. Dann stehen sie zu viert um die rote Karte, und in der Werkstatt wird es still, bis auf den Kristall, der leise im Takt klopft.`
+
+
+mission "FERRUM Akt5 [3 Der Kern]"
+	name "Der Kern von <planet>"
+	description "Fliege mit Dr. Veyra, Joran Teck und der roten Wartungskarte von <origin> durch die gesperrte Torstrecke nach <destination>, einen Sprung weit. Unter der Hauptstadt der KARDOX AUTHORITY liegt der Kern der Tore. Bezahlung: <payment>."
+	passengers 2
+	source "TRIVAR III-1"
+	destination "KARDOX-SYSTEM I"
+	to offer
+		has "FERRUM Akt5 [2 Zwei Passagiere]: done"
+	on offer
+		conversation
+			`Mira legt die rote Karte in einen Schlitz am Pult. Der Ausfall des Tors wird im Protokoll als beendet vermerkt. Draußen, am Rand von TRIVAR, wird eine Lampe grün.`
+			`	"Es führt direkt unter die Hauptstadt", sagt sie. "Sie haben es nur nie gesehen, weil dort keiner hinsieht. Das erste Tor, von dem sie immer sprechen, wurde nicht gebaut. Es wurde gefunden."`
+			choice
+				`	"Wir fliegen."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		event "ferrum tor ausfall 1 behoben"
+		log "Mira Halden hat die Torstrecke zwischen TRIVAR und KARDOX-SYSTEM mit der roten Wartungskarte wieder freigegeben. Du fliegst mit Veyra und Teck unter die Hauptstadt der KARDOX AUTHORITY, zum Kern der Tore auf KARDOX-SYSTEM I."
+	on complete
+		payment 100000
+		conversation
+			`Unter dem Regierungsviertel von KARDOX-SYSTEM I öffnet sich ein Schacht, den keine Karte kennt. Mira hat dir die Kennung für das Tor gegeben, und die rote Karte öffnet jedes Schott. Am Ende stehen die vier von euch in einer Halle, so groß, dass die Wände im Dunkel verschwinden.`
+			`	In der Mitte steht ein Torring aus grauem, nahtlosem Metall, ohne Hersteller. Ein Ring, der aussieht wie die Wracks. Der Kristall in Veyras Händen leuchtet so hell, dass sie die Augen schließt.`
+			branch dremmel
+				has "ferrum akt4 dremmel"
+			branch gegen
+				has "ferrum akt4 gegen"
+			`	Hinter dir gehen Schotten auf. Osk Dremmel tritt mit zwei Sicherungstrupps ein, lächelnd, und sieht dich lange an. "Sie haben mich getäuscht, aber ich bin nicht überrascht. Und trotzdem bin ich froh, dass Sie hier sind. Wir müssen jetzt etwas entscheiden."`
+				goto weiter
+			label dremmel
+			`	Hinter dir gehen Schotten auf. Osk Dremmel tritt mit zwei Sicherungstrupps ein, den Dienstausweis in der Hand, den er dir gegeben hat. "Kollege", sagt er. "Sie haben es also gefunden. Wir müssen jetzt etwas entscheiden. Ich hoffe, wir sind uns einig."`
+				goto weiter
+			label gegen
+			`	Hinter dir gehen Schotten auf. Osk Dremmel tritt mit zwei Sicherungstrupps ein, ohne Lächeln. "Ich habe Sie gewarnt", sagt er. "Aber gut. Sie sind hier. Dann entscheiden wir es jetzt, alle zusammen."`
+			label weiter
+			`	Veyra tritt neben den Ring. Der Kristall klopft nicht mehr, er schweigt. Teck flüstert: "Er wartet. Er wartet auf eine Antwort." Alle drei sehen dich an.`
+			choice
+				`	Den Ring öffnen. Das Klopfen beantworten, was auch kommt.`
+					goto oeffnen
+				`	Den Kern versiegeln, wie Dremmel es will. Die Tore sollen schweigen.`
+					goto versiegeln
+				`	Weder noch. Den Kristall an den Ring legen und zuhören.`
+					goto zuhoeren
+			label oeffnen
+			action
+				set "ferrum ende oeffnen"
+			`	Du nimmst die rote Karte und steckst sie in den Sockel am Ring. Der Ring antwortet mit einem Ton, den du nicht hörst, sondern spürst, im Brustbein. Dann klopft es, drei kurze, Pause, drei kurze, und jetzt nicht mehr aus der Ferne, sondern aus dem Raum selbst.`
+			`	"Was haben Sie getan?", flüstert Dremmel. Veyra steht daneben, die Augen nass, und lächelt. "Wir haben geantwortet", sagt sie. "Endlich."`
+				goto ende
+			label versiegeln
+			action
+				set "ferrum ende versiegeln"
+			`	Du nimmst Dremmel die Karte ab, und er lässt es zu, zum ersten Mal ohne Lächeln. Gemeinsam steckt ihr sie in den Sockel, und der Ring wird dunkel, Stück für Stück, wie ein Raum, in dem jemand das Licht löscht. Dann klopft es noch einmal, leise, fast fragend. Dann nicht mehr.`
+			`	Veyra sagt nichts. Teck lehnt sich an die Wand und hält sich die Hände vors Gesicht. "Es ist still", sagt Dremmel, beinahe sanft. "So sollte es sein."`
+				goto ende
+			label zuhoeren
+			action
+				set "ferrum ende zuhoeren"
+			`	Du nimmst Veyra den Kristall aus den Händen und legst ihn in die Mulde am Ring, die für ihn gemacht scheint. Der Ring leuchtet nicht, er schweigt. Aber im Kristall beginnt etwas, ein langsames Muster, das Teck mit dem Lötkolben-Display abliest, Zeile für Zeile, bis er aufhört zu lesen.`
+			`	"Es spricht", sagt er. "Nicht in Tönen. In Pausen. Es sagt, dass es nicht ruft. Es erinnert uns daran, dass es da ist. Und dass es wartet, bis wir bereit sind." Er schüttelt den Kopf. "Bereit wofür, steht nicht da."`
+			label ende
+			`	Du bekommst <payment> von Veyra, die in diesem Moment das Collective und die Authority gleichermaßen vertritt, ohne es zu wollen. Draußen im Schacht beginnt die Hauptstadt zu summen.`
+
+
+mission "FERRUM Akt5 [4 Nachklang]"
+	name "Zurück nach <planet>"
+	description "Fliege von <origin> zurück nach <destination>, einen Sprung weit. Mira Halden wartet an der Werkbank. Bezahlung: <payment>."
+	source "KARDOX-SYSTEM I"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt5 [3 Der Kern]: done"
+	on offer
+		conversation
+			`Veyra, Teck und Dremmel bleiben unten, um zu sichern, was zu sichern ist. Der Weg zur Rampe ist lang und still. Draußen, hinter der Landefläche, steht die Sonne tief.`
+			choice
+				`	"Ich fliege zurück."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Der Kern der Tore ist entschieden. Du fliegst von KARDOX-SYSTEM I zurück nach TRIVAR III-1, zu Mira Halden."
+	on complete
+		payment 150000
+		set "ferrum story fertig"
+		conversation
+			`Mira Halden sitzt an der Werkbank und hört dir zu, ohne dich zu unterbrechen. Als du fertig bist, legt sie den Schraubenschlüssel hin.`
+			branch oeffnen
+				has "ferrum ende oeffnen"
+			branch versiegeln
+				has "ferrum ende versiegeln"
+			`	"Es wartet also", sagt sie. "Das ist vielleicht das Schlimmste. Weil man es nicht lösen kann." Sie lächelt schief. "Aber es ist wenigstens ehrlich."`
+				goto weiter
+			label oeffnen
+			`	"Die Tore klopfen jetzt zurück", sagt sie. "Seit gestern. Alle zugleich. Es klingt wie ein Chor." Sie sieht zum Tor hinaus. "Ich habe keine Ahnung, ob wir das überleben. Aber ich habe es zum ersten Mal gern gehört."`
+				goto weiter
+			label versiegeln
+			`	"Die Tore sind still", sagt sie. "Es sind nur noch Tore, wie früher. Sicher, berechenbar, leer." Sie zuckt mit den Schultern. "Dremmel hat bekommen, was er wollte. Ich frage mich, ob er es auch vermissen wird."`
+			label weiter
+			`	Sie überweist dir <payment>. Dann holt sie die rote Karte hervor, die du ihr zurückgegeben hast, und legt sie neben die Wartungsprotokolle. "Die Mark ist anders geworden, und die Geschichte ist noch nicht zu Ende. Aber dein Teil ist es. Danke, dass du hingesehen hast."`

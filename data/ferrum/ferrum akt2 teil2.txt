@@ -1,0 +1,169 @@
+# FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 2 KARDOX-Mark/ROSTSAUM, Teil 2 (Missionen 4-6 von Akt 2).
+# Faehrt fort nach "ferrum akt2 teil1.txt" ([3 Das zweite Wrack]: Authority erklaert die grauen Wracks zu Staatseigentum).
+# ENTSCHEIDUNG: [4 Die Entscheidung] ist ein reines Gespraech (invisible, am Ende decline). Es setzt genau eine Bedingung:
+#     "ferrum akt2 gilde"   -> [5G]  Fundakte nach MUME-6 I (Taddeo Kross, Salvage Guild)
+#     "ferrum akt2 miner"   -> [5M]  Abschirmplatten nach VOJOTA I-1 (Isa Korvin versteckt das Wrack)
+#     "ferrum akt2 authority" -> [5A] Fundakte nach REVE I-1 (Inspektorin Lene Varga, KARDOX AUTHORITY)
+# Alle drei Wege setzen am Ende "ferrum akt2 fertig"; [6 Ruf aus TAMINO] (Research Collective, Dr. Sanna Veyra) holt dich nach TAMINO I-1 = Start Akt 3.
+# Spaeter lesbar (Akt 3/4): "ferrum akt2 gilde/miner/authority" und aus Akt 1 "ferrum akt1 gesprochen/schweigen".
+# Neue Figuren: Lene Varga (REVE I-1), Dr. Sanna Veyra (TAMINO I-1). Fraktionsname KARDOX (30.11. von KASKADA umgestellt, siehe ferrum_umbenennen.py).
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+
+mission "FERRUM Akt2 [4 Die Entscheidung]"
+	name "Die Entscheidung"
+	description "Wem gibst du die Fundakte über die grauen Wracks: der Gilde, den Minern oder der Authority?"
+	invisible
+	source "SEBO-6 I-1"
+	to offer
+		has "FERRUM Akt2 [3 Das zweite Wrack]: done"
+		not "ferrum akt2 gilde"
+		not "ferrum akt2 miner"
+		not "ferrum akt2 authority"
+	on offer
+		conversation
+			`Isa Korvin hat einen Tisch in den Hangar geschleppt und drei Becher daraufgestellt, jeder mit einem Zettel: GILDE, MINER, AUTHORITY. Neben den Bechern liegen die beiden Proben und eine Akte, die sie mit einer Schnur zugebunden hat.`
+			`	"Ich werde nicht für dich entscheiden", sagt sie. "Aber ich werde nicht allein entscheiden. In der Akte steht alles, was wir wissen: wo die Wracks liegen, wie sie aussehen, was in ihnen klopft. Sie muss zu jemandem, bevor die sieben Tage um sind."`
+			`	"Kross sagt, die Gilde kann damit etwas anfangen. Meine Leute sagen, wir sollten das Wrack versenken und die Akte verbrennen. Und die Authority sagt, es sei ihr Eigentum. Du bist bei allen gewesen. Wem gibst du es?"`
+			choice
+				`	"Der Gilde. Kross kennt sich mit Wracks aus."`
+					goto gilde
+				`	"Den Minern. Ihr habt es gefunden, ihr entscheidet."`
+					goto miner
+				`	"Der Authority. Wenn jemand sie aufhalten kann, dann sie."`
+					goto authority
+				`	"Ich brauche noch Zeit."`
+					defer
+			label gilde
+			action
+				set "ferrum akt2 gilde"
+			`	Korvin schiebt dir die Akte über den Tisch. Sie sieht nicht froh aus, aber auch nicht überrascht. "Dann nimm sie. Kross ist stur, aber er bellt nicht für andere. Ich sage meinen Leuten, dass du es richtig machst."`
+				decline
+			label miner
+			action
+				set "ferrum akt2 miner"
+			`	Sie hebt den Becher mit dem Zettel MINER hoch und trinkt ihn leer, in einem Zug. "Gut. Dann wird es nicht gemeldet. Nicht der Gilde, nicht der Authority. Ich brauche nur etwas, das die Scanner blendet, bis wir es versenkt haben. Hilfst du mir?"`
+				decline
+			label authority
+			action
+				set "ferrum akt2 authority"
+			`	Sie sieht dich lange an. Dann schiebt sie die Akte langsam zu dir. "Ich hoffe, du weißt, was du tust. Ich will nicht schuld sein, wenn es die Falschen bekommen. Aber es ist deine Entscheidung, und ich habe sie dir übertragen." Sie wendet sich ab. "Nimm sie und geh."`
+				decline
+
+
+mission "FERRUM Akt2 [5G Die Fundakte]"
+	name "Fundakte an die Gilde"
+	description "Bringe die Fundakte über die grauen Wracks von <origin> zu Taddeo Kross nach <destination>, drei Sprünge weit. Bezahlung: <payment>."
+	cargo "Fundakte" 1
+	source "SEBO-6 I-1"
+	destination "MUME-6 I"
+	to offer
+		has "ferrum akt2 gilde"
+	on offer
+		conversation
+			`Du steckst die Akte in die Innentasche und spürst das Gewicht, das nicht in Gramm zu messen ist. Korvin begleitet dich bis zur Rampe.`
+			`	"Sag Kross, dass ich nichts gegen ihn habe", sagt sie. "Nur gegen alles, was Papiere hat." Dann geht sie zurück in den Hangar, ohne sich umzudrehen.`
+			choice
+				`	"Ich bringe sie hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Du hast dich entschieden: Die Fundakte über die grauen Wracks geht an die Salvage Guild. Du bringst sie von SEBO-6 I-1 zu Taddeo Kross nach MUME-6 I."
+	on complete
+		payment 30000
+		set "ferrum akt2 fertig"
+		conversation
+			`Taddeo Kross liest die Akte im Stehen, ohne die Maske abzunehmen, und blättert langsam, als würde er jeden Satz einzeln kauen. Als er fertig ist, legt er sie auf einen Spant und sieht zum Wrack in der Halde.`
+			`	"Sie liegen nie in Systemen", sagt er. "Immer an den Torstrecken, zwischen den Systemen. Dort, wo die Tore ihre Schneisen ziehen. Die Wracks sind keine Unfälle. Sie sind Wegmarken."`
+			`	Er überweist dir <payment>. "Ich kann sie lesen, aber nicht verstehen. Die Forscher in TAMINO nebenan haben Instrumente, die das können. Wenn die Authority das Wrack nicht vorher einsackt." Er schaut dich lange an. "Du hast es richtig gemacht. Das sage ich selten."`
+
+
+mission "FERRUM Akt2 [5M Das Versteck]"
+	name "Abschirmplatten nach <planet>"
+	description "Bringe vier Tonnen Abschirmplatten von <origin> nach <destination>, einen Sprung weit. Isa Korvins Leute wollen das graue Wrack damit vor den Scannern der Authority verbergen und dann versenken. Bezahlung: <payment>."
+	blocked `Korvin schüttelt den Kopf. "Vier Tonnen Platten. Wenn dein Frachtraum voll ist, komm wieder, wenn er es nicht mehr ist."`
+	cargo "Abschirmplatten" 4
+	source "SEBO-6 I-1"
+	destination "VOJOTA I-1"
+	to offer
+		has "ferrum akt2 miner"
+	on offer
+		conversation
+			`Auf dem Hangarboden liegen die Platten schon bereit: dicke, graue Kacheln aus abgeschirmtem Schlackenverbund, jede so groß wie ein Tisch. Ein Servoroboter schlichtet sie auf eine Palette.`
+			`	"VOJOTA ist einen Sprung weit", sagt Korvin. "Dort haben wir eine Schlackengrube, tief genug, dass kein Scanner mehr durchkommt. Wir versenken das Wrack. Wenn jemand fragt: nie gesehen."`
+			choice
+				`	"Ich bringe sie hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Du hast dich entschieden: Die Miner behalten die grauen Wracks für sich. Du bringst vier Tonnen Abschirmplatten von SEBO-6 I-1 nach VOJOTA I-1, damit das Wrack vor den Scannern der Authority verschwindet."
+	on complete
+		payment 30000
+		set "ferrum akt2 fertig"
+		conversation
+			`VOJOTA I-1 ist eine Station am Rand einer Schlackenhalde, so groß, dass man ihr Ende nicht sieht. Korvins Cousin, ein hagerer Mann mit Staub im Bart, nimmt die Platten entgegen und zählt sie einzeln.`
+			`	Am Abend stehen die Miner in einem engen Kreis um die Grube. Du siehst das graue Wrack nicht, nur das Licht der Schweißgeräte, das über den Rand läuft. Dann wird es still. Dann geht eine Welle durch die Halde, ein tiefes Brummen, kaum hörbar.`
+			`	Korvin tritt neben dich. "Es hat zurückgeklopft", sagt sie leise. "Als wir es versenkt haben. Drei kurze, Pause, drei kurze." Sie überweist dir <payment>. "Ich weiß nicht, was wir damit angestellt haben. Aber ich bin froh, dass es keiner sonst weiß."`
+
+
+mission "FERRUM Akt2 [5A Die Meldung]"
+	name "Fundakte an die Authority"
+	description "Bringe die Fundakte über die grauen Wracks von <origin> zur Sicherungsstelle der KARDOX AUTHORITY nach <destination> im System REVE, fünf Sprünge weit. Bezahlung: <payment>."
+	cargo "Fundakte" 1
+	source "SEBO-6 I-1"
+	destination "REVE I-1"
+	to offer
+		has "ferrum akt2 authority"
+	on offer
+		conversation
+			`Du steckst die Akte ein und gehst durch die Gänge von SEBO-6 I-1, vorbei an Minern, die dich nicht mehr ansehen. Auf der Rampe wartet Korvin nicht.`
+			choice
+				`	"Ich bringe sie hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Du hast dich entschieden: Die Fundakte über die grauen Wracks geht an die KARDOX AUTHORITY. Du bringst sie von SEBO-6 I-1 zur Sicherungsstelle auf REVE I-1."
+	on complete
+		payment 50000
+		set "ferrum akt2 fertig"
+		conversation
+			`Die Sicherungsstelle auf REVE I-1 sieht aus wie jede Amtsstube der KARDOX AUTHORITY: Schalter, Nummern, ein Wartebereich mit Pflanzen aus Kunststoff. Eine Frau in grauem Mantel nimmt die Akte entgegen, ohne die Schnur zu lösen. Sie stellt sich vor: Inspektorin Lene Varga.`
+			`	"Sehr gut", sagt sie. "Die Meldepflicht läuft noch vier Tage, und Sie sind der Erste, der sie erfüllt." Sie lächelt dünn.`
+			branch laut
+				has "ferrum akt1 gesprochen"
+			`	"Man hat Sie als zuverlässig eingestuft. Ihr Name steht auf der Liste derer, die zur Mitarbeit bereit sind."`
+				goto weiter
+			label laut
+			`	"In Ihrer Akte steht, dass Sie in BIJUNA ein unpassendes Wort gesagt haben. Das ist vergessen. Mit der heutigen Meldung haben Sie sich rehabilitiert."`
+			label weiter
+			`	Sie überweist dir <payment>, deutlich mehr, als du für die Fahrt erwartet hättest. Dann sagt sie, ohne dass es nach Drohung klingt: "Die Wracks werden gesichert. Sicherungstrupps sind unterwegs. Eine Teilnahme Ihrer Freunde bei der Gilde oder bei den Minern ist nicht erforderlich."`
+
+
+mission "FERRUM Akt2 [6 Ruf aus TAMINO]"
+	name "Ruf nach <planet>"
+	description "Dr. Sanna Veyra vom Research Collective bittet dich per Funk nach <destination> im System TAMINO. Bezahlung: <payment>."
+	destination "TAMINO I-1"
+	to offer
+		has "ferrum akt2 fertig"
+	on offer
+		conversation
+			`Dein Funk schaltet sich ein, mitten im Landeanflug, ohne dass du ihn berührt hättest. Eine ruhige Frauenstimme, trocken und präzise.`
+			`	"Hier spricht Dr. Sanna Veyra vom Research Collective, TAMINO I-1. Wir haben Ihre Fahrt verfolgt. Wir haben das Klopfen ebenfalls gemessen, seit drei Monaten. Wir wissen nicht, ob es aus den Wracks kommt oder ob die Wracks es nur wiedergeben."`
+			`	"Wir können mit unseren Instrumenten mehr tun, als Sie ahnen. Aber nicht allein. Wir brauchen jemanden, der in allen Lagern gewesen ist und trotzdem noch Zutritt hat. Kommen Sie nach TAMINO I-1. Die Landegebühr übernehmen wir. Bezahlung: <payment>."`
+			choice
+				`	"Ich komme."`
+					accept
+				`	"Ich überlege es mir."`
+					defer
+	on accept
+		log "Dr. Sanna Veyra vom Research Collective hat dich nach TAMINO I-1 gerufen. Sie misst das Klopfen seit drei Monaten und glaubt, dass die grauen Wracks es nur wiedergeben."
+		log "Minor People" "Sanna Veyra" `Forscherin beim Research Collective auf TAMINO I-1. Trocken, präzise, und überzeugt, dass das Klopfen aus den Toren selbst kommt.`
+	on complete
+		payment 5000
+		conversation
+			`TAMINO I-1 ist eng, zweckmäßig, kühl. Gänge, Schotten, Leitungen. Dr. Sanna Veyra empfängt dich an der Schleuse, die Arme verschränkt, den Blick auf die Anzeige hinter dir.`
+			`	"Sie sind der Pilot mit den Wracks", sagt sie. Es klingt nicht wie ein Vorwurf. Sie überweist dir <payment>. "Kommen Sie. Ich muss Ihnen etwas zeigen, das in keinem Bericht steht."`
+			`	Hinter ihr, im Labor, hängt über dem Tisch eine Karte der Torstrecken. Jeder Fundort eines grauen Wracks ist mit einem roten Punkt markiert. Es sind mehr als hundert.`

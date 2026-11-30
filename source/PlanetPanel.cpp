@@ -23,6 +23,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "Conversation.h"
 #include "ConversationPanel.h"
 #include "DialogPanel.h"
+#include "ErzhallePanel.h"
 #include "text/FontSet.h"
 #include "text/Format.h"
 #include "GameData.h"
@@ -231,6 +232,10 @@ void PlanetPanel::Draw()
 
 		if(hasOutfitter)
 			info.SetCondition("has outfitter");
+
+		// FERRUM (Mining Schritt 3): Bergbau-Stationen haben eine Erzhalle (Lager + Raffinerie).
+		if(planet.Attributes().contains("refinery"))
+			info.SetCondition("has ore hall");
 	}
 
 	const Interface *ui = GameData::Interfaces().Get(Screen::Width() < 1280 ? "planet (small screen)" : "planet");
@@ -311,6 +316,12 @@ bool PlanetPanel::KeyDown(SDL_Keycode key, Uint16 mod, const Command &command, b
 	{
 		UI::PlaySound(UI::UISound::NORMAL);
 		GetUI().Push(new OutfitterPanel(player, outfitterStock));
+		return true;
+	}
+	else if(key == 'e' && hasAccess && planet.Attributes().contains("refinery"))
+	{
+		UI::PlaySound(UI::UISound::NORMAL);
+		GetUI().Push(new ErzhallePanel(player));
 		return true;
 	}
 	else if(key == 'j' && hasAccess && planet.GetPort().HasService(Port::ServicesType::JobBoard))

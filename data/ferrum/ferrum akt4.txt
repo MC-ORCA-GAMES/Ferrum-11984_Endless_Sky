@@ -1,0 +1,166 @@
+# FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 4 Verrat (Missionen 1-4 von Akt 4).
+# Faehrt fort nach "ferrum akt3 teil2.txt" ([7 Der Kompass]: Mira Halden erkennt, dass die Sperrung der Strecke TRIVAR <-> KARDOX-SYSTEM ein Befehl war).
+# Kette (linear): [1 Der Schacht] TRIVAR III-1 -> TAROHI I-1 | [2 Der Befehl] TAROHI I-1 -> TRIVAR III-1 | [3 Die Einladung] TRIVAR III-1 -> KARDOX-SYSTEM I-1 | [4 Die Wahrheit] KARDOX-SYSTEM I-1 -> TRIVAR III-1.
+# ENTSCHEIDUNG in [3] (Osk Dremmel bietet dir einen Platz in der Authority an), setzt genau eine Bedingung:
+#     "ferrum akt4 dremmel"  -> du nimmst an     |  "ferrum akt4 gegen" -> du lehnst ab, Strecke soll geoeffnet werden  |  "ferrum akt4 spiel" -> du tust nur so
+# Ende: "ferrum akt4 fertig" (Bedingung fuer Akt 5, Zentrum mit 3 Enden).
+# Liest: "ferrum akt1 gesprochen/schweigen" (Rue in [2]), "ferrum akt3 antwort/still" (Dremmel in [3]), "ferrum akt4 dremmel/gegen/spiel" (Mira in [4]).
+# VERRAT: Mira Halden hat die Kopie des Sperrbefehls schon vor deiner Ankunft an Dremmel gemeldet. Veyras Funk ist seitdem still.
+# Neue Figuren: keine. Wiederkehrend: Mira Halden (TRIVAR III-1), Janek Rue (TAROHI I-1), Osk Dremmel (KARDOX-SYSTEM I-1). Fraktionsname KARDOX (30.11. von KASKADA umgestellt, siehe ferrum_umbenennen.py).
+# TOR: [3] stellt die Strecke TRIVAR <-> KARDOX-SYSTEM per Event "ferrum tor ausfall 1 behoben" wieder her (sonst waere KARDOX-SYSTEM ohne Zugang), [4] sperrt sie am Ende erneut ("ferrum tor ausfall 1"). Akt 5 muss sie mit Miras roter Karte oeffnen.
+# Pruefen: python tools/ferrum_missionen_pruefen.py
+
+
+mission "FERRUM Akt4 [1 Der Schacht]"
+	name "Schlüsselkarte nach <planet>"
+	description "Bringe Mira Haldens Schlüsselkarte von <origin> zu Werkmeister Janek Rue nach <destination>, einen Sprung weit. Er soll das Archiv der Torwerkstatt für sie öffnen. Bezahlung: <payment>."
+	cargo "Schlüsselkarte" 1
+	source "TRIVAR III-1"
+	destination "TAROHI I-1"
+	to offer
+		has "ferrum akt3 fertig"
+	on offer
+		conversation
+			`Mira hat den Becher gegen eine Karte getauscht, so groß wie ein Daumennagel. Sie hält sie dir hin und sieht sich dabei um, als würde jemand zuhören.`
+			`	"Das Originalprotokoll liegt nicht hier. Es liegt in der Torwerkstatt von TAROHI, im Archivschacht. Janek Rue hat die Schlüsselgewalt. Ich kann nicht selbst hin, man beobachtet mich." Sie schluckt. "Wirklich. Ich bitte Sie."`
+			choice
+				`	"Ich bringe sie hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Mira Halden hat das Originalprotokoll der Sperrung im Archivschacht der Torwerkstatt von TAROHI. Du bringst ihre Schlüsselkarte von TRIVAR III-1 zu Janek Rue nach TAROHI I-1."
+	on complete
+		payment 30000
+		conversation
+			`Janek Rue steht in der Werkstatt zwischen Spulen und Ersatzteilen, so wie du ihn in Erinnerung hast. Er nimmt die Karte entgegen, dreht sie zweimal um und steckt sie in einen Schlitz, den du für einen Lüftungsschacht gehalten hast.`
+			`	"Ich habe gewartet, dass jemand fragt", sagt er. "Seit Monaten. Es hat niemand gefragt." Er überweist dir <payment>. "Warten Sie hier. Das Band liegt unten, und der Weg dorthin ist nicht schön."`
+
+
+mission "FERRUM Akt4 [2 Der Befehl]"
+	name "Datenband nach <planet>"
+	description "Bringe das Datenband mit dem Originalprotokoll der Sperrung von <origin> zu Mira Halden nach <destination>, einen Sprung weit. Bezahlung: <payment>."
+	cargo "Datenband (Sperrprotokoll)" 1
+	source "TAROHI I-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt4 [1 Der Schacht]: done"
+	on offer
+		conversation
+			`Rue kommt mit einem Datenband zurück, das so lange im Archiv lag, dass es nach kaltem Metall riecht. Er wischt es mit dem Ärmel ab.`
+			branch gesprochen
+				has "ferrum akt1 gesprochen"
+			`	"Sie haben damals geschwiegen, als es drauf ankam", sagt er. "Ich hab's nicht vergessen. Heute vielleicht nicht mehr so wichtig."`
+				goto weiter
+			label gesprochen
+			`	"Sie haben damals in BIJUNA etwas gesagt, das keiner sagen wollte", sagt er. "Deshalb gebe ich Ihnen das hier."`
+			label weiter
+			`	"Auf dem Band steht nicht nur, dass der Befehl von Dremmel kam. Er trägt auch einen Zusatz, den ich nicht verstehe: Kernzugang unterbunden. Ich weiß nicht, was das heißt. Aber Mira wird es wissen."`
+			choice
+				`	"Ich bringe es zu ihr."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Das Originalprotokoll der Sperrung trägt Dremmels Namen und den Zusatz 'Kernzugang unterbunden'. Du bringst das Datenband von TAROHI I-1 zu Mira Halden nach TRIVAR III-1."
+	on complete
+		payment 40000
+		conversation
+			`Mira legt das Band in ein Lesegerät und tippt, ohne die Augen vom Bildschirm zu nehmen. Zwei Minuten lang sagt sie nichts. Dann lehnt sie sich zurück.`
+			`	"Kernzugang unterbunden", sagt sie. "Das heißt, dass jemand diese Strecke nicht hat sperren lassen, weil sie kaputt war. Sondern weil sie irgendwo hinführt." Sie sieht dich an. "Dremmel sagt, er wolle Sie sprechen. Heute noch. Ich habe ihn gefragt, ob das nötig sei. Er sagte ja."`
+			`	Sie überweist dir <payment>. Etwas an der Art, wie sie "gefragt" sagt, bleibt hängen. Aber du lässt es vorerst.`
+
+
+mission "FERRUM Akt4 [3 Die Einladung]"
+	name "Zu Amtsleiter Dremmel"
+	description "Osk Dremmel, Amtsleiter der KARDOX AUTHORITY, will dich in <destination> sprechen. Ein Sprung von <origin> aus."
+	source "TRIVAR III-1"
+	destination "KARDOX-SYSTEM I-1"
+	to offer
+		has "FERRUM Akt4 [2 Der Befehl]: done"
+	on offer
+		conversation
+			`Auf dem Pult in der Torwerkstatt blinkt eine Nachricht. Kein Absender, nur ein Stempel der KARDOX AUTHORITY und ein Satz: "Der Amtsleiter bittet um ein Gespräch. Heute noch. Das Tor nach KARDOX-SYSTEM wird für Ihre Anreise freigegeben."`
+			choice
+				`	"Ich fliege hin."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Amtsleiter Osk Dremmel hat dich nach KARDOX-SYSTEM I-1 bestellt, zu einem Gespräch über die gesperrte Torstrecke."
+		event "ferrum tor ausfall 1 behoben"
+	on complete
+		payment 50000
+		conversation
+			`Osk Dremmel empfängt dich im selben Büro mit den hohen Decken wie damals. Er lächelt, und sein Händedruck ist derselbe wie ein Stempel. Auf dem Tisch liegt, ohne Umschlag, das Datenband mit dem Sperrprotokoll.`
+			`	"Sie haben es gefunden", sagt er. "Gut. Das erspart uns viele Worte." Er sagt es ohne Ärger. "Mira Halden hat mich gestern angerufen und gesagt, dass Sie auf dem Weg sind. Sie ist sehr gewissenhaft."`
+			`	Du merkst, wie sich etwas in deinem Magen umdreht. Dremmel lächelt noch immer. "Die Strecke ist nicht kaputt. Sie ist gesperrt, weil das Klopfen jedes Mal lauter wird, wenn jemand sie benutzt. Wir haben es früh gemerkt. Wir haben die Strecke geschlossen, und es wurde ruhiger. Das war alles, was wir tun konnten."`
+			branch antwort
+				has "ferrum akt3 antwort"
+			`	"Sie haben, wenn mich meine Quellen nicht täuschen, nur zugehört. Das ist klug. Ich biete Ihnen deshalb einen Platz im Amt an, mit Zugang zu allen Akten. Ihr Freund Veyra und seine Leute..." Er macht eine Pause. "Sie wissen nicht, wie gefährlich das ist."`
+				goto weiter
+			label antwort
+			`	"Sie haben zurückgeklopft", sagt er, und zum ersten Mal klingt er nicht mehr freundlich. "Das haben wir befürchtet. Seitdem ist die Strecke lauter geworden. Ich biete Ihnen deshalb einen Platz im Amt an, mit Zugang zu allen Akten. Besser unter Aufsicht als ohne."`
+			label weiter
+			`	Er überweist dir <payment>. "Entscheiden Sie. Sie bekommen den Platz, die Akten und Schutz vor dem Collective, oder Sie bekommen nichts, und die Strecke bleibt zu."`
+			choice
+				`	"Ich nehme an."`
+					goto dremmel
+				`	"Nein. Die Strecke wird geöffnet."`
+					goto gegen
+				`	"Ich überlege es mir." (Du lässt ihn glauben, du würdest annehmen.)`
+					goto spiel
+			label dremmel
+			action
+				set "ferrum akt4 dremmel"
+			`	Dremmel nickt, ohne zu triumphieren. "Eine vernünftige Entscheidung. Melden Sie sich bei Mira Halden, sie wird Sie in alles einweisen." Er schiebt dir eine Dienstkarte über den Tisch. Sie ist warm.`
+				goto ende
+			label gegen
+			action
+				set "ferrum akt4 gegen"
+			`	Er sieht dich an, als hätte er nichts anderes erwartet. "Dann gehen Sie. Die Wege, auf denen Sie jetzt unterwegs sind, kenne ich besser als Sie. Sagen Sie Mira, dass ich sie nicht mehr brauche." Er wendet sich ab.`
+				goto ende
+			label spiel
+			action
+				set "ferrum akt4 spiel"
+			`	Dremmel mustert dich lange. Dann lächelt er wieder, dünn. "Natürlich. Tun Sie das. Sagen Sie Mira, ich bin zuversichtlich."`
+			label ende
+
+
+mission "FERRUM Akt4 [4 Die Wahrheit]"
+	name "Zurück zu Mira Halden"
+	description "Fliege von <origin> zurück nach <destination>, einen Sprung weit, und stelle Mira Halden zur Rede. Bezahlung: <payment>."
+	source "KARDOX-SYSTEM I-1"
+	destination "TRIVAR III-1"
+	to offer
+		has "FERRUM Akt4 [3 Die Einladung]: done"
+	on offer
+		conversation
+			`Auf dem Rückweg zur Rampe fällt dir ein, was Dremmel nebenbei gesagt hat: gestern angerufen. Mira hatte Zeit gehabt, dir das Band abzunehmen und es zu lesen. Sie hatte sich nur nicht die Zeit genommen, dir zu sagen, dass sie ihn vorher gemeldet hatte.`
+			choice
+				`	"Ich fliege zurück und rede mit ihr."`
+					accept
+				`	"Gib mir einen Moment."`
+					defer
+	on accept
+		log "Dremmel wusste, dass du auf dem Weg warst: Mira Halden hat ihn angerufen. Du fliegst von KARDOX-SYSTEM I-1 zurück nach TRIVAR III-1 und stellst sie zur Rede."
+	on complete
+		payment 80000
+		set "ferrum akt4 fertig"
+		event "ferrum tor ausfall 1"
+		conversation
+			`Mira sitzt an der Werkbank, die Hände zwischen den Knien, und sieht dich nicht an, als du eintrittst.`
+			branch dremmel
+				has "ferrum akt4 dremmel"
+			branch gegen
+				has "ferrum akt4 gegen"
+			`	"Sie haben mich angelogen", sagt sie. Ihre Stimme zittert. "Ich weiß, dass Sie nicht angenommen haben. Er hat mich vorhin angerufen und gesagt, Sie spielen mit ihm. Sie müssen mir glauben: Ich wollte, dass er Sie nur anhört."`
+				goto weiter
+			label dremmel
+			`	"Sie haben angenommen", sagt sie. "Ich dachte, Sie würden es nicht tun." Sie klingt nicht triumphierend, sondern müde. "Ich habe ihn gemeldet, weil man mich dazu gezwungen hat. Ich dachte, wenn ich ihm gebe, was er will, lässt er mich in Ruhe. Das war ein Fehler. Aber Sie sind ihm jetzt näher, als ich es war."`
+				goto weiter
+			label gegen
+			`	"Sie haben abgelehnt", sagt sie leise. "Dann sind wir beide draußen. Ich habe ihn gestern gemeldet, weil er drohte, mir die Lizenz zu entziehen. Ich dachte, ich kann beides: ihm helfen und Ihnen. Das ging nicht."`
+			label weiter
+			`	Sie hebt den Kopf und hält dir etwas hin. Eine zweite Schlüsselkarte, anders als die erste. Rot. "Das ist die Wartungskarte der gesperrten Strecke. Sie öffnet das Tor. Dremmel weiß nicht, dass ich sie habe."`
+			`	Sie überweist dir <payment>. "Ich habe Sie verraten. Das lässt sich nicht gutmachen. Aber das hier lässt sich vielleicht gebrauchen. Das Tor liegt am Rand von TRIVAR. Die Strecke führt in den Kern. Und Veyra schweigt seit gestern. Ich glaube, die Authority hat TAMINO abgeschaltet."`

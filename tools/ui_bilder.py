@@ -158,6 +158,45 @@ def begleiter_hintergrund(lines):
     return out, n
 
 
+# Erzhalle (Mining Schritt 3): Knopf im Planetenfenster, nur an Stationen mit dem Attribut "refinery"
+# (Bedingung "has ore hall", gesetzt in PlanetPanel::Draw). Rechte Spalte, freier Platz zwischen Crew und Abflug.
+ERZHALLE_BLOECKE = {'interface "planet"': 340, 'interface "planet (small screen)"': 280}
+ERZHALLE_Y = 255
+
+
+def erzhalle_knopf(lines):
+    """Fuegt in `interface "planet"` und `interface "planet (small screen)"` den Knopf `Erzhalle (_E)` ein (hinter dem
+    Crew-Knopf). Idempotent. Gibt (Zeilen, Anzahl eingefuegter Knoepfe) zurueck."""
+    if any(l.strip() == 'button e "Erzhalle (_E)"' for l in lines):
+        return lines, 0
+    out, n, x, nach_crew = [], 0, None, False
+    for l in lines:
+        if l.startswith("interface "):
+            x = ERZHALLE_BLOECKE.get(l.rstrip())
+            nach_crew = False
+        elif x is not None:
+            if l.startswith("\tbutton h "):
+                nach_crew = True
+            elif nach_crew and not l.startswith("\t\t"):
+                # Ende des Crew-Knopfes: Erzhalle-Knopf davor einfuegen
+                out += ['\t',
+                        '\tvisible if "has ore hall"',
+                        '\tsprite "ui/ferrum/knopf 140x40"',
+                        '\t\thover "ui/ferrum/knopf 140x40 hover"',
+                        '\t\tinactive "ui/ferrum/knopf 140x40 inaktiv"',
+                        f"\t\tcenter {x} {ERZHALLE_Y}",
+                        '\tbutton e "Erzhalle (_E)"',
+                        f"\t\tcenter {x} {ERZHALLE_Y}",
+                        "\t\tdimensions 140 40",
+                        "\t\tsize 18",
+                        "\t\talign right",
+                        "\t\tpad 10 0"]
+                n += 1
+                nach_crew = False
+        out.append(l)
+    return out, n
+
+
 # Knopfleiste (MainPanel): Groessen = 70x30-Zelle, 2x2 Zellen, 2 und 3 Zellen breit (Abstand 3)
 LEISTE_GROESSEN = [(70, 30), (143, 63), (143, 30), (216, 30)]
 
@@ -193,6 +232,8 @@ def main():
         print(f"Planetenbild: {n} Stelle(n) nach unten geschoben" + (" (schon erledigt)" if n == 0 else ""))
         lines, n = begleiter_hintergrund(lines)
         print(f"Begleiter-Anzeige: {n} Hintergrund eingefuegt" + (" (schon erledigt)" if n == 0 else ""))
+        lines, n = erzhalle_knopf(lines)
+        print(f"Erzhalle-Knopf: {n} Stelle(n) eingefuegt" + (" (schon erledigt)" if n == 0 else ""))
         FILE.write_text("\n".join(lines), encoding="utf-8")
     elif cmd == "bauen" and len(sys.argv) >= 4:
         lines = (ORIG if ORIG.exists() else FILE).read_text(encoding="utf-8").split("\n")

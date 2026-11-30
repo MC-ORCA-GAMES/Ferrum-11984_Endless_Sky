@@ -33,6 +33,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "Government.h"
 #include "Logger.h"
 #include "Messages.h"
+#include "OreMarket.h"
 #include "Outfit.h"
 #include "Person.h"
 #include "PilotProfile.h"
@@ -2084,6 +2085,12 @@ bool PlayerInfo::TakeOff(UI &ui, const bool distributeCargo)
 				// Compute the total value for each type of excess outfit.
 				if(!count)
 					continue;
+				// Erz und Barren: Marktpreis des Systems (OreMarket), ohne Bestand der Station.
+				if(OreMarket::IsTraded(outfit))
+				{
+					income += OreMarket::Value(system, outfit, day, count);
+					continue;
+				}
 				int64_t cost = depreciation.Value(outfit, day, count);
 				for(int i = 0; i < count; ++i)
 					stockDepreciation.Buy(outfit, day, &depreciation);

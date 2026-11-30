@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FERRUM: Endless Sky – MC ORCA Games</title>
+<meta name="description" content="FERRUM: Endless Sky – ein deutsches Weltraum-Spiel mit eigener Galaxie, Fraktionen und KASKADA-Schiffen. Kostenlos, Windows, mit eigenem Launcher.">
+<meta property="og:title" content="FERRUM: Endless Sky">
+<meta property="og:description" content="Eine eigene Galaxie, sieben Fraktionen, ein Schiff. Dein Weg. Jetzt mit Launcher herunterladen.">
+<meta property="og:image" content="bilder/station.png">
+<link rel="icon" href="bilder/kardox-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#04080f; --navy:#0b1220; --panel:#0f1a2c; --line:#26354d;
+  --orange:#ff8a1a; --ember:#e8761a; --amber:#ffb43a; --gold:#ffd27a;
+  --warm:#ede6d9; --steel:#8d98a4; --ok:#7be39a;
+  --ui:'Rajdhani','Segoe UI',system-ui,sans-serif; --txt:'Inter','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--warm);font:16px/1.6 var(--txt);
+  background-image:radial-gradient(1200px 600px at 75% -10%,rgba(255,138,26,.14),transparent 60%),radial-gradient(900px 500px at -10% 40%,rgba(60,110,200,.10),transparent 60%);
+  background-attachment:fixed}
+a{color:var(--amber)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(4,8,15,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px var(--ui);letter-spacing:3px;color:var(--orange);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:6px}
+nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+nav a{font:600 14px var(--ui);letter-spacing:2px;text-transform:uppercase;color:var(--warm);text-decoration:none;padding:8px 12px;border-radius:4px}
+nav a:hover{background:rgba(255,138,26,.14);color:var(--gold)}
+.btn{display:inline-block;font:700 17px var(--ui);letter-spacing:3px;text-transform:uppercase;text-decoration:none;color:#1a0d00;background:linear-gradient(180deg,var(--amber),var(--orange));padding:15px 34px;border-radius:3px;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);box-shadow:0 0 28px rgba(255,138,26,.35)}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:var(--gold);box-shadow:none;border:1px solid var(--ember);clip-path:none;border-radius:3px;padding:14px 28px}
+.btn.ghost:hover{background:rgba(255,138,26,.14)}
+.hero{padding:64px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
+.kicker{font:600 14px var(--ui);letter-spacing:5px;color:var(--ember);text-transform:uppercase}
+h1{font:700 clamp(40px,7vw,76px)/1 var(--ui);letter-spacing:4px;margin:10px 0 14px;color:#fff;text-transform:uppercase}
+h1 span{color:var(--orange)}
+.lead{font-size:19px;color:#d9d2c4;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0 12px}
+.small{font-size:13px;color:var(--steel)}
+.hero figure{margin:0;text-align:center;position:relative}
+.hero figure img{max-height:520px;max-width:100%;filter:drop-shadow(0 0 40px rgba(255,138,26,.35))}
+.hero figcaption{font:600 12px var(--ui);letter-spacing:3px;text-transform:uppercase;color:var(--steel);margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:10px 0 0}
+.stats div{background:var(--navy);padding:18px;text-align:center}
+.stats b{display:block;font:700 34px var(--ui);color:var(--orange);letter-spacing:2px}
+.stats span{font:500 12px var(--ui);letter-spacing:3px;text-transform:uppercase;color:var(--steel)}
+section{padding:64px 0}
+h2{font:700 30px var(--ui);letter-spacing:5px;text-transform:uppercase;margin:0 0 8px;color:var(--orange)}
+.sub{color:var(--steel);margin:0 0 30px;max-width:640px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(180deg,rgba(255,138,26,.06),transparent),var(--panel);border:1px solid var(--line);padding:22px;border-radius:4px}
+.card h3{font:700 19px var(--ui);letter-spacing:3px;text-transform:uppercase;margin:0 0 8px;color:var(--gold)}
+.card p{margin:0;color:#cfc8ba;font-size:15px}
+.fleet{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ship{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:14px 14px 12px;text-align:center}
+.ship .img{height:130px;display:flex;align-items:center;justify-content:center}
+.ship img{max-width:100%;max-height:120px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.6))}
+.ship b{display:block;font:700 18px var(--ui);letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.ship span{font-size:13px;color:var(--steel)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{position:relative;background:var(--panel);border:1px solid var(--line);padding:56px 22px 22px;border-radius:4px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:14px;font:700 34px var(--ui);color:var(--orange)}
+.step h3{font:700 18px var(--ui);letter-spacing:3px;text-transform:uppercase;margin:0 0 6px;color:var(--gold)}
+.step p{margin:0;font-size:15px;color:#cfc8ba}
+.dl{background:linear-gradient(135deg,rgba(255,138,26,.16),rgba(255,138,26,.04));border:1px solid var(--ember);padding:34px;border-radius:4px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin-top:24px}
+.dl h3{font:700 24px var(--ui);letter-spacing:4px;text-transform:uppercase;margin:0 0 6px;color:#fff}
+.dl p{margin:0;color:#d9d2c4;font-size:15px}
+.facts{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--steel)}
+.facts li::before{content:"●";color:var(--ok);margin-right:7px;font-size:9px;vertical-align:2px}
+.fac{display:flex;flex-wrap:wrap;gap:8px}
+.fac span{font:600 13px var(--ui);letter-spacing:2px;text-transform:uppercase;border:1px solid var(--line);padding:7px 12px;border-radius:2px;color:var(--warm);background:var(--panel)}
+.note{border-left:3px solid var(--ember);background:var(--panel);padding:14px 18px;color:#cfc8ba;font-size:15px;margin-top:22px}
+footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--steel);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer p{margin:0;max-width:620px}
+@media(max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}.hero figure{order:-1}.hero figure img{max-height:320px}
+  .cards,.steps{grid-template-columns:1fr}.fleet{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}
+  nav a:not(.keep){display:none}
+}
+@media(max-width:480px){.btn{width:100%;text-align:center}.hero{padding-top:36px}.dl{padding:22px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="bilder/kardox-logo.png" alt="">FERRUM</a>
+  <nav><a href="#spiel">Spiel</a><a href="#flotte">Flotte</a><a href="#download" class="keep">Download</a><a href="#quellcode">Quellcode</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <div class="kicker">MC ORCA Games präsentiert</div>
+    <h1>FERRUM<br><span>Endless Sky</span></h1>
+    <p class="lead">Eine eigene Galaxie, sieben Fraktionen und ein Schiff, das du dir verdienen musst. Du startest in TRIVAR, am Rand der KARDOX-MARK. Wohin dich dein Weg führt, entscheidest du.</p>
+    <div class="cta">
+      <a class="btn" href="#download" data-dl>Launcher herunterladen</a>
+      <a class="btn ghost" href="#spiel">Mehr erfahren</a>
+    </div>
+    <div class="small">Kostenlos · Windows 10/11 · komplett auf Deutsch · frühe Version in Entwicklung</div>
+  </div>
+  <figure>
+    <img src="bilder/station.png" alt="Die Kardox-Handelsstation in TRIVAR">
+    <figcaption>Die Kardox-Handelsstation, Knotenpunkt von TRIVAR</figcaption>
+  </figure>
+</div>
+<div class="wrap"><div class="stats">
+  <div><b>500+</b><span>Sternensysteme</span></div>
+  <div><b>7</b><span>Fraktionen</span></div>
+  <div><b>15</b><span>KASKADA-Schiffe</span></div>
+  <div><b>DE</b><span>Komplett deutsch</span></div>
+</div></div>
+</div>
+
+<section id="spiel"><div class="wrap">
+  <h2>Das Spiel</h2>
+  <p class="sub">FERRUM: Endless Sky ist eine Mod-Version des Weltraum-Spiels Endless Sky: Du fliegst, handelst, kämpfst und baust Erz ab, in einer Galaxie, die für dieses Spiel neu entstanden ist.</p>
+  <div class="cards">
+    <div class="card"><h3>Eigene Galaxie</h3><p>Über 500 Systeme mit Sprungtoren, Regionen und Stationen. Alles beginnt im Knotenpunkt TRIVAR, von dem aus mehrere Tore in alle Richtungen führen.</p></div>
+    <div class="card"><h3>Sieben Fraktionen</h3><p>KARDOX AUTHORITY, SECURITY DIRECTORATE, FRONTIER TRADERS, INDEPENDENT MINERS, RESEARCH COLLECTIVE, SALVAGE GUILD und PIRATE CLANS. Jede hat ihre eigenen Gebiete und Ziele.</p></div>
+    <div class="card"><h3>Handel &amp; Bergbau</h3><p>Fracht ausliefern, Aufträge annehmen, Asteroidenfelder abbauen und Erz direkt in den Frachtraum laden. Die Stationen verkaufen Ausrüstung passend zu ihrer Zone.</p></div>
+    <div class="card"><h3>Kaskada-Flotte</h3><p>Von schnellen Aufklärern bis zum Flaggschiff Mahlstrom: 15 eigene Schiffe, die du in der Kardox Werft in TRIVAR kaufen kannst.</p></div>
+    <div class="card"><h3>Eigene Oberfläche</h3><p>Neues Cockpit, Begleiter-Anzeige, Sternkarte mit Regionen und Toren. Alles im orangefarbenen FERRUM-Look.</p></div>
+    <div class="card"><h3>Immer aktuell</h3><p>Der Launcher prüft beim Start, ob es eine neue Version gibt, und lädt nur das Geänderte nach.</p></div>
+  </div>
+  <div class="note">Das Spiel ist in Entwicklung. Manches ist noch Platzhalter, und es kann Fehler geben. Rückmeldungen sind willkommen.</div>
+</div></section>
+
+<section id="flotte"><div class="wrap">
+  <h2>Die Kaskada-Flotte</h2>
+  <p class="sub">Ausgewogene Serienbauer mit eleganten Rümpfen: Bronze, Graphit und Gold, dazu orangefarbene Leuchtlinien. Eine Auswahl der Schiffe:</p>
+  <div class="fleet">
+    <div class="ship"><div class="img"><img src="bilder/gischt.png" alt="Gischt"></div><b>Gischt</b><span>Jäger</span></div>
+    <div class="ship"><div class="img"><img src="bilder/welle.png" alt="Welle"></div><b>Welle</b><span>Korvette</span></div>
+    <div class="ship"><div class="img"><img src="bilder/brandung.png" alt="Brandung"></div><b>Brandung</b><span>Fregatte</span></div>
+    <div class="ship"><div class="img"><img src="bilder/sturmflut.png" alt="Sturmflut"></div><b>Sturmflut</b><span>Zerstörer</span></div>
+    <div class="ship"><div class="img"><img src="bilder/katarakt.png" alt="Katarakt"></div><b>Katarakt</b><span>Schwerer Bergbauer</span></div>
+    <div class="ship"><div class="img"><img src="bilder/delta.png" alt="Delta"></div><b>Delta</b><span>Massengut-Frachter</span></div>
+    <div class="ship"><div class="img"><img src="bilder/sturzbach.png" alt="Sturzbach"></div><b>Sturzbach</b><span>Großes Kampfschiff</span></div>
+    <div class="ship"><div class="img"><img src="bilder/mahlstrom.png" alt="Mahlstrom"></div><b>Mahlstrom</b><span>Flaggschiff</span></div>
+  </div>
+</div></section>
+
+<section id="download"><div class="wrap">
+  <h2>Download</h2>
+  <p class="sub">Du lädst nur den kleinen Launcher herunter. Er holt das komplette Spiel selbst, prüft jede Datei und hält es aktuell.</p>
+  <div class="steps">
+    <div class="step"><h3>Launcher laden</h3><p>Lade <b>FERRUM-Launcher.exe</b> herunter (ca. 10 MB) und starte sie per Doppelklick.</p></div>
+    <div class="step"><h3>Installieren</h3><p>Klicke auf <b>INSTALLIEREN</b>. Das Spiel ist ca. 400 MB groß. Bricht die Verbindung ab, geht es später dort weiter, wo es aufgehört hat.</p></div>
+    <div class="step"><h3>Starten</h3><p>Klicke auf <b>STARTEN</b>. Bei neuen Versionen zeigt der Knopf <b>UPDATE</b>.</p></div>
+  </div>
+  <div class="dl">
+    <div>
+      <h3>FERRUM-Launcher für Windows</h3>
+      <p>Kostenlos · keine Anmeldung · kein Python nötig</p>
+      <ul class="facts"><li>Windows 10 / 11</li><li>Edge oder Chrome (bei Windows dabei)</li><li>ca. 400 MB Speicherplatz</li></ul>
+    </div>
+    <a class="btn" href="#" data-dl id="dlBtn">Jetzt herunterladen</a>
+  </div>
+  <p class="small" style="margin-top:12px">Windows warnt bei neuen, unbekannten Programmen eventuell mit „Der Computer wurde durch Windows geschützt“. Klicke dann auf „Weitere Informationen“ und „Trotzdem ausführen“. Das Programm ist nicht digital signiert.</p>
+</div></section>
+
+<section id="fraktionen"><div class="wrap">
+  <h2>Fraktionen</h2>
+  <p class="sub">Dein Ruf bei den Fraktionen entscheidet, wer dich willkommen heißt und wer auf dich schießt.</p>
+  <div class="fac"><span>Kardox Authority</span><span>Security Directorate</span><span>Frontier Traders</span><span>Independent Miners</span><span>Research Collective</span><span>Salvage Guild</span><span>Pirate Clans</span></div>
+</div></section>
+
+<section id="quellcode"><div class="wrap">
+  <h2>Quellcode &amp; Lizenz</h2>
+  <p class="sub">FERRUM: Endless Sky ist eine veränderte Version von <a href="https://endless-sky.github.io/" rel="noopener">Endless Sky</a> und steht wie das Original unter der GNU General Public License (GPL-3.0). Den vollständigen Quellcode gibt es offen auf GitHub.</p>
+  <a class="btn ghost" href="#" id="srcBtn" rel="noopener">Quellcode auf GitHub</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>© MC ORCA Games. FERRUM: Endless Sky ist ein inoffizielles Fan-Projekt auf Basis von Endless Sky (GPL-3.0 oder neuer; Grafiken und Klänge CC-BY-SA bzw. Public Domain, siehe credits.txt im Spiel). Es steht in keiner Verbindung zu den Entwicklern von Endless Sky.</p>
+  <p style="text-align:right"><a href="#top">Nach oben</a></p>
+</div></footer>
+
+<script>
+// === HIER ANPASSEN ===
+const CONFIG = {
+  // Direkter Link zur Launcher-EXE. Bei GitHub: im Repo unter "Releases" die EXE hochladen,
+  // dann ist dieser Link ".../releases/latest/download/FERRUM-Launcher.exe" (gleich bleibender Name!).
+  launcherUrl: "https://github.com/MC-ORCA-GAMES/Ferrum-11984_Endless_Sky/releases/latest/download/FERRUM-Launcher.exe",
+  repoUrl:     "https://github.com/MC-ORCA-GAMES/Ferrum-11984_Endless_Sky"
+};
+document.getElementById('dlBtn').href = CONFIG.launcherUrl;
+document.querySelectorAll('a[data-dl]').forEach(a => { if (a.id === 'dlBtn') a.setAttribute('download',''); });
+document.getElementById('srcBtn').href = CONFIG.repoUrl;
+</script>
+</body>
+</html>

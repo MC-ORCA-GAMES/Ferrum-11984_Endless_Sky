@@ -148,6 +148,7 @@ mission "FERRUM Akt1 [4 Das Schweigen]"
 		dialog `Mira presst die Stirn an die Scheibe. "Das war kein Verschleiß", flüstert sie. "Das war ein Entschluss."`
 		dialog `Auf deinem Funk reißt der Verkehr ab, Frachter und Fähren melden sich im Durcheinander. Dann übernimmt die Wartungsleitung TRIVAR: Das Tor nach KARDOX-SYSTEM ist gesperrt. Auf unbestimmte Zeit.`
 		event "ferrum tor ausfall 1"
+		event "ferrum bilder stufe 2"
 	on complete
 		payment 30000
 		conversation

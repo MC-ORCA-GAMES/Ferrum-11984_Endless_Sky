@@ -33,10 +33,10 @@ mission "FERRUM Fracht (kurz)"
 	job
 	cargo random 5 2 .1
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 1 2
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -50,10 +50,10 @@ mission "FERRUM Passagiere (kurz)"
 	job
 	passengers 1 10 .9
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 1 2
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum passagiere besuch"
 	on complete
@@ -68,10 +68,10 @@ mission "FERRUM Fracht (mittel)"
 	job
 	cargo random 8 3 .1
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 3 5
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -85,10 +85,10 @@ mission "FERRUM Passagiere (mittel)"
 	job
 	passengers 1 10 .9
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 3 5
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum passagiere besuch"
 	on complete
@@ -103,10 +103,10 @@ mission "FERRUM Fracht (weit)"
 	job
 	cargo random 12 4 .1
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 6 10
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -120,10 +120,10 @@ mission "FERRUM Passagiere (weit)"
 	job
 	passengers 1 10 .9
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 6 10
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum passagiere besuch"
 	on complete
@@ -141,10 +141,10 @@ mission "FERRUM Eilfracht (kurz)"
 		random < 60
 	cargo random 6 2 .1
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 1 2
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -161,10 +161,10 @@ mission "FERRUM Eilfracht (mittel)"
 		random < 60
 	cargo random 6 2 .1
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 3 5
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -179,10 +179,10 @@ mission "FERRUM Erz (mittel)"
 	deadline
 	cargo "Heavy Metals" 10 4 .1
 	source
-		government "INDEPENDENT MINERS"
+		government "VESPARA"
 	destination
 		distance 2 6
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -196,10 +196,10 @@ mission "FERRUM Erz (weit)"
 	job
 	cargo "Heavy Metals" 15 5 .1
 	source
-		government "INDEPENDENT MINERS"
+		government "VESPARA"
 	destination
 		distance 5 10
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -209,15 +209,15 @@ mission "FERRUM Erz (weit)"
 
 mission "FERRUM Bergungsgut (mittel)"
 	name "Bergungsgut nach <planet>"
-	description "Die SALVAGE GUILD schickt <cargo> an <destination>. Bezahlung: <payment>."
+	description "Die THALAR schickt <cargo> an <destination>. Bezahlung: <payment>."
 	repeat
 	job
 	cargo Industrial 8 3 .1
 	source
-		government "SALVAGE GUILD"
+		government "THALAR"
 	destination
 		distance 2 6
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -226,7 +226,7 @@ mission "FERRUM Bergungsgut (mittel)"
 
 mission "FERRUM Proben (mittel)"
 	name "Proben nach <planet>"
-	description "Das RESEARCH COLLECTIVE braucht <cargo> auf <destination>, möglichst schnell und ohne Erschütterung. Bezahlung: <payment>."
+	description "Das ZARKHEN braucht <cargo> auf <destination>, möglichst schnell und ohne Erschütterung. Bezahlung: <payment>."
 	repeat
 	job
 	deadline
@@ -234,10 +234,10 @@ mission "FERRUM Proben (mittel)"
 		random < 70
 	cargo Electronics 4 2 .1
 	source
-		government "RESEARCH COLLECTIVE"
+		government "ZARKHEN"
 	destination
 		distance 2 6
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -254,10 +254,10 @@ mission "FERRUM Medizin (kurz)"
 		random < 60
 	cargo Medical 5 3 .1
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	destination
 		distance 1 4
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -274,10 +274,10 @@ mission "FERRUM Luxusgut (mittel)"
 		random < 50
 	cargo "Luxury Goods" 3 2 .1
 	source
-		government "KARDOX AUTHORITY" "FRONTIER TRADERS"
+		government "KARDOX AUTHORITY" "VANTRA"
 	destination
 		distance 2 7
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA"
 	on visit
 		dialog phrase "ferrum fracht besuch"
 	on complete
@@ -295,14 +295,14 @@ mission "FERRUM Kopfgeld (Raeuber)"
 	to offer
 		random < 55
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	npc kill
-		government "PIRATE CLANS"
+		government "NYXARA"
 		personality staying marked target tracked
 		system
 			distance 1 4
-			not government "KARDOX AUTHORITY" "SECURITY DIRECTORATE"
-		fleet "FERRUM Piraten Raeuber"
+			not government "KARDOX AUTHORITY" "ORDANT"
+		fleet "FERRUM Nyxara Raeuber"
 		dialog phrase "ferrum kopfgeld erledigt"
 		on kill
 			payment 30000
@@ -319,14 +319,14 @@ mission "FERRUM Kopfgeld (Pirat)"
 		"combat rating" > 8
 		random < 55
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	npc kill
-		government "PIRATE CLANS"
+		government "NYXARA"
 		personality staying marked target tracked
 		system
 			distance 2 6
-			government "PIRATE CLANS"
-		fleet "FERRUM Piraten"
+			government "NYXARA"
+		fleet "FERRUM Nyxara"
 		dialog phrase "ferrum kopfgeld erledigt"
 		on kill
 			payment 80000
@@ -343,14 +343,14 @@ mission "FERRUM Kopfgeld (Verband)"
 		"combat rating" > 25
 		random < 45
 	source
-		government "KARDOX AUTHORITY" "SECURITY DIRECTORATE" "FRONTIER TRADERS" "INDEPENDENT MINERS" "RESEARCH COLLECTIVE" "SALVAGE GUILD"
+		government "KARDOX AUTHORITY" "ORDANT" "VANTRA" "VESPARA" "ZARKHEN" "THALAR"
 	npc kill
-		government "PIRATE CLANS"
+		government "NYXARA"
 		personality staying marked target tracked
 		system
 			distance 3 8
-			government "PIRATE CLANS"
-		fleet "FERRUM Piraten Schwer"
+			government "NYXARA"
+		fleet "FERRUM Nyxara Schwer"
 		dialog phrase "ferrum kopfgeld erledigt"
 		on kill
 			payment 220000

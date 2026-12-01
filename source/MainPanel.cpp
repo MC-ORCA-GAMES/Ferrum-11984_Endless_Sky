@@ -20,11 +20,13 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "CategoryList.h"
 #include "CoreStartData.h"
 #include "DialogPanel.h"
+#include "ErzmarktPanel.h"
 #include "text/Format.h"
 #include "GameData.h"
 #include "Government.h"
 #include "HailPanel.h"
 #include "Interface.h"
+#include "KodexPanel.h"
 #include "shader/FillShader.h"
 #include "text/Font.h"
 #include "text/FontSet.h"
@@ -35,6 +37,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "Color.h"
 #include "MapDetailPanel.h"
 #include "MessageLogPanel.h"
+#include "MusicPlayerPanel.h"
 #include "Messages.h"
 #include "Minable.h"
 #include "Mission.h"
@@ -43,6 +46,8 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "PlayerInfo.h"
 #include "PlayerInfoPanel.h"
 #include "Preferences.h"
+#include "PreferencesPanel.h"
+#include "RufPanel.h"
 #include "Screen.h"
 #include "Ship.h"
 #include "ShipEvent.h"
@@ -64,6 +69,48 @@ namespace {
 	const double MENU_WIDTH = 150.;
 	const double MENU_ROW_HEIGHT = 22.;
 	constexpr double MINIMUM_DRAG_BOX_SIZE = 25.;
+
+	// NeoCom (linke Leiste, volle Hoehe): Eintraege und Masse.
+	constexpr double NEO_WIDTH = 48.;
+	constexpr double NEO_SIZE = 34.;
+	constexpr double NEO_GAP = 4.;
+	constexpr double NEO_GROUP_GAP = 16.;
+	constexpr double NEO_TOP = 12.;
+
+	struct NeoEntry {
+		const char *label;
+		const char *hint;
+		const char *glyph;
+		const char *icon;
+		int id; // Nummer fuer PressNeoCom.
+		bool groupStart; // Luecke vor diesem Eintrag.
+	};
+	// Reihenfolge = Reihenfolge von oben nach unten (Gruppen durch groupStart getrennt).
+	const NeoEntry NEO_ENTRIES[] = {
+		{"Einstellungen", "Tasten, Ton, Anzeige", "Ei", "einstellungen", 7, false},
+		{"Karte", "Sternenkarte   [M]", "Ka", "karte", 2, true},
+		{"Info", "Spieler- und Schiffsinfo   [I]", "In", "info", 3, false},
+		{"Log", "Nachrichtenprotokoll", "Lg", "log", 4, false},
+		{"Erzmarkt", "Erzpreise hier und in der Naehe", "Em", "erzmarkt", 6, true},
+		{"Fraktionsruf", "Dein Ruf bei den sieben Fraktionen", "Fr", "ruf", 5, false},
+		{"Kodex", "Wissen ueber Fraktionen, Orte und Geschichte   [F10]", "Ko", "kodex", 0, true},
+		{"Musik", "Musik-Player   [F9]", "Mu", "musik", 1, false},
+	};
+	constexpr int NEO_COUNT = sizeof(NEO_ENTRIES) / sizeof(NEO_ENTRIES[0]);
+
+	// Obere Kante des Eintrags i (Bildschirmkoordinaten, y nach unten).
+	double NeoRowTop(int index)
+	{
+		double y = Screen::Top() + NEO_TOP;
+		for(int i = 0; i <= index && i < NEO_COUNT; ++i)
+		{
+			if(i > 0)
+				y += NEO_SIZE + NEO_GAP;
+			if(NEO_ENTRIES[i].groupStart)
+				y += NEO_GROUP_GAP;
+		}
+		return y;
+	}
 
 	// Mouse button bar.
 	constexpr double BAR_BUTTON_WIDTH = 70.;
@@ -228,6 +275,7 @@ void MainPanel::Draw()
 	}
 
 	DrawButtonBar();
+	DrawNeoCom();
 
 	if(!menuEntries.empty())
 	{
@@ -349,9 +397,16 @@ bool MainPanel::Click(int x, int y, MouseButton button, int clicks)
 		CloseContextMenu();
 		return true;
 	}
-	// The button bar takes left clicks (only while flying; other panels cover it).
+	// NeoCom (left edge) and the button bar take left clicks (only while flying; other panels cover them).
 	if(button == MouseButton::LEFT)
 	{
+		const int neo = NeoComAt(x, y);
+		if(neo != -1)
+		{
+			if(canClick)
+				PressNeoCom(neo);
+			return true;
+		}
 		const int hit = ButtonAt(x, y);
 		if(hit != -1)
 		{
@@ -400,8 +455,9 @@ bool MainPanel::Click(int x, int y, MouseButton button, int clicks)
 bool MainPanel::Hover(int x, int y)
 {
 	barHover = menuEntries.empty() ? ButtonAt(x, y) : -1;
+	neoHover = menuEntries.empty() ? NeoComAt(x, y) : -1;
 	if(menuEntries.empty())
-		return barHover != -1;
+		return barHover != -1 || neoHover != -1;
 
 	menuHover = MenuRowAt(x, y);
 	return true;
@@ -1066,12 +1122,9 @@ void MainPanel::BuildButtonBar()
 	place(3, 0, 2, 2, 1);
 
 	// Row 3: windows, fleet, game.
-	addCommand("Karte", "Sternkarte", Command::MAP, BarKind::SHOW, "karte");
-	place(4, 0, 0, 1, 1);
-	addCommand("Info", "Spielerinfo / Schiffe", Command::INFO, BarKind::SHOW, "fracht");
-	place(4, 1, 0, 1, 1);
+	// Karte und Info gibt es im NeoCom (linke Leiste), hier nicht doppelt.
 	addCommand("Pause", "Pause an/aus", Command::PAUSE, BarKind::TAP, "pause");
-	place(4, 2, 0, 1, 1);
+	place(4, 0, 0, 3, 1);
 	addCommand("Kampf", "Flotte: mein Ziel angreifen", Command::FIGHT, BarKind::TAP, "kampf");
 	place(4, 0, 1, 1, 1);
 	addCommand("Folgen", "Flotte: um mich sammeln", Command::GATHER, BarKind::TAP, "folgen");
@@ -1088,7 +1141,8 @@ void MainPanel::BuildButtonBar()
 void MainPanel::ButtonBarLayout(int &columns, Point &origin) const
 {
 	columns = 1;
-	origin = Point(-barWidth * .5, Screen::Bottom() - BAR_MARGIN - barHeight);
+	// ESG: um halbe NeoCom-Breite nach rechts, damit die Flottenliste (links unten) nicht in die Leiste ragt.
+	origin = Point(-barWidth * .5 + NEO_WIDTH * .5, Screen::Bottom() - BAR_MARGIN - barHeight);
 }
 
 
@@ -1100,12 +1154,8 @@ int MainPanel::ButtonAt(int x, int y) const
 	Point origin;
 	ButtonBarLayout(columns, origin);
 
-	// The tab sits right above the bar (or at the bottom when the bar is collapsed).
-	const double tabTop = barCollapsed ? Screen::Bottom() - BAR_MARGIN - BAR_TAB_HEIGHT : origin.Y() - BAR_TAB_HEIGHT - 2.;
-	if(x >= -BAR_TAB_WIDTH * .5 && x < BAR_TAB_WIDTH * .5 && y >= tabTop && y < tabTop + BAR_TAB_HEIGHT)
-		return BAR_TOGGLE;
-	if(barCollapsed)
-		return -1;
+	// Kein Ein-/Ausblenden-Tab mehr (ESG): die Leiste ist immer da.
+	barCollapsed = false;
 
 	const double dx = x - origin.X();
 	const double dy = y - origin.Y();
@@ -1195,16 +1245,6 @@ void MainPanel::DrawButtonBar() const
 		FillShader::Fill(topLeft + Point(size.first - .5, size.second * .5), Point(1., size.second), orange);
 	};
 
-	// Show/hide tab.
-	{
-		const double tabTop = barCollapsed ? Screen::Bottom() - BAR_MARGIN - BAR_TAB_HEIGHT
-			: origin.Y() - BAR_TAB_HEIGHT - 2.;
-		const Point topLeft(-BAR_TAB_WIDTH * .5, tabTop);
-		drawBox(topLeft, Size(BAR_TAB_WIDTH, BAR_TAB_HEIGHT), barHover == BAR_TOGGLE, false);
-		const string label = barCollapsed ? "Leiste einblenden" : "Leiste ausblenden";
-		font.Draw(label, topLeft + Point((BAR_TAB_WIDTH - font.Width(label)) * .5, 1.),
-			barHover == BAR_TOGGLE ? textHover : text);
-	}
 	if(barCollapsed)
 		return;
 
@@ -1260,5 +1300,121 @@ void MainPanel::DrawButtonBar() const
 		const double width = font.Width(hint) + 20.;
 		FillShader::Fill(Point(0., y + 9.), Point(width, 20.), back);
 		font.Draw(hint, Point(-width * .5 + 10., y + 2.), textHover);
+	}
+}
+
+
+
+// Index des NeoCom-Eintrags unter der Maus oder -1.
+int MainPanel::NeoComAt(int x, int y) const
+{
+	if(player.IsDead() || !player.Flagship())
+		return -1;
+	if(x < Screen::Left() || x >= Screen::Left() + NEO_WIDTH)
+		return -1;
+	for(int i = 0; i < NEO_COUNT; ++i)
+	{
+		const double y0 = NeoRowTop(i);
+		if(y >= y0 && y < y0 + NEO_SIZE)
+			return i;
+	}
+	return -1;
+}
+
+
+
+void MainPanel::DrawNeoCom() const
+{
+	if(player.IsDead() || !player.Flagship())
+		return;
+
+	const Font &font = FontSet::Get(14);
+	const Color &back = *GameData::Colors().Get("panel background");
+	const Color &text = *GameData::Colors().Get("medium");
+	const Color &textHover = *GameData::Colors().Get("bright");
+	// Farben aus dem Spiel-Theme (data/ferrum/ferrum theme.txt), nichts fest im Code.
+	const Color &navy = *GameData::Colors().Get("panel background");
+	const Color &edge = *GameData::Colors().Get("panel outline");
+	const Color &orange = *GameData::Colors().Get("active");
+	const Color &orangeFill = *GameData::Colors().Get("item selected");
+
+	// Leiste ueber die volle Hoehe, oranger Strich am rechten Rand.
+	const double left = Screen::Left();
+	FillShader::Fill(Point(left + NEO_WIDTH * .5, 0.), Point(NEO_WIDTH, Screen::Height()), navy.Transparent(.88f));
+	FillShader::Fill(Point(left + NEO_WIDTH - 1., 0.), Point(2., Screen::Height()), edge);
+
+	for(int i = 0; i < NEO_COUNT; ++i)
+	{
+		const NeoEntry &entry = NEO_ENTRIES[i];
+		const bool hover = i == neoHover;
+		const double y0 = NeoRowTop(i);
+		const Point center(left + (NEO_WIDTH - 2.) * .5, y0 + NEO_SIZE * .5);
+
+		// Hover: orange Fuellung und Balken links.
+		if(hover)
+		{
+			FillShader::Fill(center, Point(NEO_WIDTH - 2., NEO_SIZE), orangeFill);
+			FillShader::Fill(Point(left + 1.5, center.Y()), Point(3., NEO_SIZE), orange);
+		}
+
+		// Icon, wenn es eins gibt (ui/ferrum/icon/<name>); sonst zwei Buchstaben.
+		const Sprite *icon = SpriteSet::Get(string("ui/ferrum/icon/") + entry.icon);
+		if(icon && icon->IsLoaded() && icon->Height() > 0.)
+			SpriteShader::Draw(icon, center, (NEO_SIZE - 10.) / icon->Height());
+		else
+			font.Draw(entry.glyph, center - Point(font.Width(entry.glyph) * .5, 7.), hover ? textHover : text);
+	}
+
+	// Beschriftung des Eintrags unter der Maus: rechts neben der Leiste.
+	if(neoHover >= 0 && neoHover < NEO_COUNT)
+	{
+		const NeoEntry &entry = NEO_ENTRIES[neoHover];
+		const string label = string(entry.label) + ":  " + entry.hint;
+		const double width = font.Width(label) + 20.;
+		const double y = NeoRowTop(neoHover) + NEO_SIZE * .5;
+		const double x0 = left + NEO_WIDTH + 2.;
+		FillShader::Fill(Point(x0 + width * .5, y), Point(width, 22.), back);
+		font.Draw(label, Point(x0 + 10., y - 7.), textHover);
+	}
+}
+
+
+
+void MainPanel::PressNeoCom(int index)
+{
+	if(index < 0 || index >= NEO_COUNT)
+		return;
+	switch(NEO_ENTRIES[index].id)
+	{
+		case 0:
+			if(!KodexPanel::IsOpen())
+				GetUI().Push(new KodexPanel(player));
+			break;
+		case 1:
+			if(!MusicPlayerPanel::IsOpen())
+				GetUI().Push(new MusicPlayerPanel());
+			break;
+		case 2:
+			show = Command::MAP;
+			break;
+		case 3:
+			show = Command::INFO;
+			break;
+		case 4:
+			show = Command::MESSAGE_LOG;
+			break;
+		case 5:
+			if(!RufPanel::IsOpen())
+				GetUI().Push(new RufPanel(player));
+			break;
+		case 6:
+			if(!ErzmarktPanel::IsOpen())
+				GetUI().Push(new ErzmarktPanel(player));
+			break;
+		case 7:
+			GetUI().Push(new PreferencesPanel(player));
+			break;
+		default:
+			break;
 	}
 }

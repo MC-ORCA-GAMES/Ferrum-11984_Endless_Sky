@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "ferrum" / "ferrum auftraege.txt"
 
-NORMAL = ["KARDOX AUTHORITY", "SECURITY DIRECTORATE", "FRONTIER TRADERS", "INDEPENDENT MINERS", "RESEARCH COLLECTIVE", "SALVAGE GUILD"]
+NORMAL = ["KARDOX AUTHORITY", "ORDANT", "VANTRA", "VESPARA", "ZARKHEN", "THALAR"]
 STUFEN = [("kurz", 1, 2), ("mittel", 3, 5), ("weit", 6, 10)]
 
 
@@ -91,7 +91,7 @@ def kopfgeld(name, preis, flotte, text, bedingung, system_filter):
          "\trepeat", "\tjob", "\tdeadline 14", f'\t"apparent payment" {preis}',
          "\tto offer", bedingung,
          "\tsource", f"\t\tgovernment {g(*NORMAL)}",
-         "\tnpc kill", '\t\tgovernment "PIRATE CLANS"', "\t\tpersonality staying marked target tracked",
+         "\tnpc kill", '\t\tgovernment "NYXARA"', "\t\tpersonality staying marked target tracked",
          "\t\tsystem", system_filter,
          f'\t\tfleet "{flotte}"',
          '\t\tdialog phrase "ferrum kopfgeld erledigt"',
@@ -112,27 +112,27 @@ def main():
         out.append(fracht("Eilfracht", s, lo, hi, ("Eilige Lieferung nach <planet>", "Diese Fracht (<cargo>) wird dringend erwartet. Liefere sie bis <date> nach <destination>. Bezahlung: <payment>."),
                           "random", "6 2 .1", NORMAL, NORMAL, "\tto offer\n\t\trandom < 60", True))
     out.append(fracht("Erz", "mittel", 2, 6, ("Erzlieferung nach <planet>", "Die Schmelzen auf <destination> warten auf Schwermetall. Liefere <cargo> bis <date>. Bezahlung: <payment>."),
-                      '"Heavy Metals"', "10 4 .1", ["INDEPENDENT MINERS"], ["KARDOX AUTHORITY", "SECURITY DIRECTORATE", "FRONTIER TRADERS", "SALVAGE GUILD"], None, True))
+                      '"Heavy Metals"', "10 4 .1", ["VESPARA"], ["KARDOX AUTHORITY", "ORDANT", "VANTRA", "THALAR"], None, True))
     out.append(fracht("Erz", "weit", 5, 10, ("Weite Erzlieferung nach <planet>", "Eine große Ladung Schwermetall (<cargo>) soll nach <destination>. Bezahlung: <payment>."),
-                      '"Heavy Metals"', "15 5 .1", ["INDEPENDENT MINERS"], NORMAL, None, False, 2000))
-    out.append(fracht("Bergungsgut", "mittel", 2, 6, ("Bergungsgut nach <planet>", "Die SALVAGE GUILD schickt <cargo> an <destination>. Bezahlung: <payment>."),
-                      "Industrial", "8 3 .1", ["SALVAGE GUILD"], NORMAL))
-    out.append(fracht("Proben", "mittel", 2, 6, ("Proben nach <planet>", "Das RESEARCH COLLECTIVE braucht <cargo> auf <destination>, möglichst schnell und ohne Erschütterung. Bezahlung: <payment>."),
-                      "Electronics", "4 2 .1", ["RESEARCH COLLECTIVE"], NORMAL, "\tto offer\n\t\trandom < 70", True))
+                      '"Heavy Metals"', "15 5 .1", ["VESPARA"], NORMAL, None, False, 2000))
+    out.append(fracht("Bergungsgut", "mittel", 2, 6, ("Bergungsgut nach <planet>", "Die THALAR schickt <cargo> an <destination>. Bezahlung: <payment>."),
+                      "Industrial", "8 3 .1", ["THALAR"], NORMAL))
+    out.append(fracht("Proben", "mittel", 2, 6, ("Proben nach <planet>", "Das ZARKHEN braucht <cargo> auf <destination>, möglichst schnell und ohne Erschütterung. Bezahlung: <payment>."),
+                      "Electronics", "4 2 .1", ["ZARKHEN"], NORMAL, "\tto offer\n\t\trandom < 70", True))
     out.append(fracht("Medizin", "kurz", 1, 4, ("Medizin nach <planet>", "<cargo> werden auf <destination> dringend gebraucht. Liefere sie bis <date>. Bezahlung: <payment>."),
                       "Medical", "5 3 .1", NORMAL, NORMAL, "\tto offer\n\t\trandom < 60", True, 500))
     out.append(fracht("Luxusgut", "mittel", 2, 7, ("Luxusgüter nach <planet>", "Eine Kiste <cargo> geht nach <destination>. Sei vorsichtig, der Empfänger zahlt gut: <payment>."),
-                      '"Luxury Goods"', "3 2 .1", ["KARDOX AUTHORITY", "FRONTIER TRADERS"], ["KARDOX AUTHORITY", "SECURITY DIRECTORATE", "FRONTIER TRADERS"], "\tto offer\n\t\trandom < 50", False, 1500))
+                      '"Luxury Goods"', "3 2 .1", ["KARDOX AUTHORITY", "VANTRA"], ["KARDOX AUTHORITY", "ORDANT", "VANTRA"], "\tto offer\n\t\trandom < 50", False, 1500))
     # Kopfgeld: drei Stufen, gestaffelt nach Kampfwert; Ziel in Systemen mit Piraten
-    out.append(kopfgeld("Raeuber", 30000, "FERRUM Piraten Raeuber",
+    out.append(kopfgeld("Raeuber", 30000, "FERRUM Nyxara Raeuber",
                         ("Gesuchter Räuber bei <system>", "Ein kleiner Räuber namens <npc> überfällt Händler in der Nähe von <system>. Schalte ihn bis <day> aus. Prämie: <payment>."),
-                        '\t\trandom < 55', "\t\t\tdistance 1 4\n\t\t\tnot government \"KARDOX AUTHORITY\" \"SECURITY DIRECTORATE\""))
-    out.append(kopfgeld("Pirat", 80000, "FERRUM Piraten",
+                        '\t\trandom < 55', "\t\t\tdistance 1 4\n\t\t\tnot government \"KARDOX AUTHORITY\" \"ORDANT\""))
+    out.append(kopfgeld("Pirat", 80000, "FERRUM Nyxara",
                         ("Gesuchter Pirat bei <system>", "Der Pirat <npc> bedroht seit Wochen die Routen bei <system>. Schalte ihn bis <day> aus. Prämie: <payment>."),
-                        '\t\t"combat rating" > 8\n\t\trandom < 55', "\t\t\tdistance 2 6\n\t\t\tgovernment \"PIRATE CLANS\""))
-    out.append(kopfgeld("Verband", 220000, "FERRUM Piraten Schwer",
+                        '\t\t"combat rating" > 8\n\t\trandom < 55', "\t\t\tdistance 2 6\n\t\t\tgovernment \"NYXARA\""))
+    out.append(kopfgeld("Verband", 220000, "FERRUM Nyxara Schwer",
                         ("Gesuchter Piratenverband bei <system>", "Ein schwerer Verband unter <npc> plündert Konvois bei <system>. Schalte ihn bis <day> aus. Prämie: <payment>."),
-                        '\t\t"combat rating" > 25\n\t\trandom < 45', "\t\t\tdistance 3 8\n\t\t\tgovernment \"PIRATE CLANS\""))
+                        '\t\t"combat rating" > 25\n\t\trandom < 45', "\t\t\tdistance 3 8\n\t\t\tgovernment \"NYXARA\""))
     OUT.write_text("\n".join(out), encoding="utf-8")
     n = sum(1 for b in out if b.startswith("mission "))
     print(f"{n} Auftraege -> {OUT.relative_to(ROOT)}")

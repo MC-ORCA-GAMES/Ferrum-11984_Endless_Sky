@@ -99,10 +99,10 @@ mission "FERRUM Akt1 [7 Raeuber am Tor]"
 	to offer
 		has "FERRUM Akt1 [6 Zweites Flackern]: done"
 	npc kill
-		government "PIRATE CLANS"
+		government "NYXARA"
 		personality staying marked target tracked
 		system "BODA-3"
-		fleet "FERRUM Piraten Raeuber"
+		fleet "FERRUM Nyxara Raeuber"
 	on offer
 		conversation
 			`Kessa Brandt reibt sich die Augen, als du das Dock betrittst. Auf dem Tisch vor ihr liegen mehr Meldungen als an jedem Tag davor.`

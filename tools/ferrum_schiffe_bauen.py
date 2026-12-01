@@ -28,7 +28,13 @@ SHIPS = [
  ("katarakt", "Katarakt",  "Hauler III",          "Schwerer Bergbauer. Wie ein Katarakt stürzt er sich in Felder, die kleinere Schiffe meiden, und kommt voll beladen wieder heraus."),
  ("sturzbach","Sturzbach", "Dreadnought",         "Großes Kampfschiff der KARDOX. Der Sturzbach reisst alles mit, was ihm im Weg steht. Teuer, schwer und kaum aufzuhalten."),
  ("mahlstrom","Mahlstrom", "Mammoth",             "Das Flaggschiff der KARDOX. Wo der Mahlstrom auftaucht, ordnen sich alle anderen Schiffe um ihn herum."),
+ ("mining_drohne","Mining-Drohne","Mining Drone",    "Halbautonome Drohne der KARDOX, kaum mehr als ein Mining-Laser mit Triebwerk. Sie startet aus den Drohnenplätzen des Mahlstroms und frisst sich durchs Asteroidenfeld.\n\tDrohnen haben keinen Hyperantrieb. Man kann eine Drohne nur mitführen, wenn ein Schiff der Flotte einen Drohnenplatz hat."),
 ]
+# Bild kommt von ChatGPT (nicht aus dem 3D-Renderer): bei plan/bilder uebersprungen, Groesse siehe tools/ferrum_schiffe_anpassen.py
+OHNE_RENDER = {"mining_drohne"}
+BAYS = {"mahlstrom": 10}            # Drohnenplaetze (bay "Drone"), zwei Spalten links/rechts, Start im Rumpf
+ENGINES = {"mining_drohne": 2}      # Anzahl Triebwerke abweichend von der Vorlage (das Bild hat zwei Duesen)
+MITTIG = {"mining_drohne"}          # einzelne Waffe mittig an der Nase statt seitlich versetzt
 BODY = {"mahlstrom": "mahlstrom_body"}   # abweichender Schluessel in der JSON
 def human_ships():
     out = {}
@@ -50,6 +56,8 @@ def model_dims(name, shipsdir):
 def cmd_plan(shipsdir):
     H = human_ships(); plan = {}
     for fn, nm, an, _ in SHIPS:
+        if fn in OHNE_RENDER:
+            plan[fn] = {"analog": an, "len_m": None, "ziel_px": round(analog_len(H[an])), "ppm1x": None, "hinweis": "Bild von ChatGPT, nicht gerendert"}; continue
         L, W = model_dims(fn, shipsdir); target = analog_len(H[an])
         plan[fn] = {"analog": an, "len_m": round(L, 2), "ziel_px": round(target), "ppm1x": round(target / L, 3)}
         print(fn, plan[fn])
@@ -58,6 +66,7 @@ def cmd_bilder(raw):
     from PIL import Image
     out = ROOT / "images" / "ship" / "ferrum"; out.mkdir(parents=True, exist_ok=True)
     for fn, *_ in SHIPS:
+        if fn in OHNE_RENDER: continue
         im = Image.open(Path(raw) / f"{fn}.png").convert("RGBA"); bb = im.split()[3].point(lambda v: 255 if v > 8 else 0).getbbox()
         cx, cy = im.width / 2, im.height / 2
         hw = max(cx - bb[0], bb[2] - cx) + 3; hh = max(cy - bb[1], bb[3] - cy) + 3
@@ -88,11 +97,13 @@ def cmd_daten():
                 blk = re.sub(r'(?m)^\t\tlicenses\n(?:\t\t\t.*\n)+', '', blk)
             keep.append(blk)
         hw, hh = Ht and W / 2, Ht / 2
+        neng = ENGINES.get(fn, neng)
         pos = []
         ex = [] if neng == 0 else [(-0.30 + 0.60 * i / max(neng - 1, 1)) * hw if neng > 1 else 0 for i in range(neng)]
         eng = [f"\tengine {f(x)} {f(hh*0.9)}" for x in ex]
         gn = []
         for i, a in enumerate(guns):
+            if fn in MITTIG and len(guns) == 1: gn.append(f"\tgun 0 {f(-hh*0.85)}" + (" " + a[0] if a else "")); continue
             side = -1 if i % 2 == 0 else 1; row = i // 2
             gn.append(f"\tgun {f(side*hw*(0.22+0.05*(row%2)))} {f(-hh*(0.62-0.07*row))}" + (" " + a[0] if a else ""))
         tn = []
@@ -101,8 +112,12 @@ def cmd_daten():
             y = -hh * 0.25 + (hh * 0.7) * (row / max(n - 1, 1)) if n > 1 else 0
             tn.append(f"\tturret {f(side*hw*0.32)} {f(y)}" + (" " + a[0] if a else ""))
         out = [f'ship {json.dumps(nm, ensure_ascii=False)}', f'\tsprite "ship/ferrum/{fn}"'] + [k.rstrip("\n") for k in keep if k.strip()]
-        out += eng + gn + tn
-        out.append("\tdescription " + "`" + desc + "`")
+        bays = []; nb = BAYS.get(fn, 0)
+        for i in range(nb):
+            side = -1 if i % 2 == 0 else 1; row = i // 2; rows = max((nb + 1) // 2, 1)
+            bays += [f'\tbay "Drone" {f(side*hw*0.30)} {f(hh*(-0.30 + 0.60*row/max(rows - 1, 1)))}', '\t\t"launch effect" "human internal"']
+        out += eng + gn + tn + bays
+        for part in desc.split("\n"): out.append("\tdescription " + "`" + part + "`")   # mehrere Absaetze = mehrere description-Zeilen (Zeilenumbruch im Text waere ungueltig)
         L.append("\n".join(out)); L.append("")
     L.append('shipyard "Kardox Werft"')
     L += [f'\t{json.dumps(nm, ensure_ascii=False)}' for _, nm, _, _ in SHIPS]

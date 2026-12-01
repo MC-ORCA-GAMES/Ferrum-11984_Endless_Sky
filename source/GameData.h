@@ -16,6 +16,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #pragma once
 
 #include "CategoryType.h"
+#include "CodexEntry.h"
 #include "Message.h"
 #include "Set.h"
 #include "Shop.h"
@@ -189,6 +190,8 @@ public:
 	static std::string Tooltip(const std::string &label);
 	static std::string HelpMessage(const std::string &name);
 	static const std::map<std::string, Paragraphs> &HelpTemplates();
+	// FERRUM Kodex.
+	static const std::map<std::string, CodexEntry> &Codex();
 
 	static MaskManager &GetMaskManager();
 

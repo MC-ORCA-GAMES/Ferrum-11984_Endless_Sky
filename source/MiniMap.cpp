@@ -16,6 +16,9 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "MiniMap.h"
 
 #include "Color.h"
+#include "opengl.h"
+#include "shader/FillShader.h"
+#include "Screen.h"
 #include "Command.h"
 #include "text/Font.h"
 #include "text/FontSet.h"
@@ -33,6 +36,9 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "Ship.h"
 #include "System.h"
 
+#include <algorithm>
+#include <cmath>
+#include <functional>
 #include <set>
 #include <vector>
 
@@ -166,11 +172,75 @@ void MiniMap::Draw(int step) const
 	set<const System *> drawnSystems;
 
 	const Font &font = FontSet::Get(Preferences::GetFontSize());
-	Color lineColor(alpha, 0.f);
-	Color brightColor(.4f * alpha, 0.f);
-
-	const Point &drawPos = GameData::Interfaces().Get("hud")->GetPoint("mini-map");
+	// ESG: Der Punkt "mini-map" ist die Mitte der Oberkante des Fensters (Abstand vom oberen Rand).
+	// Fenstergroesse waechst mit dem Bildschirm (max. 520 x 281), damit es bei kleinen Fenstern nicht in die
+	// Navigationsbox links ragt; Seitenverhaeltnis ca. 1,85:1.
+	const Point topCenter = GameData::Interfaces().Get("hud")->GetPoint("mini-map");
+	const double WIN_W = clamp(Screen::Width() - 2. * 460., 260., 520.);
+	const double WIN_H = floor(WIN_W * .54);
+	const Point drawPos = topCenter + Point(0., WIN_H * .5);
 	const Set<Color> &colors = GameData::Colors();
+
+	// ESG: Hologramm-Look. Fenster mit Rahmen, Inhalt wird am Rand abgeschnitten (Scissor),
+	// Farben aus dem Theme ("active" = HUD-Orange, "panel background" = Marine).
+	const float fade = alpha / .5f;
+	const float flicker = .94f + .06f * static_cast<float>(sin(step * .35));
+	const Color &holoBase = *colors.Get("active");
+	const Color holoLine = holoBase.Additive(alpha * 1.1f * flicker);
+	const Color holoDim = holoBase.Additive(alpha * .25f * flicker);
+	const Color holoFrame = holoBase.Additive(fade * .9f);
+	const Color holoBack = colors.Get("panel background")->Transparent(.55f * fade);
+	Color lineColor = holoLine;
+	Color brightColor = holoBase.Additive(alpha * 1.6f * flicker);
+
+	const Point winTopLeft = drawPos - Point(WIN_W * .5, WIN_H * .5);
+
+	// Hintergrund und Scanlinien (noch ohne Scissor, liegen exakt im Fenster).
+	FillShader::Fill(drawPos, Point(WIN_W, WIN_H), holoBack);
+	for(double y = 2.; y < WIN_H; y += 4.)
+		FillShader::Fill(winTopLeft + Point(WIN_W * .5, y), Point(WIN_W, 1.), holoDim);
+	// Wandernder heller Streifen.
+	{
+		const double sweep = fmod(step * .7, WIN_H + 20.) - 10.;
+		if(sweep > 0. && sweep < WIN_H - 6.)
+			FillShader::Fill(winTopLeft + Point(WIN_W * .5, sweep), Point(WIN_W, 5.), holoBase.Additive(fade * .06f));
+	}
+
+	// Zeichnen nur innerhalb des Fensters: Scissor in Pixeln aus dem aktuellen Viewport berechnen.
+	GLint viewport[4];
+	glGetIntegerv(GL_VIEWPORT, viewport);
+	const double sx = viewport[2] / static_cast<double>(Screen::Width());
+	const double sy = viewport[3] / static_cast<double>(Screen::Height());
+	const GLint scX = viewport[0] + static_cast<GLint>((winTopLeft.X() - Screen::Left()) * sx);
+	const GLint scY = viewport[1] + static_cast<GLint>((Screen::Bottom() - (winTopLeft.Y() + WIN_H)) * sy);
+	glEnable(GL_SCISSOR_TEST);
+	glScissor(scX, scY, static_cast<GLsizei>(WIN_W * sx), static_cast<GLsizei>(WIN_H * sy));
+
+	// Beim Verlassen von Draw (auch bei den fruehen return): Scissor aus, Rahmen und Titel zeichnen.
+	struct Finish {
+		function<void()> run;
+		~Finish() { run(); }
+	};
+	Finish finish{[&]() {
+		glDisable(GL_SCISSOR_TEST);
+		const Point tl = winTopLeft;
+		constexpr double LEN = 22.;
+		const Point c[4] = {tl, tl + Point(WIN_W, 0.), tl + Point(0., WIN_H), tl + Point(WIN_W, WIN_H)};
+		const double dx[4] = {1., -1., 1., -1.};
+		const double dy[4] = {1., 1., -1., -1.};
+		for(int i = 0; i < 4; ++i)
+		{
+			FillShader::Fill(c[i] + Point(dx[i] * LEN * .5, dy[i] * 1.), Point(LEN, 2.), holoFrame);
+			FillShader::Fill(c[i] + Point(dx[i] * 1., dy[i] * LEN * .5), Point(2., LEN), holoFrame);
+		}
+		// Duenne Rahmenlinie dazwischen.
+		FillShader::Fill(tl + Point(WIN_W * .5, .5), Point(WIN_W - 2. * LEN, 1.), holoDim);
+		FillShader::Fill(tl + Point(WIN_W * .5, WIN_H - .5), Point(WIN_W - 2. * LEN, 1.), holoDim);
+		FillShader::Fill(tl + Point(.5, WIN_H * .5), Point(1., WIN_H - 2. * LEN), holoDim);
+		FillShader::Fill(tl + Point(WIN_W - .5, WIN_H * .5), Point(1., WIN_H - 2. * LEN), holoDim);
+		font.Draw("SPRUNGROUTE", tl + Point(LEN + 6., 5.), holoBase.Additive(fade * .6f));
+	}};
+
 	const Color &currentColor = colors.Get("active mission")->Additive(alpha * 2.f);
 	const Color &blockedColor = colors.Get("blocked mission")->Additive(alpha * 2.f);
 	const Color &waypointColor = colors.Get("waypoint")->Additive(alpha * 2.f);

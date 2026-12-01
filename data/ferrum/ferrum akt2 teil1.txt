@@ -1,7 +1,7 @@
 # FERRUM: Endless Sky - STORY "Das Schweigen der Tore" (Arbeitstitel), Akt 2 KARDOX-Mark/ROSTSAUM, Teil 1 (Missionen 1-3 von Akt 2).
 # Faehrt fort nach Akt 1 [8 Die Messkapsel] (Ende in MUME-6 I bei Taddeo Kross). Linear: 1 -> 2 -> 3.
 # Graue Wracks: Rumpf ohne Naehte, ohne Hersteller, in ein Hohlraum klopft der Takt "drei kurze, Pause, drei kurze".
-# Neue Figur: Vorarbeiterin Isa Korvin (INDEPENDENT MINERS, SEBO-6 I-1). Weg: MUME-6 I -> XAVANE-3 (Wrack 1) -> MUME-6 I
+# Neue Figur: Vorarbeiterin Isa Korvin (VESPARA, SEBO-6 I-1). Weg: MUME-6 I -> XAVANE-3 (Wrack 1) -> MUME-6 I
 #   -> SEBO-6 I-1 (3 Spruenge) -> SEBO-6 (Wrack 2) -> SEBO-6 I-1.
 # Ende Teil 1: Authority erklaert alle grauen Wracks zu Staatseigentum (Meldepflicht). Die ENTSCHEIDUNG (Guild / Miners / Authority)
 #   faellt in Akt 2 Teil 2. Fraktionsname KARDOX (30.11. von KASKADA umgestellt, siehe ferrum_umbenennen.py).

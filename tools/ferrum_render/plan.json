@@ -88,5 +88,12 @@
   "len_m": 64.66,
   "ziel_px": 321,
   "ppm1x": 4.961
+ },
+ "mining_drohne": {
+  "analog": "Mining Drone",
+  "len_m": null,
+  "ziel_px": 48,
+  "ppm1x": null,
+  "hinweis": "Bild von ChatGPT, nicht gerendert"
  }
 }

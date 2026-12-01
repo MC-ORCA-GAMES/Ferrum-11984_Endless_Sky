@@ -1,0 +1,100 @@
+# FERRUM: Kodex - Freischalt-Ausloeser. GENERIERT von tools/ferrum_kodex.py (ausloeser), nicht von Hand aendern.
+# Erste Landung in einem System der Fraktion setzt "ferrum kodex <name>" (unsichtbar, einmalig).
+
+mission "FERRUM Kodex kardox"
+	name "Kodex-Eintrag"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	source
+		government "KARDOX AUTHORITY"
+	to offer
+		not "ferrum kodex kardox"
+	on offer
+		set "ferrum kodex kardox"
+		fail
+
+mission "FERRUM Kodex nyxara"
+	name "Kodex-Eintrag"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	source
+		government "NYXARA"
+	to offer
+		not "ferrum kodex nyxara"
+	on offer
+		set "ferrum kodex nyxara"
+		fail
+
+mission "FERRUM Kodex ordant"
+	name "Kodex-Eintrag"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	source
+		government "ORDANT"
+	to offer
+		not "ferrum kodex ordant"
+	on offer
+		set "ferrum kodex ordant"
+		fail
+
+mission "FERRUM Kodex thalar"
+	name "Kodex-Eintrag"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	source
+		government "THALAR"
+	to offer
+		not "ferrum kodex thalar"
+	on offer
+		set "ferrum kodex thalar"
+		fail
+
+mission "FERRUM Kodex vantra"
+	name "Kodex-Eintrag"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	source
+		government "VANTRA"
+	to offer
+		not "ferrum kodex vantra"
+	on offer
+		set "ferrum kodex vantra"
+		fail
+
+mission "FERRUM Kodex vespara"
+	name "Kodex-Eintrag"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	source
+		government "VESPARA"
+	to offer
+		not "ferrum kodex vespara"
+	on offer
+		set "ferrum kodex vespara"
+		fail
+
+mission "FERRUM Kodex zarkhen"
+	name "Kodex-Eintrag"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	source
+		government "ZARKHEN"
+	to offer
+		not "ferrum kodex zarkhen"
+	on offer
+		set "ferrum kodex zarkhen"
+		fail

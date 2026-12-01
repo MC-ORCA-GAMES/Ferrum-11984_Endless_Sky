@@ -12,7 +12,7 @@
 # this program. If not, see <https://www.gnu.org/licenses/>.
 
 event "remembrance day"
-	date 19 2 3014
+	date 5 4 11984
 
 
 
@@ -37,7 +37,7 @@ mission "remembrance day"
 
 
 event "war begins"
-	date 4 7 3014
+	date 18 8 11984
 	system "Gamma Corvi"
 		government "Free Worlds"
 		fleet "Small Southern Merchants" 600
@@ -243,7 +243,7 @@ mission "event: war begins"
 				flee
 
 event "initial deployment 1"
-	date 24 7 3014
+	date 7 9 11984
 	system "Spica"
 		fleet "Small Southern Merchants" 1200
 		fleet "Large Southern Merchants" 1700
@@ -357,7 +357,7 @@ event "initial deployment 1"
 		description `	The Navy has recently requisitioned one of the abandoned mining towns and begun refurbishing it for a secure military base, with the mining tunnels used as deep underground bunkers.`
 
 event "initial deployment 2"
-	date 14 8 3014
+	date 28 9 11984
 	planet "Martini"
 		"required reputation" 10
 	system "Izar"
@@ -545,7 +545,7 @@ mission "Ildaria Pirates Compatibility"
 		fail
 
 event "initial deployment 3"
-	date 29 8 3014
+	date 13 10 11984
 	system "Zubenelgenubi"
 		fleet "Small Southern Merchants" 500
 		fleet "Large Southern Merchants" 900
@@ -859,7 +859,7 @@ event "southern carriers 4"
 			"Barb (Miner)" 2
 
 event "initial deployment 4"
-	date 17 9 3014
+	date 1 11 11984
 	planet "Geminus"
 		"required reputation" 10
 	system "Sargas"

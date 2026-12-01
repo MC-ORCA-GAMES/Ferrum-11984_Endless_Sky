@@ -43,7 +43,7 @@ mit `scale 1.5` bis `2` rechnen (Schneise dann ca. 135-260 px, `full` ca. 3100-4
 Gebaut ist `test`: **nur das Tor DIVE -> GEBO-1** (alle anderen 1379 Tore bleiben Wurmloch). Pruefung: `test` + `zurueck` und `alle` + `zurueck`
 stellen `ferrum systeme.txt` **byte-gleich** wieder her; `diff` zum Original zeigt nur die 11 Zeilen dieses einen Tors.
 - **Warum DIVE (statt zuerst LOMASE-2, das war ein Fehler):** LOMASE-2 liegt 15 Spruenge vom Start (TRIVAR) entfernt im Piratengebiet ASCHENKRONE.
-  DIVE (Region KUPFERDRIFT, INDEPENDENT MINERS, friedlich) ist **1 Sprung von GEBO-1** (dort steht der Pilot des Nutzers), Planeten nur bis Radius 739, die Schiene
+  DIVE (Region KUPFERDRIFT, VESPARA, friedlich) ist **1 Sprung von GEBO-1** (dort steht der Pilot des Nutzers), Planeten nur bis Radius 739, die Schiene
   (Radius ca. 1136-3200) ueberlappt nichts; die beiden anderen DIVE-Tore stehen 87 und 175 Grad daneben, also weit weg. Das Tor zeigt zu GEBO-1.
 - **Wo ist das:** GEBO-1 (AMBOSS-GUERTEL) -> **DIVE** liegt auf der Karte **direkt suedlich** von GEBO-1 (107 Karteneinheiten). In DIVE steht die Schiene am Tor Richtung
   GEBO-1, also **fast genau im Norden** des Systems (Winkel -8 Grad, vom Zentrum nach oben, Ausgang bei Radius 3200).

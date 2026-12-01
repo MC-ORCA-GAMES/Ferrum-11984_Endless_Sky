@@ -489,7 +489,8 @@ government "Ember Waste"
 		"Remnant" .01
 
 government "Escort"
-	swizzle 5
+	# ESG: Spielerschiffe nicht blau umfaerben (FERRUM-Sprites sind schon orange); Original: swizzle 5.
+	swizzle 0
 	confusion "player"
 	"fine" 0
 

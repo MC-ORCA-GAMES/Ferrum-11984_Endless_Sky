@@ -836,6 +836,13 @@ const map<string, Paragraphs> &GameData::HelpTemplates()
 
 
 
+const map<string, CodexEntry> &GameData::Codex()
+{
+	return objects->Codex();
+}
+
+
+
 MaskManager &GameData::GetMaskManager()
 {
 	return maskManager;

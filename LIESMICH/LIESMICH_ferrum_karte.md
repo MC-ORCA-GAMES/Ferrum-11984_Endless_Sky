@@ -13,9 +13,9 @@
 ## Annahmen (bitte prüfen)
 - Maßstab 18 (Median-Torlänge ca. 130 Einheiten), Höhe z entfällt.
 - Karte liegt bei x -5000 neben dem Original, damit sich beides nicht überlappt. Später Original entfernen, dann Offset auf 0.
-- Regierung je **Region** (13 Regionen der Karte), Tabelle `REGION_GOV` oben in `tools/ferrum_import.py`: **Platzhalter-Vorschlag von Claude** (z. B. KARDOX-MARK/ESSENFELD = KARDOX AUTHORITY, HELLMARK = SECURITY DIRECTORATE, AMBOSS-GÜRTEL/KUPFERDRIFT/GLUTBANK = INDEPENDENT MINERS, ROSTSAUM/STERNENFRIEDHOF = SALVAGE GUILD, SCHLACKENFELD = FRONTIER TRADERS, DUNKELWALD = RESEARCH COLLECTIVE, ASCHENKRONE/TODESSAUM/DER ABGRUND = PIRATE CLANS). Nutzer legt die echte Zuordnung fest; Tabelle ändern, Skript neu starten. Je System steht die Region als Kommentar `# Region: ...` in der Datei.
-- **Haltungen der Fraktionen** (`"attitude toward"` in `ferrum regierungen.txt`, Platzhalter-Vorschlag, Nutzer prüft): KARDOX AUTHORITY und SECURITY DIRECTORATE sind Verbündete (+.3) und gegen PIRATE CLANS (-.3); FRONTIER TRADERS leicht freundlich zu Staat, Minern und Salvage Guild; RESEARCH COLLECTIVE mag SECURITY DIRECTORATE; PIRATE CLANS haben leicht negative Haltung zu allen (am stärksten gegen FRONTIER TRADERS -.1). Alles einseitig je Fraktion, Werte wie im Original (-.01 bis .3). Noch keine Flotten, die das sichtbar machen.
-- **Flotten (NPCs):** `data/ferrum/ferrum flotten.txt` (7 Flotten, von Hand, Schiffe/Namenslisten vom Original als Platzhalter). Welche Flotte wo und wie oft auftaucht: Tabelle `FLEETS` in `tools/ferrum_import.py` (je Fraktion zwei Flotten, Periode = durchschnittliche Frames zwischen Auftauchen, kleiner = häufiger); ergibt 1000 `fleet`-Zeilen in `ferrum systeme.txt`. Händler/Miner/Forscher sind scheu, Patrouillen (KARDOX AUTHORITY, SECURITY DIRECTORATE) heldenhaft, Piraten plündern. **Code:** `Fleet::Enter` stellt eintreffende Flotten am Tor des Nachbarsystems auf, damit sie dort springen und am Gegentor bei dir ankommen.
+- Regierung je **Region** (13 Regionen der Karte), Tabelle `REGION_GOV` oben in `tools/ferrum_import.py`: **Platzhalter-Vorschlag von Claude** (z. B. KARDOX-MARK/ESSENFELD = KARDOX AUTHORITY, HELLMARK = ORDANT, AMBOSS-GÜRTEL/KUPFERDRIFT/GLUTBANK = VESPARA, ROSTSAUM/STERNENFRIEDHOF = THALAR, SCHLACKENFELD = VANTRA, DUNKELWALD = ZARKHEN, ASCHENKRONE/TODESSAUM/DER ABGRUND = NYXARA). Nutzer legt die echte Zuordnung fest; Tabelle ändern, Skript neu starten. Je System steht die Region als Kommentar `# Region: ...` in der Datei.
+- **Haltungen der Fraktionen** (`"attitude toward"` in `ferrum regierungen.txt`, Platzhalter-Vorschlag, Nutzer prüft): KARDOX AUTHORITY und ORDANT sind Verbündete (+.3) und gegen NYXARA (-.3); VANTRA leicht freundlich zu Staat, Minern und Salvage Guild; ZARKHEN mag ORDANT; NYXARA haben leicht negative Haltung zu allen (am stärksten gegen VANTRA -.1). Alles einseitig je Fraktion, Werte wie im Original (-.01 bis .3). Noch keine Flotten, die das sichtbar machen.
+- **Flotten (NPCs):** `data/ferrum/ferrum flotten.txt` (7 Flotten, von Hand, Schiffe/Namenslisten vom Original als Platzhalter). Welche Flotte wo und wie oft auftaucht: Tabelle `FLEETS` in `tools/ferrum_import.py` (je Fraktion zwei Flotten, Periode = durchschnittliche Frames zwischen Auftauchen, kleiner = häufiger); ergibt 1000 `fleet`-Zeilen in `ferrum systeme.txt`. Händler/Miner/Forscher sind scheu, Patrouillen (KARDOX AUTHORITY, ORDANT) heldenhaft, Piraten plündern. **Code:** `Fleet::Enter` stellt eintreffende Flotten am Tor des Nachbarsystems auf, damit sie dort springen und am Gegentor bei dir ankommen.
 - Tore: jedes System hat `gates` und ein Tor-Objekt je Verbindung (siehe `LIESMICH_eve_steuerung.md`).
 - Planeten sind **Platzhalter** (Beschreibungen seit 30.11. nicht mehr, siehe unten) (aus System-ID gewürfelt, 2-4 Objekte, das erste landbar); Stationen dort, wo FERRUM "STATION" markiert (plus KARDOX/TRIVAR). Handelspreise gewürfelt, Warennamen noch vom Original.
 - Keine Flotten/NPCs, keine Missionen. Bilder = vorhandene Sprites des Originals.
@@ -25,7 +25,7 @@ Neues Spiel -> Start "FERRUM: Endless Sky". In TRIVAR III-1 steht in der Beschre
 
 ## Asteroiden (29.11., Schritt 1 von 3: Leben in den Systemen)
 Vorher hatten die FERRUM-Systeme **keine** Asteroiden. Jetzt schreibt `tools/ferrum_import.py` je System (Tabelle `ASTEROIDS`, Platzhalter-Vorschlag) Felder nach Fraktion:
-- INDEPENDENT MINERS 85 %, SALVAGE GUILD 60 %, PIRATE CLANS 50 %, FRONTIER TRADERS 40 %, RESEARCH COLLECTIVE 30 %, KARDOX/SECURITY je 15 % (nur Felsen).
+- VESPARA 85 %, THALAR 60 %, NYXARA 50 %, VANTRA 40 %, ZARKHEN 30 %, KARDOX/SECURITY je 15 % (nur Felsen).
 - Je Feld: Felsen- und Metall-Asteroiden (`asteroids`), dazu Erze zum Abbauen (`minables`). **Erz nach Abstand zum Start** (`d` 0-5, Tabelle `ORES`): nah = Eisen/Kupfer/Blei/Aluminium, mitte = Silizium/Titan, weit = Wolfram/Silber/Neodym/Platin/Gold/Yottrit.
 - Eigener Zufallsstrom (`sid|asteroids`): Planeten, Handel und alles andere sind **unveraendert** (Diff ohne die Asteroidenzeilen = identisch zu vorher). Namen gegen `data/` geprueft (alle existieren).
 - Aendern: Tabellen anpassen, `python tools/ferrum_import.py`.
@@ -40,7 +40,7 @@ Piraten haengen jetzt vom **Abstand zum Start** (`d` 0-5) ab, nicht mehr nur von
 | 3 | niedrige Sicherheit | Raeuber (2500) + selten normale Piraten (6000) |
 | 4 | keine Sicherheit | normale Piraten (1400) + Raeuber (2000) |
 | 5 | keine Sicherheit | normale Piraten (1000) + **schwere Verbaende** (3000) |
-In den Piraten-Heimatsystemen (Regierung PIRATE CLANS) ist alles um den Faktor 0,7 haeufiger (`PIRATE_HOME_FACTOR`).
+In den Piraten-Heimatsystemen (Regierung NYXARA) ist alles um den Faktor 0,7 haeufiger (`PIRATE_HOME_FACTOR`).
 Flotten (`data/ferrum/ferrum flotten.txt`): `FERRUM Piraten Raeuber` (Sparrow, Hawk, kleine Argosy), `FERRUM Piraten` (wie bisher), neu `FERRUM Piraten Schwer` (Osprey/Fury/Modified Argosy, 2-5 Schiffe, `disables plunders vindictive`). Alle Schiffsnamen sind gegen `data/` geprueft.
 Die Piraten kamen vorher fest aus den Fraktionstabellen (`FLEETS`); sie sind dort entfernt. Alles ausser den `fleet`-Zeilen in `ferrum systeme.txt` ist unveraendert.
 Hinweis: Sicherheit zeigt sich so nur durch Begegnungen; sichtbar auf der Karte wird sie in Schritt 3.
@@ -62,8 +62,8 @@ Hinweis: Sicherheit zeigt sich so nur durch Begegnungen; sichtbar auf der Karte 
 ## Standardauftraege (30.11., Missionen Schritt 1: Auftragstafel)
 - Problem: Die Original-Jobs (`data/human/*jobs*.txt`, ca. 750 `job`) filtern nach Original-Regierungen/-Attributen und sind englisch, FERRUM bekam darum **keinen** Auftrag. Umwandeln der 2392 Original-Missionen ist nicht sinnvoll (Handlung/Orte/Regierungen gibt es in FERRUM nicht).
 - Loesung: neues Skript `tools/ferrum_jobs_bauen.py` -> `data/ferrum/ferrum auftraege.txt` (generiert): 17 eigene `job`-Missionen und 5 deutsche `phrase`-Texte, nur mit Schluesselwoertern, die das Original in `data/human/jobs.txt` auch benutzt.
-- Inhalt: **Fracht** und **Passagiere** je kurz (1-2 Spruenge), mittel (3-5), weit (6-10); **Eilfracht** (Frist, kurz/mittel); **Erzlieferung** (INDEPENDENT MINERS -> andere, Schwermetall), **Bergungsgut** (SALVAGE GUILD), **Proben** (RESEARCH COLLECTIVE, Elektronik, eilig), **Medizin** (eilig, +500), **Luxusgueter** (KARDOX/FRONTIER, +1500); **Kopfgeld** in drei Stufen mit den FERRUM-Piratenflotten: Raeuber 30.000 (jeder), Pirat 80.000 (Kampfwert > 8), Verband 220.000 (Kampfwert > 25), Ziel in Systemen mit Piraten.
-- Quelle/Ziel: alle Regierungen ausser PIRATE CLANS (Piratenplaneten bieten noch nichts an). Aendern: Tabellen/Texte in `ferrum_jobs_bauen.py`, Skript neu starten. Nur Daten, kein Neubau.
+- Inhalt: **Fracht** und **Passagiere** je kurz (1-2 Spruenge), mittel (3-5), weit (6-10); **Eilfracht** (Frist, kurz/mittel); **Erzlieferung** (VESPARA -> andere, Schwermetall), **Bergungsgut** (THALAR), **Proben** (ZARKHEN, Elektronik, eilig), **Medizin** (eilig, +500), **Luxusgueter** (KARDOX/FRONTIER, +1500); **Kopfgeld** in drei Stufen mit den FERRUM-Piratenflotten: Raeuber 30.000 (jeder), Pirat 80.000 (Kampfwert > 8), Verband 220.000 (Kampfwert > 25), Ziel in Systemen mit Piraten.
+- Quelle/Ziel: alle Regierungen ausser NYXARA (Piratenplaneten bieten noch nichts an). Aendern: Tabellen/Texte in `ferrum_jobs_bauen.py`, Skript neu starten. Nur Daten, kein Neubau.
 - **Nicht im Spiel gesehen** (nur Syntax/Einrueckung geprueft, Namen von Flotten/Waren gegen `data/` geprueft). Wenn die Tafel leer bleibt oder `errors.txt` etwas meldet: Meldung schicken.
 - Noch offen (Missionen Schritt 2/3): eigene Story-/Einstiegsmissionen auf Deutsch; Original-Handlung abschalten/entfernen.
 
@@ -83,7 +83,23 @@ Hinweis: Sicherheit zeigt sich so nur durch Begegnungen; sichtbar auf der Karte 
 - **Wichtiger Befund für die Story:** FERRUM-Akt 1 (KESTREL-9 / HALCYON) und das Sol-Dilemma haben **kein** System in der Standardkarte (kein Treffer für KESTREL/HALCYON in `ferrum systeme.txt`). Eigene Story-Missionen brauchen daher entweder umbenannte/gewählte Systeme der Standardkarte oder Sondersysteme; das gehört vorher mit dem Nutzer geklärt (Schritt 2b).
 
 ## Laeden (30.11.)
-Jede Station hat Werft(en) und Ausruester nach Abstand `d` zum Start (`shop_lines` in `tools/ferrum_import.py`): 0 = nur Basis (TRIVAR), 1 = + Common Outfits + Tarazed/Southbound-Schiffe, 2 = + Megaparsec/Syndicate/Lionheart + Munition, 3 = + Advanced-Werften + Deep Sky/Lovelace/Delta V, 4 = + Syndicate/Betelgeuse Advanced. PIRATE CLANS: Piratenwerften. Platzhalter mit Originalsortimenten, bis eigene FERRUM-Schiffe da sind. Tabellen `SHIP_YARDS_NEU`, `OUTFITS_NEU`, `PIRATE_YARDS` aendern, dann `python tools/ferrum_import.py`.
+Jede Station hat Werft(en) und Ausruester nach Abstand `d` zum Start (`shop_lines` in `tools/ferrum_import.py`): 0 = nur Basis (TRIVAR), 1 = + Common Outfits + Tarazed/Southbound-Schiffe, 2 = + Megaparsec/Syndicate/Lionheart + Munition, 3 = + Advanced-Werften + Deep Sky/Lovelace/Delta V, 4 = + Syndicate/Betelgeuse Advanced. NYXARA: Piratenwerften. Platzhalter mit Originalsortimenten, bis eigene FERRUM-Schiffe da sind. Tabellen `SHIP_YARDS_NEU`, `OUTFITS_NEU`, `PIRATE_YARDS` aendern, dann `python tools/ferrum_import.py`.
 
 ## Mining (30.11., Schritt 1)
-Asteroidenfelder groesser und haeufiger (`ASTEROIDS` in `tools/ferrum_import.py`), Erze nach Abstand `d` (`ORES`). Mining-Ausruester `FERRUM Bergbau` (`data/ferrum/ferrum laeden.txt`) an Stationen der INDEPENDENT MINERS und SALVAGE GUILD ab Stufe 1. Naechster Schritt (Code): EVE-Mining, Asteroid aufschalten, Laser baut dauerhaft ab, Erz direkt in den Frachtraum.
+Asteroidenfelder groesser und haeufiger (`ASTEROIDS` in `tools/ferrum_import.py`), Erze nach Abstand `d` (`ORES`). Mining-Ausruester `FERRUM Bergbau` (`data/ferrum/ferrum laeden.txt`) an Stationen der VESPARA und THALAR ab Stufe 1. Naechster Schritt (Code): EVE-Mining, Asteroid aufschalten, Laser baut dauerhaft ab, Erz direkt in den Frachtraum.
+
+## Fraktionen (Stand 1.12., Schritt 1 von 3: Platz)
+Die sieben Schiffsfraktionen des Hauptspiels sind die Regierungen der Karte (`ferrum regierungen.txt`). Zuordnung Region -> Fraktion: Tabelle `REGION_GOV` in `tools/ferrum_import.py` (Vorschlag, Nutzer hat nicht bestaetigt). Umstellen alt <-> neu: `python tools/ferrum_fraktionen.py neu|alt`.
+
+| Fraktion | Look / Charakter (aus den Schiffs-Prompts) | Rolle auf der Karte | Regionen (Systeme) |
+|---|---|---|---|
+| KARDOX (`KARDOX AUTHORITY`) | Fabelwesen, Phoenix; Konsens, Serienbauer; Bronze/Gold, orange | Heimat, Verwaltung | KARDOX-MARK, ESSENFELD (60) |
+| ORDANT | Greifvoegel, Wachhunde; Ordnung mit Dienstweg; Marineblau/Stahl | Polizei, Patrouillen | HELLMARK (24) |
+| VANTRA | Lasttiere, Zugvoegel; Karawanen, Zuenfte; Sand/Ocker | Handel | SCHLACKENFELD (44) |
+| VESPARA | Insekten; Schwarm, billig, in Masse; Gruen/Gelb | Bergbau | AMBOSS-GUERTEL, KUPFERDRIFT, GLUTBANK (123) |
+| ZARKHEN | Reptilien; geduldige, zaehe Rechner; Olivgruen/Sand | Forschung | DUNKELWALD (56) |
+| THALAR | Meerestiere, Orca; Gemeinschaft, Rudel; Marineblau/Petrol | Bergung | ROSTSAUM, STERNENFRIEDHOF (83) |
+| NYXARA | Spinnen, Skorpione; Einzelgaenger, Jaeger mit Fallen; Schwarz/Violett | Gegner (Zone ohne Sicherheit) | ASCHENKRONE, TODESSAUM, DER ABGRUND (110) |
+
+Noch alt (bewusst): Planetentexte in `tools/ferrum_texte.py` und die Story-Prosa (Akt 1-5). Das machen Schritt 2 (Lore) und Schritt 3 (Story).
+

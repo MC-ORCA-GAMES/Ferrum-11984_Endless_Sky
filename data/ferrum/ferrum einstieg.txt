@@ -108,10 +108,10 @@ mission "FERRUM Einstieg [4 Raeuberjagd]"
 	to offer
 		has "FERRUM Einstieg [3 Rueckfahrt]: done"
 	npc kill
-		government "PIRATE CLANS"
+		government "NYXARA"
 		personality staying marked target tracked
 		system "DIVE"
-		fleet "FERRUM Piraten Raeuber"
+		fleet "FERRUM Nyxara Raeuber"
 	on offer
 		conversation
 			`Kessa Brandt wartet im Raumhafen, vor sich ein Becher, den sie nicht anrührt. Als sie dich sieht, schiebt sie dir ein Datenpad über den Tisch.`

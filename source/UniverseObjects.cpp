@@ -705,6 +705,13 @@ void UniverseObjects::LoadFile(const filesystem::path &path, const PlayerInfo &p
 			text.Clear();
 			text.Load(node, playerConditions);
 		}
+		else if(key == "codex" && hasValue)
+		{
+			// FERRUM Kodex: ein Eintrag mit gleichem Titel wird komplett ersetzt.
+			CodexEntry &entry = codex[node.Token(1)];
+			entry = CodexEntry();
+			entry.Load(node, playerConditions);
+		}
 		else if(key == "translations" && node.HasChildren())
 			Translation::Load(node);
 		else if(key == "substitutions" && node.HasChildren())
@@ -926,6 +933,13 @@ string UniverseObjects::HelpMessage(const string &name) const
 const map<string, Paragraphs> &UniverseObjects::HelpTemplates() const
 {
 	return helpMessages;
+}
+
+
+
+const map<string, CodexEntry> &UniverseObjects::Codex() const
+{
+	return codex;
 }
 
 

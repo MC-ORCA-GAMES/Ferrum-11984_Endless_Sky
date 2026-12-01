@@ -1,5 +1,138 @@
 # Änderungsprotokoll
 
+### 1.12. Siedlungsoberflaechen geliefert und eingebaut (72 Bilder)
+- Nutzer: 12 Raster `oberflaechen_<megastadt|cyberpunk|industriewelt|kolonie|dschungelstadt|orbitalstadt>_<1|2>.jpg`. Rohbilder nach `esg-material/planetenbilder/`.
+- `oberflaechen_orbitalstadt_1`: weisser Rand + schwarzer Rahmen je Feld, alter Schnitt erkannte das Raster nicht -> neuer Rueckfall `felder_weiss()` in `tools/ferrum_planetenbilder.py`. Alle 12 Raster erkannt, 72 Bilder + @2x, Vorschau geprueft, Ränder sauber.
+- Daten neu (`ferrum systeme.txt`, `ferrum planetenbilder.txt`): die 243 Siedlungswelten nutzen ihre 12 eigenen Bilder + Fraktionsbild; 144 von 144 Oberflaechen eigen, keine Platzhalter mehr in Benutzung.
+- Lieferung: Projekt-Zip + `ferrum_oberflaechen_siedlungen.zip` (Bilder). **Nicht im Spiel gesehen.** Offen: Stationsvarianten; ggf. Natur-Bilder beimischen; Prozente/Zuordnung nach Spieltest.
+
+### 1.12. Siedlungstypen: 6 neue Oberflaechen-Typen, Zuordnung + Prompts (Handoff)
+- Nutzer: Vorschlag 3 neue Typen (Megastadt, Cyberpunk, Industriewelt), dann "alles" (auch Kolonie, Dschungelstadt, Orbitalstadt), gehoert jetzt in die Zip (Kontext-/Nutzungslimit fast erreicht). 6 Typen x 12 Bilder = 12 weitere Raster.
+- **Werkzeug:** `tools/ferrum_planetenbilder.py`: `SIEDLUNGEN`, `ALLE_TYPEN`, `SIEDLUNG_ERLAUBT`, `SIEDLUNG_REGEL`, `HAUPTORTE`, `siedlung()`, Platzhalter aus Spiel-Originalen; `oberflaechen`/`status`/`planetenliste` kennen alle 12 Typen (2. Attribut). `tools/ferrum_import.py` (`planet_block`): Siedlungsattribut + Landschaftsliste.
+- **Daten neu:** `ferrum systeme.txt`, `ferrum planetenbilder.txt` (nur Landschaftsliste/Attribut der 243 Siedlungswelten; Baseline vorher byte-gleich nachgestellt).
+- **Doku:** `LIESMICH/PROMPTS_planetenoberflaechen.md` Teil 2 (12 Prompt-Raster + Zuordnungstabelle), `LIESMICH_planetenbilder.md`.
+- **Nicht im Spiel gesehen, keine Bilder.** Offen: Nutzer erzeugt die 12 Raster (Reihenfolge Megastadt, Cyberpunk, Industriewelt zuerst), Zuordnung/Prozente absegnen, Orbitalstadt behalten?
+
+### 1.12. Planetenoberflaechen geliefert und eingebaut (72 Bilder)
+- Nutzer: 12 Raster `oberflaechen_<typ>_<1|2>.jpg` (alle 6 Typen vollstaendig). Rohbilder nach `esg-material/planetenbilder/`.
+- `tools/ferrum_planetenbilder.py oberflaechen` nimmt jetzt auch `.jpg`. Raster automatisch erkannt (12/12), 72 Bilder + @2x nach `images/land/ferrum/ober_<typ>_<01-12>`; Vorschau geprueft (keine schwarzen Raender, Reihenfolge je Raster wie im Prompt).
+- Daten neu (`ferrum systeme.txt`, `ferrum planetenbilder.txt`): alle 500 Planeten nutzen ihre 12 eigenen Bilder + Fraktionsbild (Gewicht 4); keine Original-Platzhalter mehr in Benutzung. Missionspruefer 60/0.
+- Qualitaet: Felder nur ca. 568 px breit -> @1x leicht hochskaliert (x1,27), @2x x2,5 (Lanczos + Nachschaerfen), etwas weich. Die Rohbilder zeigen Tor-Streifen auch in Feldern, wo sie nicht verlangt waren (egal, passt zur Story).
+- **Nicht im Spiel gesehen.** Offen: Stationsvarianten; weitere Planetentypen (Stadt-/Megastadtwelten, Cyberpunk) - braucht neue Planeten-Sprites/Typ-Zuordnung, Nutzer-Idee 1.12.
+
+### 1.12. Planetenoberflaechen je Typ (Platzhalter = Spiel-Originale) + 12 Prompts
+- Nutzer: warum hat jeder Planet einer Fraktion dasselbe Bild? Originalbilder als Platzhalter, verschiedene Oberflaechen je Planetentyp (Nutzer dachte 10), Prompts vorher.
+- Ursache: je Fraktion nur ein Planetenbild je Stufe (7 Rohbilder), 500 Planeten teilen sich 7 Bilder.
+- **Werkzeug:** `tools/ferrum_planetenbilder.py` (Typen, `PLATZHALTER`, `FRAKTION_GEWICHT`, `landschaft_zeilen`, neuer Befehl `oberflaechen`, `status` je Typ, `planetenliste` liest den Typ). `tools/ferrum_import.py` (`planet_block`): Planeten bekommen `attributes ferrum <typ>` + gewichtete `landscape`-Liste (12 Oberflaechen + Fraktionsbild Gewicht 4). Stationen unveraendert.
+- **Daten neu:** `ferrum systeme.txt` (nur Planeten-Landschaft + Attribut), `ferrum planetenbilder.txt` (Events Stufe 1-3 mit gleicher Liste). Neu: `LIESMICH/PROMPTS_planetenoberflaechen.md` (6 Typen x 2 Raster x 6 Felder = 72 Oberflaechen), Doku in `LIESMICH_planetenbilder.md`.
+- Geprueft: Importer reproduziert vorher byte-gleich (nur Kopie), danach nur diese 2 Dateien geaendert; 500 Planeten = 143+93+109+38+58+59 = 500; alle 72 Platzhalter-Namen kommen in Original-Daten vor; Missionspruefer 60/0; Schneiden mit synthetischem Raster getestet (6 Bilder, Liste nimmt sie auf). **Nicht im Spiel gesehen.**
+- Annahmen: 12 statt 10 je Typ (Raster hat 6 Felder), Fraktionsbild-Gewicht 4 (ca. 25 %), Platzhalterwahl je Typ, Planetentyp = Sprite (`ROCKY` im Importer).
+- **Offen:** Stationsvarianten, Hauptorte mit Einzelbild, ob Fraktionsbild-Anteil passt.
+
+### 1.12. HUD-Positionen nach Mockup (Bild 4) + groessere Sprungroute
+- Nutzer: Positionierung/Rahmen nach den 6 KI-Entwuerfen (gewaehlt: Bild 4); Mini-Karte darf groesser sein, weil sie nur beim Sprung erscheint.
+- **Spielcode:** `MiniMap.cpp`: Fenster nicht mehr fest 360 x 196, sondern `WIN_W = clamp(Bildschirmbreite - 920, 260, 520)`, `WIN_H = WIN_W * .54` (1920 px: 520 x 280; 1280 px: 360 x 194). Der Punkt `mini-map` ist jetzt die **Mitte der Oberkante** (Abstand 14 vom oberen Rand), die Karte wird um die Fenstermitte gezeichnet. Karten-Massstab unveraendert (fest), groesseres Fenster zeigt mehr Karte. `MainPanel.cpp`: Knopfleiste um `NEO_WIDTH / 2` = 24 px nach rechts (mittig im Platz neben dem NeoCom), damit die Flottenliste bei 1280 px nicht in die Leiste ragt.
+- **Daten** (`interfaces.txt`, `hud`): `mini-map` y 112 -> 14; Navigationsbox 20 px nach rechts (x 248 -> 268, Texte 263/278 -> 283/298); `messages` x 56-400, y 420-540 (vorher 56-470, 420-640); `escorts` ab y 556 (vorher 460). Behebt die Ueberlappung Meldungen/Flotte.
+- Vorschau: `hud_layout_1280x720.png`, `hud_layout_1920x1080.png` (Kasten-Skizze, kein Screenshot).
+- Geprueft: Rechenteil (clamp/Hoehe) einzeln mit g++ kompiliert; `MiniMap.cpp`/`MainPanel.cpp` **nicht** gegen echte Header pruefbar (kein GL/glew in der Umgebung). **Nicht gebaut, nichts im Spiel gesehen.** Annahmen: 460 px Seitenrand je Seite, Seitenverhaeltnis .54, Navigation +20.
+- **Offen:** Ziel-Ring auf Radarachse (x 123 -> 176, viele Zeilen), rechte Seite (Infobox 290 x 100, Ring tiefer, breitere Balken, braucht neues `status`-Sprite), Gruppenrahmen der Knopfleiste, Strichmarken am Mini-Karten-Rahmen.
+
+### 1.12. Mini-Karte Orange + Spielerschiffe nicht mehr blau
+- Nutzer: Hologramm bitte **Orange**; die Kardox-Schiffe des Spielers sind im Spiel **alle blau**, obwohl die Sprites orange sind.
+- **Ursache:** Regierung des Spielers = `government "Escort"` (`data/governments.txt`) mit `swizzle 5` (Original-ES faerbt Spielerschiffe blau). **Fix:** `swizzle 0` (Kommentar im Eintrag). Gilt fuer alle Schiffe des Spielers (Flaggschiff + Flotte), auch geladene Spielstaende (Regierung wird beim Laden gesetzt). Hinweis: `data/ferrum/` laedt vor `data/governments.txt`, darum dort kein Override moeglich, daher die Originaldatei geaendert.
+- `MiniMap.cpp`: Hologramm-Farbe jetzt Theme `active` (Orange) statt `shields` (Blau).
+- Nicht gebaut, nichts im Spiel gesehen. **Offen/Pruefen:** NPC-Schiffe mit Regierung \"Escort\" (Original-Missionen) werden ebenfalls nicht mehr blau; `Escort (Betraying)` bleibt `swizzle 5`.
+
+### 1.12. Sprungroute (Mini-Karte) als Hologramm-Fenster
+- Nutzer: Sprungroute oben soll wie ein **Hologramm** aussehen, in einem **Fenster mit Begrenzung**, damit keine Linien ueber den Rand ragen.
+- **Spielcode:** `source/MiniMap.cpp`: Fenster 360 x 196 um den Punkt `mini-map`; Hintergrund Marine (Theme `panel background`, durchscheinend), Scanlinien alle 4 px, wandernder heller Streifen, leichtes Flackern, Linien/Schrift/Ringe in Hologramm-Blau (Theme `shields`), Eck-Klammern + duenner Rahmen + Titel \"SPRUNGROUTE\". Inhalt wird mit **glScissor** am Fensterrand abgeschnitten (Pixel aus dem aktuellen Viewport berechnet, also auch bei Zoom/HiDPI); Scissor und Rahmen in einem Finish-Objekt, auch bei den fruehen `return`. Blendet wie bisher mit dem Minimap-Fade ein/aus.
+- **Daten:** `interfaces.txt`: `mini-map` von y 100 auf 112 (Fenster nicht am Bildrand).
+- Geprueft: g++ -fsyntax-only `MiniMap.cpp` ohne Fehler. **Nicht gebaut, nichts im Spiel gesehen.** Annahmen: Blau statt Orange (wie der Ring der Schiffsanzeige), Fenstergroesse 360 x 196, `WIN_W/WIN_H`, Flackern/Streifen oben in `MiniMap.cpp` leicht aenderbar.
+
+### 1.12. Knopfleiste aufgeraeumt, Meldungen verschoben (nach Screenshot)
+- Nutzer (Screenshot vom Spiel mit neuem NeoCom): \"in der Leiste unten kann 2 weg\"; Meldungstext unten links woanders hin; \"Leiste ausblenden\" entfernen; schade, dass man die Sprungroute (Mini-Karte oben) nicht schoener machen kann.
+- **Spielcode:** `MainPanel.cpp`: Knoepfe **Karte** und **Info** aus der Knopfleiste raus (gibt es im NeoCom), **Pause** jetzt breit (3 Spalten) in der Gruppe FENSTER / FLOTTE; Menue-Knopf (Hauptmenue mit Speichern/Beenden) bleibt. Tab \"Leiste ausblenden\" entfernt (Leiste immer sichtbar).
+- **Daten:** `interfaces.txt` `hud`: Meldungsbox von unten links nach **links unter die Ziel-Anzeige** (x 56-470, y 420-640), `messages reversed` 1 (neueste Meldung unten? -> im Spiel pruefen).
+- Geprueft: g++ -fsyntax-only `MainPanel.cpp` ohne Fehler. **Nicht gebaut, nichts im Spiel gesehen.** **Offen:** Sprungroute/Mini-Karte oben schoener (Farben/Linien/Beschriftung), Flottenliste unten links kann bei grosser Flotte die Meldungen ueberlappen.
+
+### 1.12. Schnellvorlauf gesperrt + NeoCom-Icons eingespielt
+- Nutzer: Spiel war ploetzlich viel zu schnell (Caps Lock war an, Schnellvorlauf lag auf Feststelltaste); \"das muessen wir sperren\". Dazu `icons_einzeldateien.zip` (6 NeoCom-Icons: kodex, musik, info, log, ruf, erzmarkt; 512 x 512, Orange).
+- **Spielcode:** `source/main.cpp`: Schnellvorlauf per Taste und per Caps-Lock-Sync tut nichts mehr (`fastForwardSyncToCapsLock = false`, Tastenzweig leer); `keys.txt`: \"Toggle fast-forward\" 0 (vorher Caps Lock). Der **Knopf in der Maus-Knopfleiste** schaltet den Schnellvorlauf weiter. Alte Spielstaende/Tasteneinstellungen sind egal, die Sperre sitzt im Code.
+- **Icons:** Quellen nach `esg-material/ui/icons/`, `tools/ferrum_maus_icons.py` -> 32/64 px; Lieferung `ferrum_neocom_icons.zip` (nach `images/ui/ferrum/icon/` entpacken).
+- Geprueft: g++ -fsyntax-only fuer `main.cpp` und `MainPanel.cpp` ohne Fehler. **Nicht gebaut, nichts im Spiel gesehen.**
+
+### 1.12. NeoCom im FERRUM-Look (Vollhoehe-Leiste) + HUD nach rechts
+- Nutzer: Screenshot seines NeoCom aus dem FERRUM-Hauptspiel als Vorlage (durchgehende Leiste, Navy, oranger Rand rechts, nur Icons, Gruppen mit Luecken), \"lies esg\"; HUD (Radar, Ziel, Flotte) muss dafuer verschoben werden.
+- **Spielcode:** `source/MainPanel.cpp`: NeoCom jetzt 48 px breit ueber die volle Hoehe (Navy .88, 2 px orange rechts), nur Icons, Hover = orange Fuellung + Balken links, Beschriftung rechts daneben. Eintraege in 4 Gruppen (Tabelle `NEO_ENTRIES`, Feld `groupStart`, `id` = Nummer fuer `PressNeoCom`): Einstellungen | Karte, Info, Log | Erzmarkt, Fraktionsruf | Kodex, Musik. Icons nicht mehr eingefaerbt. Farben der Leiste kommen aus dem Spiel-Theme (`panel background`, `panel outline`, `active`, `item selected`); das Beige-Gold im Screenshot war nur ein Beispiel (Nutzer 1.12.), Icons bleiben Orange wie im restlichen HUD.
+- **Daten:** `data/_ui/interfaces.txt` (`hud`): alle Elemente links (Radar, Navigation, Ziel-Anzeige, Alarm) um **48 px nach rechts** (45 Zeilen), Flottenbox `escorts` x 0 -> 48, Meldungsbox `messages` links 120 -> 168.
+- Geprueft: g++ -std=c++20 -fsyntax-only mit echten SDL/GL-Headern fuer `MainPanel.cpp` ohne Fehler. **Nicht gebaut, nichts im Spiel gesehen.**
+
+### 1.12. NeoCom: Fraktionsruf, Erzmarkt, Einstellungen + Icon-Prompts
+- Nutzer: "lies esg" + Icons fuer Kodex/Musik/Info/Log (Prompts wie bei den anderen Icons) + weitere Eintraege (Fraktionsruf, Erzmarkt, Einstellungen), "ja weiter".
+- **Spielcode neu:** `source/RufPanel.h/.cpp` (Ruf bei den 7 Fraktionen: Balken, Zahl, Stimmung), `source/ErzmarktPanel.h/.cpp` (Erz-/Barrenpreise hier + beste Preise bis 3 Spruenge, nur gesehene Systeme). **Geaendert:** `source/MainPanel.cpp` (`NEO_ENTRIES` 5 -> 8 Eintraege, `PressNeoCom` Faelle 5-7, Includes), `source/CMakeLists.txt` (4 neue Dateien). Einstellungen oeffnet das vorhandene `PreferencesPanel`.
+- **Neu:** `esg-material/ui/FERRUM_UI_Prompts_NeoCom.md` (6 Icon-Prompts: kodex, musik, info, log, ruf, erzmarkt; `karte` und `einstellungen` gibt es schon). Doku `LIESMICH/LIESMICH_neocom.md` aktualisiert.
+- Geprueft: g++ -std=c++20 -fsyntax-only mit **echten** SDL2/GL-Headern (apt) fuer `RufPanel.cpp`, `ErzmarktPanel.cpp`, `MainPanel.cpp` ohne Fehler, Negativtest (absichtlicher Fehler) schlaegt an. **Nicht gebaut/gelinkt, nicht im Spiel gesehen.**
+- Annahmen von Claude: Wortschwellen/Balkenskala beim Ruf, 3 Spruenge Umkreis beim Erzmarkt, Reihenfolge der Eintraege (neue unten angehaengt).
+
+### 1.12. NeoCom (Menue am linken Rand)
+- Nutzer: kein Kodex-Knopf in der Knopfleiste (nur Wichtiges fuers Spielerlebnis dorthin); stattdessen Menue/NeoCom wie EVE/WoW/Guild Wars fuer alles ohne Flugaktion; Wahl: schmale Leiste links, Beschriftung beim Drueberfahren. **Spielcode:** `MainPanel.h/.cpp` (5 Eintraege Kodex/Musik/Karte/Info/Log; Klick/Hover/Zeichnen), Doku `LIESMICH/LIESMICH_neocom.md`.
+- Geprueft: g++ -fsyntax-only mit Attrappen: nur Luecken der Attrappen (SDL/GL), keine Fehler in den neuen Zeilen. **Nicht gebaut, nicht im Spiel gesehen.**
+
+### 1.12. Kodex Schritt 3 (Anfang): mehr Inhalt
+- Nutzer: "weiter". 6 neue Eintraege in `data/ferrum/ferrum kodex.txt` (jetzt 21), F10-Hinweis im Eintrag "Der Kodex". Nur Daten, Pruefer 0 Fehler. Nicht im Spiel gesehen.
+
+### 1.12. Kodex Schritt 2: Fenster + Loader (C++)
+- Nutzer: "lies esg und weiter". **Spielcode neu:** `source/CodexEntry.h/.cpp`, `source/KodexPanel.h/.cpp`; **geaendert:** `UniverseObjects.h/.cpp` (Knoten `codex`, `Codex()`), `GameData.h/.cpp` (`GameData::Codex()`), `main.cpp` (F10), `source/CMakeLists.txt`. **Daten:** `kodex/ferrum kodex.txt` -> `data/ferrum/ferrum kodex.txt` (Ordner `kodex/` entfernt), `tools/ferrum_kodex.py` Pfad angepasst. Doku `LIESMICH/LIESMICH_kodex.md`.
+- Geprueft: g++ -fsyntax-only fuer CodexEntry, KodexPanel, UniverseObjects (mit **SDL/GL/AL-Attrappen**, weil in Claudes Umgebung keine echten Header und kein Netz; Negativtest erkennt Fehler); `main.cpp`/`GameData.cpp` **nicht** pruefbar (Attrappen zu duenn), nur die Aenderung per Augenmass. Kodex-Pruefer 0 Fehler, Missionspruefer 60/0. **Nicht gebaut/gelinkt, nicht im Spiel gesehen.**
+
+### 1.12. Kodex Schritt 1: Format + Inhalte
+- Nutzer: "ok weiter". Neu: `kodex/ferrum kodex.txt` (15 Eintraege: Grundlagen, 7 Fraktionen, Mahlstrom, 2 Geschichte; liegt ausserhalb von data/, bis es den Loader gibt), `tools/ferrum_kodex.py` (`pruefen|ausloeser|liste`), `data/ferrum/ferrum kodex ausloeser.txt` (7 unsichtbare Landungs-Missionen, setzen `ferrum kodex <fraktion>`), Doku `LIESMICH/LIESMICH_kodex.md`.
+- Geprueft: Kodex-Pruefer 0 Fehler (713 Woerter), Missionspruefer 60/0. **Nicht im Spiel gesehen, Fenster fehlt noch.**
+
+### 1.12. Planetenbilder: Stufe nach dem Ende
+- Nutzer: "mach einfach weiter wie du denkst". `ferrum akt5.txt`: 2 unsichtbare Ausloeser-Missionen (Muster wie `campaign events.txt`): Ende "oeffnen" -> Stufe 1, "zuhoeren" -> Stufe 2, "versiegeln" bleibt Stufe 3. Pruefer 60/0. Nicht im Spiel gesehen.
+
+### 1.12. Planetenbilder geliefert und eingebaut (3 Stufen)
+- Nutzer: "lies esg und weiter" + 7 Bilder `land_<fraktion>.png`. Rohbilder nach `esg-material/planetenbilder/`.
+- Neu: `tools/ferrum_planetenbilder.py` (`schneiden|daten|status`): 6 Felder je Bild, 720 x 360 + @2x = 84 Dateien `images/land/ferrum/`; `data/ferrum/ferrum planetenbilder.txt` (Events `ferrum bilder stufe 1/2/3`, 683 Orte). Geaendert: `tools/ferrum_import.py` (Stufe-1-Landschaft je Fraktion, `ferrum systeme.txt` neu: nur `landscape`-Zeilen), Story: Akt 1 [2] (`ferrum bilder stufe 2` bei Torausfall), Akt 5 [1] (`stufe 3` beim Annehmen). Doku `LIESMICH/LIESMICH_planetenbilder.md`.
+- Geprueft: Raster automatisch erkannt (7/7), Ränder, alle 42 Spritenamen existieren als Datei (@1x + @2x, JPG), Missionspruefer 58/0, Diff `ferrum systeme.txt` nur Landschaft. **Nicht im Spiel gesehen.**
+
+### 1.12. Planetenbilder-Prompts (Kodex-Idee vorgemerkt)
+- Nutzer-Idee Kodex + mehrstufige Planetenbilder mit Menschen; Start mit Bildern. Neu: `LIESMICH/PROMPTS_planetenbilder.md` (7 Prompts, 6 Szenen je Bild). Engine-Befund: gewichtete `landscape`-Bilder, Bedingungen/Events fuer Stufen moeglich. Spielcode/Daten unveraendert.
+
+### 1.12. Fraktionslogos geliefert
+- Nutzer: 7 Logos hochgeladen. Bereinigt (Staub-Alpha weg, deckend), zugeschnitten, auf 1024 x 1024 zentriert, abgelegt in `esg-material/logos/`, Vorschaubild. Nicht eingebaut, Ort im Spiel offen.
+
+### 1.12. ORDANT = Polizei (CONCORD-Vorbild)
+- Nutzer: ORDANT ist die Polizei-Fraktion wie CONCORD in EVE. Neu: Flotte `FERRUM Ordant Eingreiftrupp`, `ORDANT_POLIZEI` im Importer (Patrouille + Eingreiftrupp in allen 110 HOCH-Systemen), Haltung in `ferrum regierungen.txt`, Polizeitexte, Logo-Prompt. Pruefer 58/0. Nicht im Spiel gesehen.
+
+### 1.12. Fraktionslogos (Vorbereitung)
+- Nutzer: Fraktionen = Menschen-Kulturen mit Wappentier; Kardox-Logo wird Stationslogo der Kardox-Handelsstation, alle 7 Fraktionen bekommen neue Logos.
+- Neu: `esg-material/logos/kardox_handelsstation_logo.png`, `LIESMICH/PROMPTS_fraktionslogos.md` (7 Prompts). Spielcode/Daten unveraendert. Offen: Logos vom Nutzer, Ort im Spiel klaeren.
+
+### 1.12. Fraktionen-Umbau, Schritt 2 von 3 (Lore)
+- Nutzer: "lies esg und weiter" -> Schritt 2 aus dem Plan.
+- Geaendert: `tools/ferrum_texte.py` (`GOV_WELT`, `GOV_STATION`, `RAUMHAFEN_WELT`, `RAUMHAFEN_STATION`, `REGION`) auf die neuen Fraktionen im Ton der Bildprompts; `ferrum systeme.txt` neu erzeugt (nur Texte, 2.124 Zeilen). Neu: `LIESMICH/LIESMICH_fraktionen.md`.
+- Geprueft: Importer, Backtick-Format aller Textzeilen, Missionspruefer 58/0. **Nicht im Spiel gesehen.** Offen: Schritt 3 (Story-Prosa), `PIRATE_YARDS`, Laeden der anderen Fraktionen.
+
+### 1.12. Fraktionen-Umbau, Schritt 1 von 3 (Platz)
+- Nutzer: die neuen Fraktionen aus dem Hauptspiel (Spielerschiffe) sollen einen echten Platz bekommen, die alten Platzhalter-Namen raus, Lore je Fraktion. Im Hauptspiel gibt es bisher nur KARDOX und NYXARA als Schiffsbaeume. `PROMPTS_schiffe_vorschau.md` gelesen (Look/Charakter aller 7).
+- Neu: `tools/ferrum_fraktionen.py` (`neu|alt|status [--dry]`, 2.839 Stellen): SECURITY DIRECTORATE -> ORDANT, FRONTIER TRADERS -> VANTRA, INDEPENDENT MINERS -> VESPARA, RESEARCH COLLECTIVE -> ZARKHEN, SALVAGE GUILD -> THALAR, PIRATE CLANS -> NYXARA; Flotten `FERRUM <Fraktion> ...`. KARDOX AUTHORITY bleibt. Rolle bleibt, damit Story/Auftraege passen.
+- Regionen (Vorschlag von Claude, Tabelle `REGION_GOV`): KARDOX-MARK + ESSENFELD = KARDOX (60 Systeme), HELLMARK = ORDANT (24), SCHLACKENFELD = VANTRA (44), AMBOSS-GUERTEL + KUPFERDRIFT + GLUTBANK = VESPARA (123), DUNKELWALD = ZARKHEN (56), ROSTSAUM + STERNENFRIEDHOF = THALAR (83), ASCHENKRONE + TODESSAUM + DER ABGRUND = NYXARA (110).
+- Kartenfarben je Fraktion neu (`ferrum regierungen.txt`), Landingpage + LIESMICH angepasst.
+- Geprueft: Importer ergibt identische `ferrum systeme.txt`, Missionspruefer 58/0, alle Regierungen definiert. **Nicht im Spiel gesehen.**
+- Bewusster Zwischenstand: Planetentexte (`ferrum_texte.py`) und Story-Prosa (Akt 1-5) nennen noch die alten Rollen/Namen -> Schritt 2 (Lore), Schritt 3 (Story).
+
+### 1.12. Startdatum 1.1.11984
+- Nutzer: Szenario soll am 1.1.11984 starten (Zahl = Jahr).
+- Geaendert: `data/ferrum/ferrum start.txt` `date 1 1 11984`; die 6 Original-Ereignisse mit Datum in `data/human/campaign events.txt` um 3.276.271 Tage verschoben (sonst wuerden sie beim Start sofort ausloesen). Code gelesen (`Date.cpp`, HUD, OreMarket): kein Aenderungsbedarf.
+- Nicht im Spiel gesehen. Nur neue Spiele bekommen das neue Datum. ESG: Arche-Notiz richtiggestellt (war von Hand gemacht).
+
+### 1.12. Mahlstrom + Mining-Drohnen, Schritt 1 von 3 (Daten)
+- Nutzer: Mahlstrom = Flugform + Mining-Form (`mahlstrom_kampf`), danach bis zu 10 Mining-Drohnen; Drohnenbild per ChatGPT geliefert; Kauf nur Platzhalter, spaeter Blaupause + Herstellung.
+- Neu: Schiff `Mining-Drohne` (Vorlage `Mining Drone`), 10 `bay "Drone"` am Mahlstrom, Drohne in der Kardox Werft; Generator `ferrum_schiffe_bauen.py` (OHNE_RENDER, BAYS, ENGINES, MITTIG, mehrere description-Zeilen), `plan.json`, `ferrum_schiffe_anpassen.py` (plan.json-Fallback). `ferrum schiffe.txt` neu erzeugt, dabei Hardpoints aller 15 Schiffe aus den neuen Bildbreiten neu verteilt.
+- Geprueft: Ueberlagerung, Generator, Syntax. **Nicht im Spiel gesehen.** Offen: Schritt 2 (Drohnen bauen ab), Schritt 3 (Verwandlung).
+
 ### 1.12. Schiffsbilder neu (ChatGPT) auf Plan-Groesse gebracht
 - Nutzer: "lies esg", neue Schiffsbilder (`ferrum_schiffe_verbessert_.zip`, 29 Stueck) statt der alten (`ferrum_bilder.zip`), "zumindest Groesse anpassen".
 - Befund: alte Sprites = einheitlich 15 px/m (@2x), Hardpoints in `ferrum schiffe.txt` aber fuer die Plan-Groesse (`plan.json` ziel_px + 3 px @1x) erzeugt -> Groessen falsch, nur 73/126 Plaetze auf dem Schiff.

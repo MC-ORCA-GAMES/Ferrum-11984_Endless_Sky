@@ -31,6 +31,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 #include "GameVersion.h"
 #include "GameWindow.h"
 #include "Interface.h"
+#include "KodexPanel.h"
 #include "Logger.h"
 #include "MainPanel.h"
 #include "MenuPanel.h"
@@ -341,9 +342,10 @@ void GameLoop(PlayerInfo &player, TaskQueue &queue, const Conversation &conversa
 			&isFastForward]
 	{
 		const Preferences::FastForwardCapsLockSync fastforwardCapsLockSync = Preferences::GetFastForwardCapsLockSync();
-		const bool fastForwardSyncToCapsLock = fastforwardCapsLockSync == Preferences::FastForwardCapsLockSync::ALWAYS
-			|| (fastforwardCapsLockSync == Preferences::FastForwardCapsLockSync::DEFAULT
-				&& Command(SDLK_CAPSLOCK).Has(Command::FASTFORWARD));
+		// ESG: Schnellvorlauf per Taste/Feststelltaste gesperrt (versehentlich durch Caps Lock). Nur der Knopf in der
+		// Maus-Knopfleiste schaltet ihn noch.
+		(void)fastforwardCapsLockSync;
+		const bool fastForwardSyncToCapsLock = false;
 		SDL_Event event;
 		while(SDL_PollEvent(&event))
 		{
@@ -423,6 +425,10 @@ void GameLoop(PlayerInfo &player, TaskQueue &queue, const Conversation &conversa
 					if(eventKeyCode == SDLK_F9)
 						activeUI.Push(new MusicPlayerPanel());
 				}
+				// FERRUM Kodex: F10 oeffnet das Kodex-Fenster (nur mit geladenem Spielstand; Schliessen macht das Fenster selbst).
+				else if(!activeUI.CaptureAllKeyboardInput() && eventKeyCode == SDLK_F10 && player.IsLoaded()
+						&& !KodexPanel::IsOpen() && !activeUI.IsEmpty())
+					activeUI.Push(new KodexPanel(player));
 				else if(!toggleTimeout && (Command(eventKeyCode).Has(Command::FULLSCREEN)
 					|| (eventKeyCode == SDLK_RETURN && (eventKeyMod & KMOD_ALT))))
 				{
@@ -431,9 +437,10 @@ void GameLoop(PlayerInfo &player, TaskQueue &queue, const Conversation &conversa
 				}
 				else if(Command(eventKeyCode).Has(Command::PERFORMANCE_DISPLAY))
 					Preferences::Toggle(Preferences::SHOW_PERFORMANCE_METRICS);
-				else if(!event.key.repeat && (Command(eventKeyCode).Has(Command::FASTFORWARD))
-						&& !fastForwardSyncToCapsLock)
-					isFastForward = !isFastForward;
+				else if(!event.key.repeat && (Command(eventKeyCode).Has(Command::FASTFORWARD)))
+				{
+					// Gesperrt (siehe oben): Taste tut nichts.
+				}
 				else if(!activeUI.CaptureAllKeyboardInput())
 					activeUI.Handle(event);
 			}

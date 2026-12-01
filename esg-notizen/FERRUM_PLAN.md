@@ -6,7 +6,7 @@ Stand 28.11.2026. Nutzer: "Original lassen, FERRUM direkt auf Deutsch schreiben"
 - Browser-Spiel (three.js, `game.html` + `js/01..46`), Projekt des Nutzers ("MC ORCA Games"), Doku in `HANDOFF.md` (112 KB) und `LIESMICH/` (ca. 900 Dateien). Sprache der Doku: Deutsch.
 - Start immer in **TRIVAR** (Hub, weit weg vom Galaxiezentrum). Heimatsystem **KARDOX**. Standardwelt-Seed 11984, 509 Systeme.
 - **Eigene Galaxie** per Sternkarten-Editor: `galaxie_eigen.js` (52 Systeme, 86 Tore) mit Name, Position x/y/z, Klasse, Zone, Gefahr, Merkmale (STATION/WRACK/ANLAGE/FERNTOR/ANOMALIE/SIGNAL), Region, Planetenlisten (Typ, Radius, Farbe, Abstand). -> **ideale automatische Datenquelle.**
-- Fraktionen (Ruf-System): KARDOX AUTHORITY, SECURITY DIRECTORATE, FRONTIER TRADERS, INDEPENDENT MINERS, RESEARCH COLLECTIVE, SALVAGE GUILD, PIRATE CLANS.
+- Fraktionen (Ruf-System): KARDOX AUTHORITY, ORDANT, VANTRA, VESPARA, ZARKHEN, THALAR, NYXARA.
 - Schiffsbäume: KASKADA, ORDANT, VANTRA, VESPARA, ZARKHEN, THALAR, NYXARA. Größenstufen: FUNKE, KEIL, BLOCK, TURM, BASTION, MONOLITH.
 - Story: Akt 1 (u. a. KESTREL-9 / HALCYON), "Das Sol-Dilemma" (9 Kapitel, Erzähler, Datei `LIESMICH/STORY_sol_erzaehler_v3.md`), Sol-System als eigene Karte geplant. Ton: düster, poetisch, Du-Form.
 - Agentin KESSA BRANDT, Werft TRIVAR III-1 (NPC-Stationen, in FERRUM nicht anfassen).

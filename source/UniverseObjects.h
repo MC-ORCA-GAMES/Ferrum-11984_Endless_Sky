@@ -21,6 +21,7 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 
 #include "CapacityList.h"
 #include "CategoryList.h"
+#include "CodexEntry.h"
 #include "Color.h"
 #include "ConditionAlias.h"
 #include "Confusion.h"
@@ -130,6 +131,8 @@ public:
 	std::string HelpMessage(const std::string &name) const;
 	const std::map<std::string, Paragraphs> &HelpTemplates() const;
 	const Set<Interface> &Interfaces() const;
+	// FERRUM Kodex: alle Eintraege (Titel -> Eintrag), unabhaengig von der Freischaltung.
+	const std::map<std::string, CodexEntry> &Codex() const;
 	const Set<Minable> &Minables() const;
 	const Set<Mission> &Missions() const;
 	const Set<Outfit> &Outfits() const;
@@ -222,6 +225,7 @@ private:
 
 	std::map<std::string, Paragraphs> tooltips;
 	std::map<std::string, Paragraphs> helpMessages;
+	std::map<std::string, CodexEntry> codex;
 	std::map<std::string, std::set<std::string>> disabled;
 
 	// A local cache of the menu background interface for thread-safe access.

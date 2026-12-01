@@ -87,6 +87,10 @@ private:
 	int ButtonAt(int x, int y) const;
 	void DrawButtonBar() const;
 	void PressButton(int index);
+	// NeoCom: schmale Leiste am linken Rand fuer alles, was keine Flugaktion ist (Kodex, Musik, Karte, ...).
+	int NeoComAt(int x, int y) const;
+	void DrawNeoCom() const;
+	void PressNeoCom(int index);
 
 
 private:
@@ -156,5 +160,6 @@ private:
 	double barWidth = 0.;
 	double barHeight = 0.;
 	int barHover = -1;
+	int neoHover = -1;
 	int barPressed = -1;
 };

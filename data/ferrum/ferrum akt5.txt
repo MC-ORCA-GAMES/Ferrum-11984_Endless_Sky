@@ -31,6 +31,7 @@ mission "FERRUM Akt5 [1 Funkstille]"
 					defer
 	on accept
 		log "Veyras Funk ist seit einem Tag still. Du fliegst von TRIVAR III-1 nach TAMINO I-1, fünf Sprünge weit, um nachzusehen, ob das Research Collective noch arbeiten kann."
+		event "ferrum bilder stufe 3"
 	on complete
 		payment 40000
 		conversation
@@ -174,3 +175,29 @@ mission "FERRUM Akt5 [4 Nachklang]"
 			`	"Die Tore sind still", sagt sie. "Es sind nur noch Tore, wie früher. Sicher, berechenbar, leer." Sie zuckt mit den Schultern. "Dremmel hat bekommen, was er wollte. Ich frage mich, ob er es auch vermissen wird."`
 			label weiter
 			`	Sie überweist dir <payment>. Dann holt sie die rote Karte hervor, die du ihr zurückgegeben hast, und legt sie neben die Wartungsprotokolle. "Die Mark ist anders geworden, und die Geschichte ist noch nicht zu Ende. Aber dein Teil ist es. Danke, dass du hingesehen hast."`
+
+
+# Planetenbilder nach dem Ende (Stille = Stufe 3 bleibt bei "versiegeln"): unsichtbare Ausloeser, einmal bei der naechsten Landung.
+mission "FERRUM Ende Bilder oeffnen"
+	name "Planetenbilder nach dem Ende"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	to offer
+		has "ferrum ende oeffnen"
+	on offer
+		event "ferrum bilder stufe 1"
+		fail
+
+mission "FERRUM Ende Bilder zuhoeren"
+	name "Planetenbilder nach dem Ende"
+	description "Unsichtbarer Ausloeser."
+	invisible
+	non-blocking
+	landing
+	to offer
+		has "ferrum ende zuhoeren"
+	on offer
+		event "ferrum bilder stufe 2"
+		fail

@@ -6,7 +6,7 @@ start "ferrum"
 	description `Du beginnst in TRIVAR, dem Knotenpunkt am Rand der KARDOX-MARK. Von hier gehen acht Tore in alle Richtungen.`
 	description `Erste Fassung des Ablegers: Karte und Start sind da, Missionen und Schiffe folgen.`
 	thumbnail "scene/new boston"
-	date 16 11 3013
+	date 1 1 11984
 	system "TRIVAR"
 	planet "TRIVAR III-1"
 	conversation "ferrum intro"

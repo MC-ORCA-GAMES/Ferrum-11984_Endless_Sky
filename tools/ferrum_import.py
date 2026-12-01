@@ -18,8 +18,10 @@ SRC = ROOT / "tools" / "ferrum" / "ferrum_std_map.json"
 OUT = ROOT / "data" / "ferrum" / "ferrum systeme.txt"
 
 # Platzhalter: Sicherheitszone -> Regierung (Nutzer legt spaeter pro Region fest)
-GOV = {"HOCH": "KARDOX AUTHORITY", "NIEDRIG": "FRONTIER TRADERS", "NULL": "PIRATE CLANS"}
-# Region -> Fraktion. PLATZHALTER-VORSCHLAG (Nutzer legt die echte Zuordnung fest): hier aendern, dann Skript neu starten.
+GOV = {"HOCH": "KARDOX AUTHORITY", "NIEDRIG": "VANTRA", "NULL": "NYXARA"}
+# Region -> Fraktion. Stand 1.12.: die neuen FERRUM-Fraktionen, Rolle der alten Platzhalter bleibt (Story/Auftraege passen weiter):
+# KARDOX (Heimat, 2 Regionen), ORDANT (Ordnung), VANTRA (Handel), VESPARA (Bergbau, 3 Regionen), ZARKHEN (Forschung),
+# THALAR (Bergung, 2 Regionen), NYXARA (Gegner in der Zone ohne Sicherheit, 3 Regionen). Anderes Gebiet? Hier aendern, Skript neu starten.
 HAZE_AN = True  # Nebel-Hintergrund je Region (Bilder: tools/ferrum_haze_bauen.py -> images/ferrum haze/)
 def haze_slug(name):
     import re
@@ -27,34 +29,38 @@ def haze_slug(name):
         name = name.replace(a, b)
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 REGION_GOV = {
-    "KARDOX-MARK": "KARDOX AUTHORITY", "AMBOSS-GÜRTEL": "INDEPENDENT MINERS", "HELLMARK": "SECURITY DIRECTORATE",
+    "KARDOX-MARK": "KARDOX AUTHORITY", "AMBOSS-GÜRTEL": "VESPARA", "HELLMARK": "ORDANT",
     "ESSENFELD": "KARDOX AUTHORITY",
-    "ROSTSAUM": "SALVAGE GUILD", "KUPFERDRIFT": "INDEPENDENT MINERS", "SCHLACKENFELD": "FRONTIER TRADERS",
-    "GLUTBANK": "INDEPENDENT MINERS", "DUNKELWALD": "RESEARCH COLLECTIVE",
-    "ASCHENKRONE": "PIRATE CLANS", "STERNENFRIEDHOF": "SALVAGE GUILD", "TODESSAUM": "PIRATE CLANS",
-    "DER ABGRUND": "PIRATE CLANS",
+    "ROSTSAUM": "THALAR", "KUPFERDRIFT": "VESPARA", "SCHLACKENFELD": "VANTRA",
+    "GLUTBANK": "VESPARA", "DUNKELWALD": "ZARKHEN",
+    "ASCHENKRONE": "NYXARA", "STERNENFRIEDHOF": "THALAR", "TODESSAUM": "NYXARA",
+    "DER ABGRUND": "NYXARA",
 }
 # Fraktion -> [(Flotte aus data/ferrum/ferrum flotten.txt, Periode)]; Periode = durchschnittliche Frames zwischen
 # zwei Auftauchen (kleiner = haeufiger). PLATZHALTER-VORSCHLAG.
 FLEETS = {
-    "KARDOX AUTHORITY": [("FERRUM Kardox Patrouille", 1500), ("FERRUM Haendler", 1200)],
-    "SECURITY DIRECTORATE": [("FERRUM Direktorat Patrouille", 1500), ("FERRUM Haendler", 2000)],
-    "FRONTIER TRADERS": [("FERRUM Haendler", 900), ("FERRUM Direktorat Patrouille", 4000)],
-    "INDEPENDENT MINERS": [("FERRUM Miner", 900), ("FERRUM Haendler", 3000)],
-    "RESEARCH COLLECTIVE": [("FERRUM Forscher", 1200), ("FERRUM Direktorat Patrouille", 4000)],
-    "SALVAGE GUILD": [("FERRUM Bergung", 1200)],
-    "PIRATE CLANS": [("FERRUM Bergung", 4000)],
+    "KARDOX AUTHORITY": [("FERRUM Kardox Patrouille", 1500), ("FERRUM Vantra Karawane", 1200)],
+    "ORDANT": [("FERRUM Ordant Patrouille", 1500), ("FERRUM Vantra Karawane", 2000)],
+    "VANTRA": [("FERRUM Vantra Karawane", 900), ("FERRUM Ordant Patrouille", 4000)],
+    "VESPARA": [("FERRUM Vespara Schwarm", 900), ("FERRUM Vantra Karawane", 3000)],
+    "ZARKHEN": [("FERRUM Zarkhen Forscher", 1200), ("FERRUM Ordant Patrouille", 4000)],
+    "THALAR": [("FERRUM Thalar Bergung", 1200)],
+    "NYXARA": [("FERRUM Thalar Bergung", 4000)],
 }
+# ORDANT = neutrale Polizei wie CONCORD (EVE Online): in JEDEM System der Sicherheitszone HOCH (auch KARDOX/VESPARA-Gebiet) Patrouille + Eingreiftrupp.
+# (Flotte, Periode); im eigenen Gebiet (HELLMARK) haeufiger. Periode = Frames zwischen zwei Auftauchen (kleiner = haeufiger).
+ORDANT_POLIZEI = {"fremd": [("FERRUM Ordant Patrouille", 2500), ("FERRUM Ordant Eingreiftrupp", 7000)],
+                  "eigen": [("FERRUM Ordant Eingreiftrupp", 5000)]}
 # Asteroidenfelder je Fraktion: (Wahrscheinlichkeit, Felsen-Menge (lo,hi), Metall-Menge (lo,hi), Erz-Gruppen)
 # PLATZHALTER-VORSCHLAG. Erz nach Abstand zum Start ("d" 0-5): weiter weg = wertvollere Erze.
 ASTEROIDS = {   # 30.11.: groessere und haeufigere Felder (Mining-Schleife a la EVE), Erz-Gruppen mehr
-    "INDEPENDENT MINERS": (.97, (9, 15), (9, 15), 3),
-    "SALVAGE GUILD": (.80, (6, 10), (8, 13), 2),
-    "PIRATE CLANS": (.70, (5, 10), (3, 6), 2),
-    "RESEARCH COLLECTIVE": (.50, (4, 8), (2, 4), 2),
-    "FRONTIER TRADERS": (.60, (4, 8), (3, 6), 2),
+    "VESPARA": (.97, (9, 15), (9, 15), 3),
+    "THALAR": (.80, (6, 10), (8, 13), 2),
+    "NYXARA": (.70, (5, 10), (3, 6), 2),
+    "ZARKHEN": (.50, (4, 8), (2, 4), 2),
+    "VANTRA": (.60, (4, 8), (3, 6), 2),
     "KARDOX AUTHORITY": (.30, (3, 5), (1, 2), 1),
-    "SECURITY DIRECTORATE": (.30, (3, 5), (1, 2), 1),
+    "ORDANT": (.30, (3, 5), (1, 2), 1),
 }
 ORES = [  # nach Abstand d: Liste von (Erz, Menge lo, hi)
     [("iron", 8, 18), ("copper", 6, 14), ("lead", 6, 14), ("aluminum", 5, 12)],
@@ -92,10 +98,10 @@ def asteroid_lines(sid, gov, d):
 PIRATES_BY_D = {
     0: [],
     1: [],
-    2: [("FERRUM Piraten Raeuber", 4500)],
-    3: [("FERRUM Piraten Raeuber", 2500), ("FERRUM Piraten", 6000)],
-    4: [("FERRUM Piraten", 1400), ("FERRUM Piraten Raeuber", 2000)],
-    5: [("FERRUM Piraten", 1000), ("FERRUM Piraten Schwer", 3000)],
+    2: [("FERRUM Nyxara Raeuber", 4500)],
+    3: [("FERRUM Nyxara Raeuber", 2500), ("FERRUM Nyxara", 6000)],
+    4: [("FERRUM Nyxara", 1400), ("FERRUM Nyxara Raeuber", 2000)],
+    5: [("FERRUM Nyxara", 1000), ("FERRUM Nyxara Schwer", 3000)],
 }
 # In den Heimatsystemen der Piraten sind sie haeufiger (Periode * Faktor).
 PIRATE_HOME_FACTOR = 0.7
@@ -130,13 +136,13 @@ def q(s):
 # --- Musik (sounds/ferrum/<name>.mp3, siehe LIESMICH/LIESMICH_musik.md) ---------------------------------
 # Pro System ein Flugstueck (nach Fraktion), pro Planet/Station ein Landestueck; deterministisch gewuerfelt.
 MUSIK_FLUG = {
-    "INDEPENDENT MINERS": ["erzader", "schmelzkammer", "altmetall", "treibgut", "fundament"],
-    "SALVAGE GUILD": ["altmetall", "treibgut", "titanenschatten", "druckabfall", "fundament"],
-    "PIRATE CLANS": ["rotalarm", "jaeger", "leerenflimmern", "spektralkoloss", "druckabfall"],
+    "VESPARA": ["erzader", "schmelzkammer", "altmetall", "treibgut", "fundament"],
+    "THALAR": ["altmetall", "treibgut", "titanenschatten", "druckabfall", "fundament"],
+    "NYXARA": ["rotalarm", "jaeger", "leerenflimmern", "spektralkoloss", "druckabfall"],
     "KARDOX AUTHORITY": ["patrouille", "aussenposten", "schaltkreis", "monolith", "stahlhall"],
-    "SECURITY DIRECTORATE": ["patrouille", "monolith", "schaltkreis", "aussenposten"],
-    "RESEARCH COLLECTIVE": ["datenkern", "schaltkreis", "leerenflimmern", "himmelsbau", "atriumlicht"],
-    "FRONTIER TRADERS": ["frachtboerse", "sprungtor", "aussenposten", "auftrag", "morgenschicht"],
+    "ORDANT": ["patrouille", "monolith", "schaltkreis", "aussenposten"],
+    "ZARKHEN": ["datenkern", "schaltkreis", "leerenflimmern", "himmelsbau", "atriumlicht"],
+    "VANTRA": ["frachtboerse", "sprungtor", "aussenposten", "auftrag", "morgenschicht"],
 }
 MUSIK_FLUG_STANDARD = ["morgenschicht", "himmelsbau", "titanenschatten", "druckabfall", "ruhedeck"]
 MUSIK_STATION = ["ringstation", "frachtboerse", "atriumlicht", "auftrag", "kiellegung", "feierabend"]
@@ -156,7 +162,7 @@ def musik_planet(name, station):
 
 # --- LAEDEN (30.11.): Werften/Ausruester je Station nach Abstand zum Start "d" (0-5) ---
 # PLATZHALTER-VORSCHLAG mit Original-Sortimenten (data/human/sales.txt), bis die FERRUM-Schiffsbaeume (KARDOX, NYXARA ...) da sind.
-# Stufe = d (0 = Start, 4 = alles Bessere), Ausruester der Region RESEARCH COLLECTIVE eine Stufe besser.
+# Stufe = d (0 = Start, 4 = alles Bessere), Ausruester der Region ZARKHEN eine Stufe besser.
 SHIP_YARDS_NEU = {   # neu freigeschaltete Werften je Stufe
     0: ["Basic Ships"],
     1: ["Tarazed Basics", "Southbound Basics"],
@@ -177,19 +183,19 @@ SHOP_START_STUFE = {"TRIVAR": 0}      # Startsystem bleibt Stufe 0 (nur Einsteig
 
 
 def hat_raffinerie(gov, d, system_name=None):
-    """Bergbau-Stationen (INDEPENDENT MINERS / SALVAGE GUILD ab Stufe 1) haben den Laden "FERRUM Bergbau" und eine
+    """Bergbau-Stationen (VESPARA / THALAR ab Stufe 1) haben den Laden "FERRUM Bergbau" und eine
     Erzhalle (Lager + Raffinerie, source/ErzhallePanel.cpp): Planeten-Attribut "refinery"."""
     st = SHOP_START_STUFE.get(system_name, min(max(int(d), 0), 4))
-    return gov in ("INDEPENDENT MINERS", "SALVAGE GUILD") and st >= 1
+    return gov in ("VESPARA", "THALAR") and st >= 1
 
 
 def shop_lines(name, gov, d, system_name=None):
     """Zeilen `shipyard`/`outfitter` fuer eine Station. Deterministisch (gleiche Station = gleiche Laeden)."""
     r = rng(name + "/laeden")
     st = SHOP_START_STUFE.get(system_name, min(max(int(d), 0), 4))
-    ost = min(st + (1 if gov == "RESEARCH COLLECTIVE" else 0), 4)
+    ost = min(st + (1 if gov == "ZARKHEN" else 0), 4)
     yards = []
-    if gov == "PIRATE CLANS" and st >= 1:
+    if gov == "NYXARA" and st >= 1:
         yards += r.sample(PIRATE_YARDS[0], 2)
         if st >= 3:
             yards += r.sample(PIRATE_YARDS[1], 1)
@@ -202,7 +208,7 @@ def shop_lines(name, gov, d, system_name=None):
     for t in range(1, ost + 1):
         pool = OUTFITS_NEU[t]
         outs += r.sample(pool, 1 if t < ost and len(pool) > 1 else (2 if len(pool) > 1 else 1))
-    if gov == "PIRATE CLANS" and st >= 2:
+    if gov == "NYXARA" and st >= 2:
         outs.append("Pirate Basics")
     if hat_raffinerie(gov, d, system_name):
         outs.append("FERRUM Bergbau")      # Mining-Ausruester (data/ferrum/ferrum laeden.txt)
@@ -214,18 +220,26 @@ def planet_block(name, art, landscape, station, special=None, ctx=None, shop=Non
     from ferrum_texte import beschreibung
     reg, gov, star, sec = ctx or ("", "", "G", "NIEDRIG")
     paras, port = beschreibung(name, art, station, reg, gov, star, sec)
+    from ferrum_planetenbilder import sprite as _land, landschaft_zeilen, TYPEN, siedlung    # Fraktionsbild Stufe 1 (Alltag); Stufen 2/3 per Event, siehe ferrum_planetenbilder.py
+    landscape = _land(gov, 1, station) or landscape
+    typ = (art or "").replace("ü", "ue")
+    sied = None if station or typ not in TYPEN else siedlung(name, reg, typ)    # Siedlungstyp (Megastadt, Cyberpunk, ...) oder None = Natur
+    if not station and typ in TYPEN and _land(gov, 1, False):    # Planeten: gewichtete Liste (Oberflaechen des Typs + Fraktionsbild)
+        land_block = "\n".join(landschaft_zeilen(gov, sied or typ, 1))
+    else:
+        land_block = f"\tlandscape {landscape}"
     desc = [f"\tdescription `{p.lstrip(chr(9))}`".replace("`", "`\t", 1) for p in paras]
     txt = []
     if station:
         attrs = "station ferrum" + (" refinery" if shop and hat_raffinerie(*shop) else "")
-        txt.append(f"planet {q(name)}\n\tattributes {attrs}\n\tlandscape land/station25")
+        txt.append(f"planet {q(name)}\n\tattributes {attrs}\n\tlandscape {landscape if landscape.startswith('land/ferrum/') else 'land/station25'}")
         txt.extend(desc)
         txt.append(f"\tspaceport `{port}`")
         txt.append(shop_lines(name, *shop) if shop else '\tshipyard "Basic Ships"\n\toutfitter "Basic Outfits"')
         if name.endswith(" III-1"):   # Knotenpunkt (TRIVAR): Kardox Werft = KARDOX-Schiffe (data/ferrum/ferrum schiffe.txt)
             txt.append('\tshipyard "Kardox Werft"')
     else:
-        txt.append(f"planet {q(name)}\n\tattributes ferrum\n\tlandscape {landscape}")
+        txt.append(f"planet {q(name)}\n\tattributes ferrum{(' ' + typ.lower()) if typ in TYPEN else ''}{(' ' + sied.lower()) if sied else ''}\n{land_block}")
         txt.extend(desc)
         txt.append(f"\tspaceport `{port}`")
     txt.append(f'\tmusic "ferrum/{musik_planet(name, station)}"')
@@ -273,8 +287,11 @@ def main():
             out.append(f"\tlink {q(S[b]['n'])}")
         for fname, period in FLEETS.get(gov, []):
             out.append(f"\tfleet {q(fname)} {period}")
+        if s.get("sec") == "HOCH":
+            for fname, period in ORDANT_POLIZEI["eigen" if gov == "ORDANT" else "fremd"]:
+                out.append(f"\tfleet {q(fname)} {period}")
         for fname, period in PIRATES_BY_D.get(int(s.get("d", 0)), []):
-            if gov == "PIRATE CLANS":
+            if gov == "NYXARA":
                 period = round(period * PIRATE_HOME_FACTOR)
             out.append(f"\tfleet {q(fname)} {period}")
         out.extend(asteroid_lines(sid, gov, int(s.get("d", 0))))

@@ -1,0 +1,180 @@
+# FERRUM: Endless Sky - KODEX (Wiki im Spiel), Schritt 1: Datenformat + Inhalte.
+# Liegt in data/ferrum/ (seit Schritt 2): Loader in UniverseObjects.cpp, Fenster KodexPanel (Taste F10).
+# Format:
+#   codex "<Titel>"
+#       category "<Kategorie>"        # Reiter/Gruppe im Fenster
+#       order <Zahl>                  # Reihenfolge in der Kategorie (klein = oben), Standard 100
+#       unlock "<Bedingung>"          # optional; ohne Zeile ist der Eintrag von Anfang an bekannt. Bedingungen wie in Missionen,
+#                                     # Fraktions-Eintraege: "ferrum kodex <name>" (gesetzt von data/ferrum/ferrum kodex ausloeser.txt bei der ersten Landung),
+#                                     # Story-Eintraege: Missionsbedingungen wie "FERRUM Akt1 [4 Das Schweigen]: done"
+#       see "<anderer Titel>"         # optional, mehrfach: Querverweise
+#       text                          # Absaetze, je eine Zeile in Backticks (Tab davor), wie bei description
+#           `...`
+# Ton: nuechtern, du-Form nur in "Bedienung", sonst beschreibend; kein Spoiler vor der Freischaltung.
+# Pruefen: python tools/ferrum_kodex.py pruefen
+
+codex "Der Kodex"
+	category "Grundlagen"
+	order 1
+	text
+		`Der Kodex sammelt, was du über die KARDOX-MARK und ihre Nachbarn erfährst. Manche Einträge kennst du von Anfang an, andere schalten sich frei, wenn du einen Ort besuchst oder in der Geschichte weiterkommst.`
+		`Der Kodex ersetzt kein Logbuch: Aufträge und Hinweise stehen weiter in deinem Auftragsprotokoll.`
+		`Du öffnest den Kodex mit F10 und schließt ihn mit Esc oder noch einmal F10.`
+
+codex "Die Tore"
+	category "Grundlagen"
+	order 10
+	see "Sicherheitszonen"
+	text
+		`Zwischen den Systemen gibt es keine freie Fahrt. Wer das System wechseln will, fliegt zum Tor am Systemrand, das zum Zielsystem gehört, und nimmt dort die Beschleunigerstrecke. Jedes Tor ist ein langer Beschleuniger; die Strecke selbst liegt zwischen den Systemen, nie mitten in ihnen.`
+		`Die Tore gehören niemandem allein. Gebaut wurden sie vor langer Zeit, gewartet werden sie von Torwerkstätten der KARDOX AUTHORITY und der Zünfte. Wie sie wirklich funktionieren, weiß niemand genau.`
+
+codex "Sicherheitszonen"
+	category "Grundlagen"
+	order 20
+	see "ORDANT"
+	see "NYXARA"
+	text
+		`Die Karte unterscheidet drei Sicherheitsstufen: hoch, niedrig und keine. In Systemen mit hoher Sicherheit patrouilliert das ORDANT, und Gewalt gegen gesetzestreue Schiffe wird schnell beantwortet. In Systemen mit niedriger Sicherheit sind Patrouillen selten, in Systemen ohne Sicherheit hilft dir niemand, und die Beute gehört dem, der sie hält.`
+		`Je weiter du dich von TRIVAR entfernst, desto dünner wird die Aufsicht. Die Gefahr-Ansicht der Karte färbt die Stufen ein.`
+
+codex "Bergbau und Erzhalle"
+	category "Grundlagen"
+	order 30
+	see "VESPARA"
+	text
+		`Wer Asteroiden abbaut, braucht einen Mining-Laser, einen Asteroid Scanner und Frachtraum. Das Erz fliegt beim Abbau direkt in deinen Frachtraum.`
+		`Bergbau-Stationen haben eine Erzhalle: Hier lagerst du Erz ein, aus und verkaufst es zum Tagespreis, der von System zu System und von Tag zu Tag schwankt. Die Raffinerie macht aus zwei Tonnen Erz einen Barren, gegen eine kleine Gebühr.`
+
+codex "Bedienung per Maus"
+	category "Grundlagen"
+	order 40
+	text
+		`Das Spiel lässt sich vollständig mit der Maus fliegen: Linksklick wählt, Rechtsklick öffnet ein Menü am Ziel (anfliegen, umkreisen, abbauen, durch das Tor springen), Mittelklick schaltet auf, das Scrollrad zoomt. Die Seitentasten sind frei belegbar.`
+		`Zusätzlich gibt es unten mittig eine Knopfleiste mit allen Flugbefehlen. Die Tastatur funktioniert daneben unverändert.`
+
+codex "KARDOX AUTHORITY"
+	category "Fraktionen"
+	order 10
+	unlock "ferrum kodex kardox"
+	see "Die Tore"
+	text
+		`Die KARDOX AUTHORITY verwaltet die KARDOX-MARK und den ESSENFELD-Raum. Sie entscheidet im Rat nach Konsens, baut in Serie und legt Wert auf Würde: Amtsriegel, Schalterhallen, Wartende in Reihen. Ihr Wappentier ist der Phönix.`
+		`Von hier stammen die Schiffe der Kardox Werft. Die Authority betreibt auch die Torwerkstätten und beansprucht deshalb, über die Strecken zu entscheiden.`
+
+codex "ORDANT"
+	category "Fraktionen"
+	order 20
+	unlock "ferrum kodex ordant"
+	see "Sicherheitszonen"
+	text
+		`Das ORDANT ist die Polizei des Raums und gehört keiner anderen Fraktion. Sein Zentrum ist die HELLMARK, sein Wappentier der Steinadler, seine Begleiter sind Wachhunde. Streifen in dunkelblauen Uniformen mit weißen Streifen kontrollieren Zugänge, Scanner und Schleusen.`
+		`In sicheren Systemen kreuzen Patrouillen, im Ernstfall kommen Eingreiftrupps. Wer Gesetzestreue angreift, bekommt es mit dem ORDANT zu tun. Gegen die NYXARA steht es offen im Krieg.`
+
+codex "VANTRA"
+	category "Fraktionen"
+	order 30
+	unlock "ferrum kodex vantra"
+	text
+		`Die VANTRA sind die Karawanen und Zünfte des SCHLACKENFELDS. Sie handeln, feilschen und führen kaum Waffen: Marktringe mit Wimpeln, Zunftzeichen und Frachtgestellen, Lasttiere vor Karren. Ihr Wappentier ist das Mammut.`
+		`Wer Waren braucht oder loswerden will, findet bei den VANTRA fast immer einen Abnehmer.`
+
+codex "VESPARA"
+	category "Fraktionen"
+	order 40
+	unlock "ferrum kodex vespara"
+	see "Bergbau und Erzhalle"
+	text
+		`Die VESPARA arbeiten wie ein Schwarm: viele kleine Schiffe, Wabenstädte, geteilte Arbeit. Sie leben vom Bergbau im AMBOSS-GÜRTEL, in der KUPFERDRIFT und in der GLUTBANK. Ihr Wappentier ist die Orchideen-Gottesanbeterin.`
+		`An ihren Stationen findest du Bergbau-Ausrüster und Erzhallen.`
+
+codex "ZARKHEN"
+	category "Fraktionen"
+	order 50
+	unlock "ferrum kodex zarkhen"
+	text
+		`Das ZARKHEN forscht im DUNKELWALD. Seine Leute sind geduldig, zäh und rechnen lieber dreimal, als einmal zu raten. Olivgrün und Bernstein prägen die Forschungsstationen, ihr Wappentier ist die Königskobra.`
+
+codex "THALAR"
+	category "Fraktionen"
+	order 60
+	unlock "ferrum kodex thalar"
+	text
+		`Die THALAR bergen, was andere zurücklassen: Wracks, Ladung, verlorene Schiffe im ROSTSAUM und auf dem STERNENFRIEDHOF. Sie fahren im Rudel und teilen die Beute. Ihr Wappentier ist der Orca.`
+
+codex "NYXARA"
+	category "Fraktionen"
+	order 70
+	unlock "ferrum kodex nyxara"
+	see "Sicherheitszonen"
+	text
+		`Die NYXARA sind Einzelgänger aus ASCHENKRONE, TODESSAUM und dem ABGRUND. Sie legen Fallen, spannen Netze und überfallen, wer sich zu weit hinauswagt. Schwarz, Violett und Magenta sind ihre Farben, ihr Wappentier ist die Pfauenspinne.`
+		`In ihren Systemen gibt es keine Aufsicht. Wer dort Handel treibt, tut es auf eigenes Risiko.`
+
+codex "Der Mahlstrom"
+	category "Schiffe"
+	order 10
+	unlock "ferrum kodex kardox"
+	text
+		`Der Mahlstrom ist das größte Schiff der Kardox Werft und zugleich ein Bergbauschiff: In Flugform ein Frachter, in Bergbauform eine Plattform, aus der bis zu zehn Mining-Drohnen ausschwärmen. Er ist sehr teuer.`
+		`Spätere Schiffe und Drohnen sollen nach Blaupause hergestellt statt gekauft werden.`
+
+codex "Das Schweigen der Tore"
+	category "Geschichte"
+	order 10
+	unlock "FERRUM Akt1 [4 Das Schweigen]: done"
+	see "Die Tore"
+	text
+		`Das Tor von TRIVAR nach KARDOX-SYSTEM ist ausgefallen. Es ist nicht verschlissen, sagt Mira Halden: Es hat aufgehört. Seitdem flackern andere Tore, und die Wartungsleitungen schweigen darüber.`
+		`Die KARDOX AUTHORITY nennt es einen technischen Ausfall.`
+
+codex "Die grauen Wracks"
+	category "Geschichte"
+	order 20
+	unlock "FERRUM Akt2 [1 Graues Wrack]: done"
+	text
+		`In den Randsystemen treiben Wracks ohne Kennung, grau und kalt, ohne Logbuch. Wem sie gehören und warum sie dort liegen, ist offen. Salvage-Rechte, Bergbauansprüche und Amtspflicht streiten um die Funde.`
+
+codex "Die Auftragstafel"
+	category "Grundlagen"
+	order 35
+	see "Sicherheitszonen"
+	text
+		`In jedem Raumhafen hängt eine Auftragstafel (Knopf „Jobs“). Dort stehen Frachtaufträge, Passagierfahrten und Kopfgelder. Wie riskant eine Strecke ist, verrät dir die Sicherheitszone des Zielsystems.`
+
+codex "Die Karte"
+	category "Grundlagen"
+	order 50
+	see "Sicherheitszonen"
+	see "Die Regionen"
+	text
+		`Die Karte öffnest du mit M. Das System-Fenster unten links schaltet zwischen den Ansichten um. Die Gefahr-Ansicht erreichst du über das rote Warnsymbol links neben dem Systemnamen: Sie färbt jedes System nach seiner Gefahr ein, von „Keine“ über „Minimal“, „Niedrig“ und „Mittel“ bis „Hoch“.`
+		`Wer weit reist, plant die Route auf der Karte: Ein gewähltes Ziel gibt dir den Weg über die Tore vor.`
+
+codex "Die Regionen"
+	category "Grundlagen"
+	order 60
+	see "KARDOX AUTHORITY"
+	text
+		`Die bekannte Welt ist in dreizehn Regionen gegliedert, und jede gehört im Wesentlichen einer Fraktion. KARDOX-MARK und ESSENFELD gehören der KARDOX AUTHORITY, die HELLMARK dem ORDANT, das SCHLACKENFELD den VANTRA.`
+		`AMBOSS-GÜRTEL, KUPFERDRIFT und GLUTBANK liegen bei den VESPARA, der DUNKELWALD bei den ZARKHEN, ROSTSAUM und STERNENFRIEDHOF bei den THALAR. ASCHENKRONE, TODESSAUM und DER ABGRUND sind das Gebiet der NYXARA.`
+
+codex "Erz und Barren"
+	category "Grundlagen"
+	order 32
+	see "Bergbau und Erzhalle"
+	text
+		`Im Abbau begegnen dir zehn Erze: Aluminium, Kupfer, Gold, Eisen, Blei, Neodym, Platin, Silizium, Silber und Titan. Ihr Preis schwankt von System zu System und von Tag zu Tag.`
+		`Die Raffinerie in der Erzhalle gießt aus zwei Tonnen Erz einen Barren. Ein Barren braucht nur halb so viel Frachtraum, ist mehr wert als das Rohmaterial und lässt sich überall verkaufen, wo Erz gehandelt wird.`
+
+codex "Der Musik-Player"
+	category "Grundlagen"
+	order 70
+	text
+		`Statt eines Musikwechsels je System läuft eine Playlist. F6 springt zum vorigen Stück, F7 schaltet Pause und Wiedergabe, F8 springt zum nächsten, F9 öffnet das Player-Fenster. In den Einstellungen unter „Other“ lassen sich der Player und die zufällige Reihenfolge ein- und ausschalten.`
+
+codex "Die Zeitrechnung"
+	category "Grundlagen"
+	order 80
+	text
+		`Jahre werden in fünfstelligen Zahlen gezählt. Deine Geschichte beginnt am 1. Januar 11984. Die Zeit läuft nur vorwärts.`

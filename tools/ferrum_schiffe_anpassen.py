@@ -12,7 +12,8 @@ Der Ordner enthaelt <name>@2x.png (beliebig gross, durchsichtiger Hintergrund, B
 Hoehe je Schiff:
   - Schiffe in data/ferrum/ferrum schiffe.txt: aus den Triebwerken (tools/ferrum_schiffe_bauen.py setzt
     engine y = 0.9 * Hoehe@1x / 2), also genau die Groesse, fuer die die Hardpoints erzeugt wurden.
-  - mahlstrom_kampf: wie mahlstrom (gleiches Schiff).
+  - Schiffe nur in tools/ferrum_render/plan.json (z. B. mining_drohne, noch nicht in den Daten): ziel_px + 3.
+  - mahlstrom_kampf: wie mahlstrom (gleiches Schiff; Bild der Mining-Form).
   - alle anderen (Spinnen/Skorpione, noch ohne Spieldaten): Hoehe des vorhandenen Sprites in --out;
     fehlt es dort, wird das Bild uebersprungen (Hinweis).
 Wiederholbar: nochmal ausfuehren aendert nichts, wenn die Bilder schon die richtige Hoehe haben.
@@ -42,11 +43,13 @@ def main():
     if not files: sys.exit("Keine *@2x.png in " + str(src))
     if not h1: sys.exit("Keine Schiffe in data/ferrum/ferrum schiffe.txt gefunden")
     h1.setdefault("mahlstrom_kampf", h1.get("mahlstrom"))
+    import json; plan = json.loads((ROOT / "tools" / "ferrum_render" / "plan.json").read_text(encoding="utf-8"))
     if not a.dry: out.mkdir(parents=True, exist_ok=True)
     rs = lambda im, size: im.convert("RGBa").resize(size, Image.LANCZOS).convert("RGBA")
     for f in files:
         n = f.name[:-7]
         if n in h1: H2 = 2 * h1[n]; quelle = "Daten"
+        elif n in plan and plan[n].get("ziel_px"): H2 = 2 * (plan[n]["ziel_px"] + 3); quelle = "plan.json"
         elif (out / f"{n}@2x.png").exists(): H2 = Image.open(out / f"{n}@2x.png").height; quelle = "vorhandenes Bild"
         else: print(f"{n:18} UEBERSPRUNGEN (keine Daten, kein altes Bild in {out})"); continue
         im = Image.open(f).convert("RGBA")

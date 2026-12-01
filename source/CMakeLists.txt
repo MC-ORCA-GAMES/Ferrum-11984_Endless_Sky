@@ -53,6 +53,8 @@ target_sources(EndlessSkyLib PRIVATE
 	ClickZone.h
 	Collision.cpp
 	Collision.h
+	CodexEntry.cpp
+	CodexEntry.h
 	CollisionSet.cpp
 	CollisionSet.h
 	CollisionType.h
@@ -121,6 +123,8 @@ target_sources(EndlessSkyLib PRIVATE
 	Entity.h
 	ErzhallePanel.cpp
 	ErzhallePanel.h
+	ErzmarktPanel.cpp
+	ErzmarktPanel.h
 	EsUuid.cpp
 	EsUuid.h
 	EscortDisplay.cpp
@@ -192,6 +196,8 @@ target_sources(EndlessSkyLib PRIVATE
 	LoadPanel.h
 	LocationFilter.cpp
 	LocationFilter.h
+	KodexPanel.cpp
+	KodexPanel.h
 	LogbookPanel.cpp
 	LogbookPanel.h
 	MainPanel.cpp
@@ -311,6 +317,8 @@ target_sources(EndlessSkyLib PRIVATE
 	RouteEdge.h
 	RoutePlan.cpp
 	RoutePlan.h
+	RufPanel.cpp
+	RufPanel.h
 	Sale.h
 	SavedGame.cpp
 	SavedGame.h

@@ -1,81 +1,86 @@
 # FERRUM: Fraktionen als Endless-Sky-Regierungen. Haltungen ("attitude toward") = Platzhalter-Vorschlag, Nutzer prueft.
 # Quelle: FERRUM LIESMICH_fraktionen_ruf.md. Jede Regierung hier ist von Hand geschrieben.
+# Stand 1.12.: die sieben Schiffsfraktionen des Hauptspiels (KARDOX, ORDANT, VANTRA, VESPARA, ZARKHEN, THALAR, NYXARA).
+# Rolle je Fraktion = Rolle der alten Platzhalter (siehe tools/ferrum_fraktionen.py). Kartenfarben = Look der Schiffe,
+# aber so gewaehlt, dass man die Regionen auf der Karte auseinanderhalten kann.
 
-color "governments: KARDOX AUTHORITY" 0.30 0.85 0.63
-color "governments: FRONTIER TRADERS" 1.00 0.69 0.25
-color "governments: PIRATE CLANS" 1.00 0.35 0.29
-color "governments: SECURITY DIRECTORATE" 0.35 0.55 1.00
-color "governments: INDEPENDENT MINERS" 0.75 0.60 0.40
-color "governments: RESEARCH COLLECTIVE" 0.70 0.45 0.95
-color "governments: SALVAGE GUILD" 0.30 0.75 0.85
+color "governments: KARDOX AUTHORITY" 1.00 0.52 0.15
+color "governments: ORDANT" 0.35 0.55 1.00
+color "governments: VANTRA" 0.90 0.80 0.52
+color "governments: VESPARA" 0.55 0.90 0.25
+color "governments: ZARKHEN" 0.60 0.55 0.20
+color "governments: THALAR" 0.20 0.75 0.80
+color "governments: NYXARA" 0.75 0.30 0.95
 
 government "KARDOX AUTHORITY"
 	swizzle 0
 	color "governments: KARDOX AUTHORITY"
 	"player reputation" 1
 	"attitude toward"
-		"SECURITY DIRECTORATE" .3
-		"FRONTIER TRADERS" .1
-		"RESEARCH COLLECTIVE" .05
-		"PIRATE CLANS" -.3
+		"ORDANT" .3
+		"VANTRA" .1
+		"ZARKHEN" .05
+		"NYXARA" -.3
 
-government "FRONTIER TRADERS"
+government "VANTRA"
 	swizzle 0
-	color "governments: FRONTIER TRADERS"
+	color "governments: VANTRA"
 	"player reputation" 0
 	"attitude toward"
 		"KARDOX AUTHORITY" .1
-		"SECURITY DIRECTORATE" .1
-		"INDEPENDENT MINERS" .1
-		"SALVAGE GUILD" .05
-		"PIRATE CLANS" -.1
+		"ORDANT" .1
+		"VESPARA" .1
+		"THALAR" .05
+		"NYXARA" -.1
 
-government "PIRATE CLANS"
+government "NYXARA"
 	swizzle 6
-	color "governments: PIRATE CLANS"
+	color "governments: NYXARA"
 	"player reputation" -10
 	"attitude toward"
 		"KARDOX AUTHORITY" -.01
-		"SECURITY DIRECTORATE" -.01
-		"FRONTIER TRADERS" -.1
-		"INDEPENDENT MINERS" -.05
-		"RESEARCH COLLECTIVE" -.05
-		"SALVAGE GUILD" -.01
+		"ORDANT" -.01
+		"VANTRA" -.1
+		"VESPARA" -.05
+		"ZARKHEN" -.05
+		"THALAR" -.01
 
-government "SECURITY DIRECTORATE"
+# ORDANT = neutrale Polizei (Vorbild CONCORD, EVE Online): gehoert keiner Fraktion, schuetzt alle sicheren Systeme, schlaegt bei Verbrechen hart zu.
+government "ORDANT"
 	swizzle 0
-	color "governments: SECURITY DIRECTORATE"
+	color "governments: ORDANT"
 	"player reputation" 0
 	"attitude toward"
 		"KARDOX AUTHORITY" .3
-		"FRONTIER TRADERS" .1
-		"RESEARCH COLLECTIVE" .1
-		"SALVAGE GUILD" -.05
-		"PIRATE CLANS" -.3
+		"VANTRA" .1
+		"ZARKHEN" .1
+		"VESPARA" .1
+		"THALAR" .05
+		"NYXARA" -.3
 
-government "INDEPENDENT MINERS"
+government "VESPARA"
 	swizzle 0
-	color "governments: INDEPENDENT MINERS"
+	color "governments: VESPARA"
 	"player reputation" 0
 	"attitude toward"
-		"FRONTIER TRADERS" .1
-		"SALVAGE GUILD" .05
-		"PIRATE CLANS" -.1
+		"VANTRA" .1
+		"THALAR" .05
+		"NYXARA" -.1
 
-government "RESEARCH COLLECTIVE"
+government "ZARKHEN"
 	swizzle 0
-	color "governments: RESEARCH COLLECTIVE"
+	color "governments: ZARKHEN"
 	"player reputation" 0
 	"attitude toward"
 		"KARDOX AUTHORITY" .05
-		"SECURITY DIRECTORATE" .1
-		"PIRATE CLANS" -.2
+		"ORDANT" .1
+		"NYXARA" -.2
 
-government "SALVAGE GUILD"
+government "THALAR"
 	swizzle 0
-	color "governments: SALVAGE GUILD"
+	color "governments: THALAR"
 	"player reputation" 0
 	"attitude toward"
-		"FRONTIER TRADERS" .05
-		"INDEPENDENT MINERS" .05
-		"PIRATE CLANS" -.05
+		"VANTRA" .05
+		"VESPARA" .05
+		"NYXARA" -.05
